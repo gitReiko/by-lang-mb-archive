@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData id="Беларуская">
+  <LanguageFile xml_path="BYc/core/bandits.xml" />
+  <LanguageFile xml_path="BYc/core/comment_strings.xml" />
+  <LanguageFile xml_path="BYc/core/ee_crafting_pieces.xml" />
+  <LanguageFile xml_path="BYc/core/heroes.xml" />
+  <LanguageFile xml_path="BYc/core/items.xml" />
+  <LanguageFile xml_path="BYc/core/lords_main.xml" />
+  <LanguageFile xml_path="BYc/core/module_strings.xml" />
+  <LanguageFile xml_path="BYc/core/npccharacters.xml" />
+  <LanguageFile xml_path="BYc/core/settlements.xml" />
+  <LanguageFile xml_path="BYc/core/siegeengines.xml" />
+  <LanguageFile xml_path="BYc/core/spclans.xml" />
+  <LanguageFile xml_path="BYc/core/spcultures.xml" />
+  <LanguageFile xml_path="BYc/core/spkingdoms.xml" />
+  <LanguageFile xml_path="BYc/core/spnpccharactertemplates.xml" />
+  <LanguageFile xml_path="BYc/core/spspecialcharacters.xml" />
+  <LanguageFile xml_path="BYc/core/spworkshops.xml" />
+  <LanguageFile xml_path="BYc/core/trooptrees.xml" />
+  <LanguageFile xml_path="BYc/core/concept_strings.xml" />
+  <LanguageFile xml_path="BYc/core/spgenericcharacters.xml" />
+  <LanguageFile xml_path="BYc/core/static_dll_string.xml" />
+  <LanguageFile xml_path="BYc/core/static_string_fixes.xml" />
+  <LanguageFile xml_path="BYc/core/wanderer_strings.xml" />
+  <LanguageFile xml_path="BYc/warsails/module_strings.xml" />
+  <LanguageFile xml_path="BYc/warsails/ship_hulls.xml" />
+  <LanguageFile xml_path="BYc/warsails/ship_upgrade_pieces.xml" />
+  <LanguageFile xml_path="BYc/warsails/spclans.xml" />
+  <LanguageFile xml_path="BYc/warsails/static_string_fixes.xml" />
+  <LanguageFile xml_path="BYc/warsails/static_dll_string.xml" />
+</LanguageData>
