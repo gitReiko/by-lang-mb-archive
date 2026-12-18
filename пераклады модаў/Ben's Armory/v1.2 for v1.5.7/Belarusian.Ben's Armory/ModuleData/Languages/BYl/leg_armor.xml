@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+ <strings>
+  <string id="bb_hose_1.name" text="{.Mnozny}Chaziny, Zbrojnia Bena"/>
+  <string id="bb_hose_2.name" text="{.Mnozny}Chaziny 2, Zbrojnia Bena"/>
+  <string id="bb_poor_legs.name" text="{.Mnozny}Skuranyja Kvisy, Zbrojnia Bena"/>
+  <string id="bb_poor_legs_tc.name" text="{.Mnozny}Afarbavanyja Skuranyja Kvisy, Zbrojnia Bena"/>
+  <string id="bb_poor_legs_greaves.name" text="{.Mnozny}Skuranyja Kvisy z Panožami, Zbrojnia Bena"/>
+  <string id="bb_poor_legs_greaves_tc.name" text="{.Mnozny}Afarbavanyja Skuranyja Kvisy z Panožami, Zbrojnia Bena"/>
+  <string id="bb_half_plate_legs.name" text="{.Mnozny}Płaścinkavyja Kvisy, Zbrojnia Bena"/>
+  <string id="bb_zizka_legs.name" text="{.Zanocy}Płaścinavaja Achova Noh sa Skuranymi Kvisami, Zbrojnia Bena"/>
+  <string id="bb_zizka_legs_tc.name" text="{.Zanocy}Płaścinavaja Achova Noh z Afarbavanymi Skuranymi Kvisami, Zbrojnia Bena"/>
+  <string id="bb_zizka_legs_realistic.name" text="{.Zanocy}Płaścinavaja Achova Noh sa Skuranymi Kvisami, Zbrojnia Bena"/>
+  <string id="bb_zizka_legs_realistic_tc.name" text="{.Zanocy}Płaścinavaja Achova Noh z Afarbavanymi Skuranymi Kvisami, Zbrojnia Bena"/>
+  <string id="bb_plate_legs.name" text="{.Zanocy}Płaścinavaja Achova Noh z Sabatonami, Zbrojnia Bena"/>
+  <string id="bb_plate_legs_t0.name" text="{.Zanocy}Płaścinavaja Achova Noh, Zbrojnia Bena"/>
+  <string id="bb_plate_legs_trim.name" text="{.Zanocy}Płaścinavaja Achova Noh z Załatoj Ablamoŭkaj, Zbrojnia Bena"/>
+  <string id="bb_composite_legs.name" text="{.Zanocy}Kampazitnaja Achova Noh, Zbrojnia Bena"/>
+  <string id="bb_hose_greaves.name" text="{.Mnozny}Chaziny z Panožami, Zbrojnia Bena"/>
+  <string id="bb_hose_greaves_dagging.name" text="{.Mnozny}Azdoblenyja Chaziny z Panožami, Zbrojnia Bena"/>
+  <string id="bb_maille_chausses.name" text="{.Mnozny}Kalčužnyja Chaziny, Zbrojnia Bena"/>
+  <string id="bb_maille_chausses_greaves.name" text="{.Mnozny}Kalčužnyja Šosy z Panožami, Zbrojnia Bena"/>
+  <string id="bb_maille_chausses_greaves_2.name" text="{.Mnozny}Kalčužnyja Šosy z Panožami Ŭ2, Zbrojnia Bena"/>
+  <string id="bb_padded_hose.name" text="{.Mnozny}Miakkija Chaziny, Zbrojnia Bena"/>
+  <string id="bb_padded_hose_t2.name" text="{.Mnozny}Miakkija Chaziny Ŭ2, Zbrojnia Bena"/>
+  <string id="bb_splint_legs_2.name" text="{.Zanocy}Płaścinkavaja Achova Noh, Zbrojnia Bena"/>
+  <string id="bb_splint_legs_2_tc.name" text="{.Zanocy}Afarbavanaja Płaścinkavaja Achova Noh, Zbrojnia Bena"/>
+  <string id="bb_hrvoje_legs.name" text="{.Zanocy}Achova Noh Chrvoje Vukčyča, Zbrojnia Bena"/>
+  <string id="bb_plate_legs_trim_spurs.name" text="{.Zanocy}Płaścinavaja Achova Noh z Ablamoŭkaj i Šporami, Zbrojnia Bena"/>
+ </strings>
+</base>
