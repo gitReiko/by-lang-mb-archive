@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--spkingdoms.xslt-->
+    <string id="TAOM_dale" text="Dejł" />
+    <string id="TAOM_dale_desc" text="Tam, dzie vody Imklivaj Raki sustrakajucca ź cieniem Samotnaj Hary, staić Dejł. Horad Ludziej byŭ adbudavany z ruinaŭ paśla Bitvy Piaci Vojskaŭ. Niekali miesca muzyki i viesiałości, handlu i załatych rynkavych załaŭ, Dejł kvitnieŭ pad abaronaj Ereboru. Jahonyja handlary płavali na chutkich łodkach pa Kełduinie, na vulicach hučaŭ śmiech, a ludzi viedali mir. Ale mir byŭ razburany, kali pryjšoŭ cmok. Smaŭh, kryłataja śmierć z Poŭnačy, abrynuŭsia na Erebor z połymiem i lutaściu, i Dejł paciarpieŭ pieršym. Horad hareŭ, ludzi ŭciakali, i amal dva stahodździ hanarlivyja viežy z kupałami stajali maŭklivyja i razburanyja, pomnikam smutku. Ale ruiny — nia kaniec historyi Dejłu. Paśla śmierci cmoka Bard Strałok znoŭ uźniaŭ svoj ściah i paklikaŭ ludziej dadomu. Z popiełu i kamieniu Dejł paŭstaŭ nanoŭ — jašče bolšy, čym raniej. Pad uładaj karala Barda i jahonaha syna Bajna horad znoŭ kvitnieje: mury mocnyja, ludzi hanarlivyja, a pozirk zaŭsiody pilny. Ludzi Dejłu niešmatlikija i nie vałodajuć staražytnaj mahijaj, ale jany niepachisnyja i viernyja." />
+    <string id="TAOM_dale_ruler" text="Karol" />
+    <string id="TAOM_dale_short" text="Dejł" />
+    <string id="TAOM_dale_title" text="Karaleŭstva Dejłu" />
+    <string id="TAOM_dunland" text="Dunłand" />
+    <string id="TAOM_dunland_desc" text="Dunłand, surovaja i nieskaronaja ziamla pakatych uzhorkaŭ i hustych lasoŭ, — dom lutych i niezaležnych Dunłandcaŭ. Časta adsunutyja ŭbok i ŭ varožaści z susiedziami, ludzi Dunłandu zahartavanyja stahodździami baraćby za vyžyvańnie. Ichnyja pravadyry kirujuć siłaj i chitraściu, abjadnoŭvajučy kłany pad supolnym ściaham pomsty i svabody. Viadomyja lutymi vajarami i ŭmiełymi palaŭničymi, Dunłandcy addajuć pieravahu siakieram, kopjam i łukam. Jany zmahajucca z upartaściu, narodžanaj hłybokaj suviaźziu ź ziamloj prodkaŭ. Choć inšym ichnyja zvyčai mohuć zdavacca prymityŭnymi, Dunłandcy hanarlivyja i znachodlivyja, hatovyja viarnuć svajo zakonnaje miesca ŭ Mižziemji." />
+    <string id="TAOM_dunland_ruler" text="Brenin" />
+    <string id="TAOM_dunland_short" text="Dunłand" />
+    <string id="TAOM_dunland_title" text="Kłany Dunłandu" />
+    <string id="TAOM_gondor" text="Hondar" />
+    <string id="TAOM_gondor_desc" text="Hondar — hanarlivy bastyjon siły i tryvałaści ŭ Mižziemji, viadomy vysokimi biełakamiennymi haradami, staražytnym pachodžańniem i ŭmiełymi vojskami. Zasnavany Elendylem i jahonymi synami paśla zahibieli Numienoru, Hondar zdaŭna baronić haspadarstvy Ludziej ad ciemry, jakaja raście na ŭschodzie. Sa stalicaj u Minas Tyrycie hetaje karaleŭstva słavicca advahaj, dyscyplinaj i viernaściu Volnym Narodam. Niahledziačy na doŭhija hady zmahańnia z Mordaram, vajary i namieśniki Hondara zachoŭvajuć nadzieju, čakajučy viartańnia karala, jaki adnović byłuju słavu." />
+    <string id="TAOM_gondor_ruler" text="Namieśnik" />
+    <string id="TAOM_gondor_short" text="Hondar" />
+    <string id="TAOM_gondor_title" text="Namieśnictva Hondara" />
+    <string id="TAOM_harad" text="Charad" />
+    <string id="TAOM_harad_desc" text="Charad — šyroki i raznastajny kraj na poŭdzień ad Hondara, jaki achoplivaje suchija pustelni, pyšnyja džunhli i ŭradlivyja aazisy. Jahonaja pryroda takaja ž raznastajnaja, jak i narody: biaskrajnija vydmy źmianiajucca hustymi lasami i poŭnymi žyćcia rekami. Historyja Charadu nasyčanaja staražytnymi padańniami. Pa ŭsim krai raskidanyja vieličnyja harady i ćviardyni, zbudavanyja vaładarami, čyja spadčyna adhukajecca praz epochi. Vialikaja Pustelnia Charadvajtu adździalaje paŭnočnaje pamiežža ad unutranych ziemlaŭ, a na paŭdniovych uźbiarežžach kipiać handal i piractva. Abjadnanyja pad ściahami Saŭrona, šmatlikija plamiony i karaleŭstvy Charadu nakiroŭvajuć siłu svaich daŭnich tradycyjaŭ na vajnu, pieratvarajučy hety ažyŭleny kraj u mahutny centar kultury i zmahańnia." />
+    <string id="TAOM_harad_ruler" text="Taskrał" />
+    <string id="TAOM_harad_short" text="Charad" />
+    <string id="TAOM_harad_title" text="Taskrałan Charvanu" />
+    <string id="TAOM_khand" text="Chand" />
+    <string id="TAOM_khand_desc" text="Chand, surovaja ziamla pakatych stepaŭ i suchich raŭninaŭ, lažyć na paŭdniovy ŭschod ad Mordara i słužyć važnym kalidoram pamiž uschodam i zachadam. Jahony narod, Varahi, — lutyja kačeŭniki, viadomyja chutkimi końmi i śmiarotnymi vyhnutymi klinkami. Žyćcio ŭ surovych umovach zahartavała ichnaje majsterstva nalotnikaŭ i vajaroŭ. Jany časta zmahajucca z susiedziami i słužać najmitami tamu, chto bolš zapłacić. Ciomny Vaładar zdaŭna imknuŭsia zdabyć viernaść Chandu, i mnohija jahonyja vajary jechali na vajnu pad cieniem Mordara. Ale Varahi — hanarlivy i niezaležny narod, najpierš vierny svaim kłanam i pravadyram, jakija kirujuć z umacavanych lahieraŭ, raskidanych pa adkrytych viatram raŭninach." />
+    <string id="TAOM_khand_ruler" text="Chudryjah" />
+    <string id="TAOM_khand_short" text="Chand" />
+    <string id="TAOM_khand_title" text="Vieršniki Vietru Chandu" />
+    <string id="TAOM_mordor" text="Mordar" />
+    <string id="TAOM_mordor_desc" text="Mordar — ciomnaje, spustošanaje panstva, vykavanaje ŭ cieni i paduładnaje Ciomnamu Vaładaru Saŭronu. Schavanaje za vysokimi čornymi harami, hetaje haspadarstva poŭnaje Orčych vojskaŭ, biaźlitasnych Trolaŭ i pałymianych kuźniaŭ, što vyrablajuć zbroju vajny. Sa svajoj ćviardyni Barad-dur Saŭron kamanduje niastrymnaj siłaj, hatovaj pašyryć jahonaje panavańnie na ŭsio Mižziemje. Nieba Mordara zaciahnutaje popiełam, a ziemli biaspłodnyja — hodnaje ŭładańnie dla skažonaha słavalubstva i ciomnaj mahii Saŭrona." />
+    <string id="TAOM_mordor_ruler" text="Ciomny Vaładar" />
+    <string id="TAOM_mordor_short" text="Mordar" />
+    <string id="TAOM_mordor_title" text="Daminijon Mordara" />
+    <string id="TAOM_rhun" text="Run" />
+    <string id="TAOM_rhun_desc" text="Daloka za Runskim Moram, za vysachłymi stepami i čyrvonym pyłam zabytych impieryjaŭ, lažyć šyroki i tajamničy Ŭschod. Tut žyvuć Uschodniki — hanarlivy staražytny narod, čyja historyja pačałasia jašče da ŭźlotu Hondara. Ichnyja ziemli biaskonca ciahnucca pad šyrokim niebam: ad bierahoŭ unutranaha mora da zmročnych horaŭ na krai viadomaha śvietu. Uschodniki — nie adziny narod, a strakataja mazaika plamionaŭ i karaleŭstvaŭ, jadnajemaja tolki pašanaj da siły i daŭniaj pamiaćciu pra kryŭdy ad Zachadu. Adny achvotna słužyli Ciomnamu Vaładaru, pryvablenyja abiacańniami ŭłady i pomsty; inšyja supraciŭlajucca, trymajučysia starych zvyčajaŭ i jašče starejšych bahoŭ. Ichnych vajaroŭ bajacca za dyscyplinu i majsterskaje vałodańnie kalaśnicaj i łukam, a załatyja pancyry źziajuć, niby ahoń pad uschodnim soncam." />
+    <string id="TAOM_rhun_ruler" text="Łoke-Kan" />
+    <string id="TAOM_rhun_short" text="Run" />
+    <string id="TAOM_rhun_title" text="Załatoje Panstva Runu" />
+    <string id="TAOM_rohan" text="Rochan" />
+    <string id="TAOM_rohan_desc" text="Rochan, viadomy jak Rydarmark, — vialikaje prastornaje karaleŭstva adkrytych raŭninaŭ i pakatych uzhorkaŭ, dzie žyvuć mahutnyja Rochirym, umiełyja końniki i lutyja vajary. Zasnavany Earłam Maładym paśla lehiendarnaha pachodu na dapamohu Hondaru, Rochan zdaŭna staić niepachisnym chaŭruśnikam Hondara suprać ciemry Mordara. Z załatych załaŭ Meduseldu ŭ Edarasie jahonyja karali kirujuć hanarlivym i tryvałym narodam, čyjo žyćcio hruntujecca na suviazi kania i vieršnika. Rochirym słaviacca konnymi atakami, pieśniami advahi i niazłomnaj advahaj. Choć cień Sarumana pahražaŭ ichnym miežam, syny i dočki Rochanu zaŭsiody hatovyja adkazać na zaklik da zbroi, baroniačy radzimu i volnyja narody Mižziemja." />
+    <string id="TAOM_rohan_ruler" text="Karol" />
+    <string id="TAOM_rohan_short" text="Rochan" />
+    <string id="TAOM_rohan_title" text="Karaleŭstva Rochanu" />
+  </strings>
+</base>

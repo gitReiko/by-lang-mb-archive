@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--named_companion_strings.xml-->
+    <string id="nc_backstory_a.named_companion_aragorn_text" text="Ja rejndžar Poŭnačy. Niekatoryja kličuć mianie Vałacuham, choć heta nia majo sapraŭdnaje imia." />
+    <string id="nc_backstory_a.named_companion_balakhor_text" text="Ja Bałachor, Vialiki Znaŭca Daŭniny. U maich letapisach jość usie padańni hetaha panstva, usie jahonyja bitvy j hieroi." />
+    <string id="nc_backstory_a.named_companion_blackrose_text" text="Ja Čornaja Ruža, majstar kuźni Realms Forgotten. Tak, ja Uruk-chaj, ale ja stvaraju śviety, a nie źniščaju ich." />
+    <string id="nc_backstory_a.named_companion_gimli_text" text="Ja Himli, syn Hłoina, Hnom z hornych załaŭ. Maja siakiera šukaje hodnych bitvaŭ." />
+    <string id="nc_backstory_a.named_companion_hart_text" text="Ja Eachart z Voldu. Majo ramiastvo — stvarać krajavidy j dalahlady. Kažuć, ja adzin z najlepšych majstroŭ scenaŭ va ŭsim haspadarstvie." />
+    <string id="nc_backstory_a.named_companion_haterade_text" text="Ja Chaterad, majstar i dojlid hetaha panstva. Usio, što ty bačyš vakoł, paŭstała z majoj zadumy. Niekatoryja kličuć mianie Tvorcam, chacia ja ŭsiaho tolki Hnom z maraj." />
+    <string id="nc_backstory_a.named_companion_igor_text" text="Ja Ihar Fałun, prazvany Zhublenym. Ja z narodu Charadrym, ale daŭno pakinuŭ pustelnyja piaski. Ciapier ja stvaraju novyja śviety j u hetym znajšoŭ svajo paklikańnie." />
+    <string id="nc_backstory_a.named_companion_legolas_text" text="Ja Elf ź Lasnoha Panstva. Dobra vałodaju łukam i klinkom. Moj narod kliča mianie Lehałasam." />
+    <string id="nc_backstory_a.named_companion_leovsilva_text" text="Ja Leoŭłas ź Lasnych Elfaŭ, majstar formaŭ i śviatła. Majo mastactva ŭdychaje žyćcio ŭ ličbavy śviet." />
+    <string id="nc_backstory_a.named_companion_maztog_text" text="Ja Maztoh, Žach Kaniušaha, choć bolšaść viedaje mianie prosta jak MOD. Ja dapamahaju tym, chto zabłukaŭ u składanaściach stvareńnia ŭłasnych śvietaŭ." />
+    <string id="nc_backstory_a.named_companion_rcmcplayz_text" text="Ja Rukumazih-chamiz, viadomy jak Kaval. Ja kuju nia tolki mietał — u maich rukach naradžajucca cełyja śviety." />
+    <string id="nc_backstory_a.named_companion_solus_text" text="Ja Sołus, Kurhan, Rycar Załatoj Kvietki. Heta maje ruki stvaryli zbroju dla vajaroŭ hetaha panstva." />
+    <string id="nc_backstory_a.named_companion_spartan_text" text="Ja Belektar, Spartaniec. Pakul inšyja bjucca kopjami, ja pišu kod i buduju ź jaho cełyja śviety." />
+    <string id="nc_backstory_a.named_companion_swan_text" text="Ja Lebiedź, Rycar Srebnaha Lebiedzia. Słužu panstvu miačom i składaju mapy jahonych ziemlaŭ." />
+    <string id="nc_backstory_a.named_companion_thyrell_text" text="Ja Tyreł Załaty, Rycar Załatoj Kvietki. Ja prysiahnuŭ baranić staražytnyja zały Ryviendełu." />
+    <string id="nc_backstory_a.named_companion_whitegoat_text" text="Ja Bieły Kazioł, Pieršaprachodca. Ja dapamahaju ludziam znajści šlach tam, dzie lohka zabłukać: u interfejsach, praź jakija čałaviek kiruje mašynaj." />
+    <string id="nc_backstory_a.named_companion_yotthani_text" text="Ja Tanar. Ja platu kod i buduju sistiemy. Staražytnaje mastactva prahramavańnia dazvalaje mnie ŭvasablać zadumy ŭ žyćcio." />
+    <string id="nc_backstory_b.named_companion_aragorn_text" text="Ja prajšoŭ šmat šlachoŭ i baraniŭ hetyja ziemli ad cieniaŭ, jakich bolšaść ludziej nikoli nia bačyć." />
+    <string id="nc_backstory_b.named_companion_balakhor_text" text="Try epochi ja źbiraŭ viedy, ale najvažniejšamu navučyŭsia ŭ bai pobač z Tyrełam, maim bratam pa zbroi. My prajšli razam nieźličonyja bitvy: jon z załatym klinkom, ja sa staražytnymi słovami. Kroŭ jadnaje bratoŭ, a supolnaja meta robić hetuju poviaź viečnaj." />
+    <string id="nc_backstory_b.named_companion_blackrose_text" text="Tak, Saruman stvaryŭ nas dziela źniščeńnia. Ale ja adkryŭ inšuju siłu — zdolnaść stvarać. Z dapamohaj kodu j svajho majsterstva ja stvaryŭ Realms Forgotten, udychnuŭ žyćcio ŭ miortvyja pikseli. Kipciury, jakimi ja niekali ściskaŭ miačy, ciapier stvarajuć cełyja cyvilizacyi." />
+    <string id="nc_backstory_b.named_companion_gimli_text" text="Kuźnia astyvaje, kali niama podźvihaŭ, pra jakija možna skłaści pieśni. Ja šukaju słavy j zołata, jak i naležyć sapraŭdnamu Hnomu!" />
+    <string id="nc_backstory_b.named_companion_hart_text" text="Tak, ja naradziŭsia siarod biaskoncych raŭninaŭ i pakatych uzhorkaŭ. Hety prastor navučyŭ mianie bačyć śviet takim, jakim jon moža być, a nia tolki takim, jaki jon jość. Ciapier ja ŭznaŭlaju hetuju vielič usiudy, kudy prychodžu." />
+    <string id="nc_backstory_b.named_companion_haterade_text" text="Tak. Usie sistiemy hetaha śvietu, usie jahonyja mahčymaści, usio, što ŭ im žyvie, spačatku naradziłasia ŭ maim ujaŭleńni. Ja sabraŭ najlepšych majstroŭ i abjadnaŭ ich vakoł hetaj zadumy." />
+    <string id="nc_backstory_b.named_companion_igor_text" text="Ja pakinuŭ radzimu, choć i sam nia viedaŭ, čaho šukaju. I tolki kali pačaŭ stvarać trochmiernyja vobrazy, zrazumieŭ: voś dziela čaho ja vypraviŭsia ŭ darohu." />
+    <string id="nc_backstory_b.named_companion_legolas_text" text="U baćkavych zalach mnie stała zaciesna. Ja chaču pabačyć i zrazumieć śviet za miežami našych ziemlaŭ." />
+    <string id="nc_backstory_b.named_companion_leovsilva_text" text="U svajho narodu ja navučyŭsia, što majstar moža stvarać nia tolki toje, da čaho možna dakranucca. Ja buduju śviety ź ničoha, i krasoj jany mohuć paspračacca z samoj pryrodaj." />
+    <string id="nc_backstory_b.named_companion_maztog_text" text="U zalach Discord ja znajšoŭ svajo paklikańnie. Pakul braty vajujuć stallu, ja zmahajusia za mir z dapamohaj viedaŭ. Adkazać na pytańnie, raźviazać prablemu, pryvitać pačatkoŭca — voś maje bitvy. I na ich u mianie zaŭsiody chapaje siłaŭ." />
+    <string id="nc_backstory_b.named_companion_rcmcplayz_text" text="Ja pracuju nia tolki z mołatam i kavadłaj. Jašče ja stvaraju sceny: uznaŭlaju ŭ troch vymiareńniach miaściny, što zastalisia ŭ pamiaci." />
+    <string id="nc_backstory_b.named_companion_solus_text" text="Ale duch ordenu žyvie, pakul pra jaho pamiatajuć. U kuźniach Ryviendełu ja navučyŭsia ŭžyvać staražytnyja pryjomy dla novych zadačaŭ. Kožny moj klinok zachoŭvaje spadčynu Handolinu: jon i pryhožy, i dobry ŭ spravie. Tak niekali vučyŭ Hłarfindel." />
+    <string id="nc_backstory_b.named_companion_spartan_text" text="Spartanskaja dyscyplina prydajecca nia tolki ŭ bai. Pakul braty vučylisia trymać šycht u fałanhie, ja znachodziŭ u kodzie ład, pryhažejšy za lubuju ścianu ščytoŭ. Kožny vuzieł XML staić na svaim miescy, kožnaja funkcyja — jak dakładny ŭdar." />
+    <string id="nc_backstory_b.named_companion_swan_text" text="Viedańnie ziamli nia mienš važnaje za klinok. Ja nanošu na mapu šlachi, pa jakich inšyja bajacca stupić, kab našyja vojski nikoli nie išli ŭślapuju." />
+    <string id="nc_backstory_b.named_companion_thyrell_text" text="My zachoŭvajem śviatło minułych epochaŭ u hetyja zmročnyja časy. U biblijatekach Ryviendełu ja vyvučaŭ daŭninu, a na jahonych vučebnych placoŭkach — vałodańnie klinkom. I ŭ abiedźviuch spravach dasiahnuŭ majsterstva." />
+    <string id="nc_backstory_b.named_companion_whitegoat_text" text="Ja stvaraju vokny, praź jakija ludzi karystajucca našym śvietam. Knopki, mieniu, ekrany — ja pradumvaju ŭsio tak, kab kožny moh lohka znajści toje, što jamu treba." />
+    <string id="nc_backstory_b.named_companion_yotthani_text" text="Toje, pra što inšyja marać, ja ŭvasablaju ŭ žyćcio. Raźbirajusia, jak usio ŭładkavana ŭ samych asnovach, i stvaraju novyja mahčymaści. Maje pryłady — lohika j upartaść." />
+    <string id="nc_backstory_c.named_companion_aragorn_text" text="Maja spadčyna — i ciažar, i abaviazak. Ja spadkajemca tronu, jaki daŭno staić pusty. Ale pakul ja vybraŭ žyćcio ŭ hłušy, a nie karonu." />
+    <string id="nc_backstory_c.named_companion_balakhor_text" text="U zalach Ryviendełu ja zachoŭvaju historyju j dapamahaju zrazumieć jaje sens. Kožnaja mahčymaść modu, roskvit kožnaj frakcyi, šlach kožnaha hieroja — usio heta častki adnoj vialikaj historyi. Kali tvorcy nia viedajuć, kudy ruchacca dalej, ja pakazvaju, jak ichnyja zadumy ŭpisvajucca ŭ jaje. Padańni hetaha panstva — sprava majho žyćcia." />
+    <string id="nc_backstory_c.named_companion_blackrose_text" text="Maje surodzičy chavajuć zdabyču, a ja achvotna dzialusia ŭsim, što maju. Svaje resursy, kožny radok kodu, kožnuju zaroblenuju manietu ja addavaŭ tym, chto stvaraje śviety pobač sa mnoj. Naša supolnaść kvitnieje, bo my dapamahajem adno adnamu, a nia škodzim. Tak ja idu nasupierak ułasnaj pryrodzie." />
+    <string id="nc_backstory_c.named_companion_gimli_text" text="Baćka raspaviadaŭ pra vialikija pryhody svajoj maładości. Ciapier maja čarha davieści, što Hnomskaj stali j Hnomskaj advazie niama roŭnych va ŭsim panstvie." />
+    <string id="nc_backstory_c.named_companion_hart_text" text="Ja staranna stvaraju kožnuju dalinu, kožnuju hornuju viaršyniu, kožnuju lasnuju palanu. Bo viedaju: ad miaściny zaležyć i historyja, što ŭ joj razhorniecca. Maje sceny žyvyja, i ŭ kožnaj majecca svoj sens." />
+    <string id="nc_backstory_c.named_companion_haterade_text" text="Maje prodki prasiakali toŭšču hor i budavali vialikija zały. Ja pajšoŭ jašče dalej: stvaryŭ ceły śviet, dzie znoŭ ažyvajuć lehiendy. U kožnaj detali majecca niešta ad mianie, ale ciapier hety śviet žyvie sam pa sabie." />
+    <string id="nc_backstory_c.named_companion_igor_text" text="Pustelnia navučyła mianie bačyć pryhažość u pustečy j stvarać niešta ź ničoha. Ciapier ja buduju na pustym miescy cełyja krainy. U kožnym ź ich majecca čaścinka radzimy: jana zastałasia nia tolki za majoj śpinaj, ale i ŭ maim sercy." />
+    <string id="nc_backstory_c.named_companion_legolas_text" text="Stahodździami moj narod nie vychodziŭ sa svaich lasoŭ. Ale ciapier ciemra nabiraje moc paŭsiul. Ja vieru, što my musim abjadnacca ź inšymi, kab spynić jaje." />
+    <string id="nc_backstory_c.named_companion_leovsilva_text" text="Kažuć, u hetym ramiastvie mnie mała roŭnych va ŭsim panstvie. Kožnaja tekstura, kožny cień, kožnaja detal musiać być daskanałymi — tak pracujuć Lasnyja Elfy. Pa maich tvorach vidać, čaho lha dasiahnuć, kali addajeśsia spravie całkam." />
+    <string id="nc_backstory_c.named_companion_maztog_text" text="Mianie kličuć Žacham Kaniušaha, bo ja kłapačusia pra supolnaść, jak kaniušy pra koniej: ciarpliva j dbajna, ale kali treba — stroha. Ja hatovy dapamahčy ŭdzień i ŭnačy. Dla mianie niama ni zanadta drobnych pytańniaŭ, ni zanadta vialikich biedaŭ. Saruman stvaryŭ mianie dla słužby, i ja słužu — tolki zusim nie tamu, kamu jon chacieŭ." />
+    <string id="nc_backstory_c.named_companion_rcmcplayz_text" text="Ja ŭvažliva vyvučaju kožny mur ćvierdzi, kožnuju viaskovuju płošču, kožny horny pieravał. A potym uznaŭlaju ich da apošniaj detali. Dla kahości heta mastactva. Dla mianie — sposab zachavać toje, što ja bačyŭ." />
+    <string id="nc_backstory_c.named_companion_solus_text" text="Mianie kličuć Kurhanam, bo ŭ majoj pracy staroje majsterstva sustrakajecca z novym. Kožny moj vyrab dla vajaroŭ hetaha panstva — niby pamiatny kamień: zachoŭvaje pamiać pra minułaje j słužyć nam siońnia. Ja stralaju z łuka hetak ža trapna, jak taču lazo." />
+    <string id="nc_backstory_c.named_companion_spartan_text" text="Kažuć, Spartancy nikoli nie adstupajuć. A ja nikoli nie kidaju kod niedapisanym. Inšyja bačać biaskoncyja radki, a ja — toje, jak ź ich składajecca śviet. Ja ŭparadkoŭvaju kod i niastomna palapšaju jaho, kab inšyja mahli budavać na hetym padmurku." />
+    <string id="nc_backstory_c.named_companion_swan_text" text="Orden Srebnaha Lebiedzia navučyŭ mianie, što mudraść i vajskovaje majsterstva iduć popleč. Kožny paznačany horny pieravał, kožnaja adznačanaja pieraprava ratujuć bolš žyćciaŭ, čym adzin udar miača." />
+    <string id="nc_backstory_c.named_companion_thyrell_text" text="Niekali rycary Załatoj Kvietki vystupili suprać najvialikšaj ciemry j zahinuli z honaram. Ciapier my nosim ichnaje imia j musim zrabić usio, kab jany achviaravali saboj niedaremna. Pryhažość, mudraść i advaha — voś naš deviz." />
+    <string id="nc_backstory_c.named_companion_whitegoat_text" text="Jakaja karyść z pryhožaha krajavidu, kali ŭ im lohka zabłukać? Ja kłapačusia, kab kožny, ad vieterana da pačatkoŭca, moh lohka znajści svoj šlach. Voś majo majsterstva: rabić składanaje prostym." />
+    <string id="nc_backstory_c.named_companion_yotthani_text" text="Daj mnie zadumu, jakoj by składanaj jana ni była, i ja ŭdychnu ŭ jaje žyćcio. sistiemy, mechaniki, mahčymaści — usio heta ja stvaraju z nula. Pišu radok za radkom, pakul usio nie ažyvie." />
+    <string id="nc_backstory_d.named_companion_aragorn_text" text="Mahčyma, i toje, i druhoje. Pakul moj mieč baronić tych, chto nia moža pastajać za siabie. Kali tabie patrebny daśviedčany rejndžar, ja hatovy dałučycca da ciabie." />
+    <string id="nc_backstory_d.named_companion_balakhor_text" text="Viedy stanoviacca ciažaram, kali trymaješ ich tolki dla siabie. A kali dzieliśsia imi, jany dapamahajuć usim. Jak i moj brat Tyreł, ja słužu dziela słavy hetaha panstva. Moža, razam my napišam jašče adzin raździeł jahonaj historyi?" />
+    <string id="nc_backstory_d.named_companion_blackrose_text" text="Chaj sabie žachajecca. Dapamahajučy inšym, ja znajšoŭ siłu, jakoj nie zdabudzieš nijakimi zavajovami. Ciapier ja vandruju pa hetych ziemlach jak tvorca j vajar. Voźmieš da siabie taho, chto buduje hetak ža zaŭziata, jak bjecca?" />
+    <string id="nc_backstory_d.named_companion_gimli_text" text="Chvalba? Cha! Ad majoj siakiery palehła bolš vorahaŭ, čym ty zjeŭ haračych abiedaŭ! Ale ja šukaju spadarožnikaŭ, vartych Hnomskaj addanaści. Moža, ty j padydzieš." />
+    <string id="nc_backstory_d.named_companion_hart_text" text="Ty b ździviŭsia, jak časta viedańnie miascovaści vyrašaje los bitvy. Stvarajučy sceny, ja vučusia bačyć, dzie jość schovanka, adkul lepšy ahlad i jakuju pazycyju varta zaniać. Vold vyhadavaŭ vajaroŭ, jakija ŭmiejuć čytać ziamlu. Dyk pajedziem razam?" />
+    <string id="nc_backstory_d.named_companion_haterade_text" text="Cha! Jaki ź mianie boh? Prosta ŭparty Hnom, što nie admoviŭsia ad svajoj mary. Kožny šlach hetaha panstva ja prajšoŭ jak jahony tvorca. Ciapier idu imi jak vajar. Dazvol pakazać tabie hety śviet vačyma taho, chto jaho stvaryŭ." />
+    <string id="nc_backstory_d.named_companion_igor_text" text="Niečakanyja znachodki časta byvajuć najkaštoŭniejšymi. Ja vyras u pustelni j tamu baču paŭnočnyja ziemli inakš. Zaŭvažaju toje, mima čaho inšyja prachodziać. Moža, mnie j treba było zabłukać, kab urešcie znajści siabie. Možna mnie padarožničać z taboj?" />
+    <string id="nc_backstory_d.named_companion_legolas_text" text="Tytuły mała značać pierad sapraŭdnym złom. Moj łuk śpiavaje dziela spraviadlivaści, a nie karonaŭ. Kali ty zmahajeśsia za dabro, ja staŭ by poruč z taboj." />
+    <string id="nc_backstory_d.named_companion_leovsilva_text" text="Ja vałodaju klinkom hetak ža dakładna, jak pracuju nad svaimi tvorami. Majstar musić umieć ich baranić. Da taho ž, kali ŭmieješ stvarać takuju pryhažość, to viedaješ i jak źniščyć voraha. Voźmieš mianie z saboj?" />
+    <string id="nc_backstory_d.named_companion_maztog_text" text="Pieramieny pačynajucca z vybaru. Ja vybraŭ budavać masty, a nie palić ich. Kali tabie patrebny toj, chto ŭmieje i ŭładžvać sprečki, i zmahacca ŭ bai, ja hatovy słužyć." />
+    <string id="nc_backstory_d.named_companion_rcmcplayz_text" text="Ty b ździviŭsia. Ja viedaju, jak budujuć mury, i adrazu baču ichnyja słabyja miescy. Dyj dobraje viedańnie miascovaści daje pieravahu ŭ bai. A hety mołat adnolkava dobry i ŭ pracy, i ŭ bitvie. Dyk voźmieš mianie da siabie?" />
+    <string id="nc_backstory_d.named_companion_solus_text" text="Treba ž vypraboŭvać toje, što stvaraješ. Maje streły latuć dakładna ŭ cel, bo ja viedaju dušu svajho łuka — sam ža jaho j zrabiŭ. Kali tabie patrebny toj, chto i ŭzbroić hierojaŭ, i stanie pobač ź imi ŭ bai, ja hatovy." />
+    <string id="nc_backstory_d.named_companion_spartan_text" text="I toje, i druhoje patrabuje dyscypliny, siabra. Moj kod prajšoŭ vyprabavańnie bojem nia horš za bronzavaje kapjo. Ja ŭmieju navodzić ład i maju rašučaść vajara. Voźmieš mianie da siabie?" />
+    <string id="nc_backstory_d.named_companion_swan_text" text="Jakraz majstar u abiedźviuch spravach. Maje mapy viali vojski da pieramohi, a kali treba było — ja baraniŭ ich svaim klinkom. Kali ty ceniš dobruju padrychtoŭku nia mienš za ŭmieńnie bicca, ja da tvaich pasłuhaŭ." />
+    <string id="nc_backstory_d.named_companion_thyrell_text" text="Załataja Kvietka zasłužyła słavu ŭčynkami, a nia słovami. U kožnym maim udary — stahodździ Elfijskaha majsterstva. Ja prysiahnuŭ baranić usie Volnyja Narody j hetak ža addana budu zmahacca pobač z taboj." />
+    <string id="nc_backstory_d.named_companion_whitegoat_text" text="Kab skłaści dobry płan, treba mieć źviestki j umieć u ich razabracca. Ja zaŭvažaju suviazi, jakich inšyja nia bačać, i navodžu ład tam, dzie panuje chaos. Heta prydajecca i ŭ bai, i ŭ zabieśpiačeńni vojska. Dazvol mnie dapamahčy tabie znajści šlach da pieramohi." />
+    <string id="nc_backstory_d.named_companion_yotthani_text" text="Rozum — najvastrejšaja zbroja. Ja znachodžu j vypraŭlaju pamyłki, jakich inšyja navat nie zaŭvažajuć. Maje rašeńni pradumanyja j śmiarotnyja dla voraha. U bai, jak i ŭ kodzie, dakładnaść vyrašaje ŭsio. Vaźmi mianie z saboj — i sam pabačyš." />
+    <string id="nc_prebackstory.named_companion_aragorn_text" text="Rejndžar? Vidać, ty nia prosta {?PLAYER.GENDER}lasnaja vandroŭnica{?}lasny vandroŭnik{\?}." />
+    <string id="nc_prebackstory.named_companion_balakhor_text" text="Vialiki Znaŭca Daŭniny? Napeŭna, ty viedaješ tajamnicy, pra jakija ŭsie daŭno zabylisia." />
+    <string id="nc_prebackstory.named_companion_blackrose_text" text="Uruk-chaj, što stvaraje? Heta zusim nie padobna da taho, što ja viedaju pra vaš rod." />
+    <string id="nc_prebackstory.named_companion_gimli_text" text="Hnom-vajar daloka ad horaŭ? Što pryviało ciabie siudy?" />
+    <string id="nc_prebackstory.named_companion_hart_text" text="Z Voldu? Sa stepaŭ Konnych Vaładaroŭ?" />
+    <string id="nc_prebackstory.named_companion_haterade_text" text="Tvorca? Ty chočaš skazać, što stvaryŭ usio heta?" />
+    <string id="nc_prebackstory.named_companion_igor_text" text="Zhubleny? Niadobraja mianuška dla čałavieka z narodu Charadrym." />
+    <string id="nc_prebackstory.named_companion_legolas_text" text="Elf padarožničaje adzin? Heta niazvykła dla hetych ziemlaŭ." />
+    <string id="nc_prebackstory.named_companion_leovsilva_text" text="Majstar ź Lasnych Elfaŭ? Pra ŭmieńnie tvajho narodu stvarać pryhažość chodziać lehiendy." />
+    <string id="nc_prebackstory.named_companion_maztog_text" text="Uruk-chaj, što dapamahaje, a nia škodzić? Takoha jašče nie byvała." />
+    <string id="nc_prebackstory.named_companion_rcmcplayz_text" text="Kaval vandruje daloka ad kuźni? Što pryviało ciabie siudy?" />
+    <string id="nc_prebackstory.named_companion_solus_text" text="Załataja Kvietka? Hety orden daŭno zahinuŭ u Handolinie..." />
+    <string id="nc_prebackstory.named_companion_spartan_text" text="Spartaniec, što vajuje z XML? Dziŭnaje ŭ ciabie pole boju." />
+    <string id="nc_prebackstory.named_companion_swan_text" text="Rycar, što robić mapy? Niezvyčajnaje spałučeńnie." />
+    <string id="nc_prebackstory.named_companion_thyrell_text" text="Rycar Załatoj Kvietki? Pra minułaje hetaha ordenu składajuć lehiendy." />
+    <string id="nc_prebackstory.named_companion_whitegoat_text" text="Pieršaprachodca? Cikavaja mianuška." />
+    <string id="nc_prebackstory.named_companion_yotthani_text" text="Prahramist? Tut heta ličać mahutnym čaradziejstvam." />
+    <string id="nc_response_1.named_companion_aragorn_text" text="Šlachietnaja sprava. Panstvu patrebnyja tyja, chto baronić jaho niezaŭvažna dla inšych." />
+    <string id="nc_response_1.named_companion_balakhor_text" text="Vučycca ŭ samoha Vialikaha Znaŭcy Daŭniny — vialiki honar." />
+    <string id="nc_response_1.named_companion_blackrose_text" text="Dziakujučy tvajoj ščodraści stolki tvorcaŭ atrymali dapamohu. Voś sapraŭdnaja siła." />
+    <string id="nc_response_1.named_companion_gimli_text" text="Voś heta duch vajara! Nam by prydałasia takaja siła." />
+    <string id="nc_response_1.named_companion_hart_text" text="Niezdarma pra ciabie kažuć jak pra vydatnaha majstra." />
+    <string id="nc_response_1.named_companion_haterade_text" text="Dla mianie honar sustreć taho, dziakujučy kamu ŭsio heta zjaviłasia." />
+    <string id="nc_response_1.named_companion_igor_text" text="Časam treba zabłukać, kab znajści svoj šlach." />
+    <string id="nc_response_1.named_companion_legolas_text" text="Tvajo majsterstva budzie darečy. Panstvu patrebnaje adzinstva." />
+    <string id="nc_response_1.named_companion_leovsilva_text" text="Pra tvajo majsterstva šmat kažuć. Taki ŭmielec byŭ by honaram dla luboj kampanii." />
+    <string id="nc_response_1.named_companion_maztog_text" text="Usie viedajuć, kolki siłaŭ ty addaješ supolnaści." />
+    <string id="nc_response_1.named_companion_rcmcplayz_text" text="Kaval, što kuje śviety? Redki dar." />
+    <string id="nc_response_1.named_companion_solus_text" text="Bicca zbrojaj, jakuju ty vykavaŭ, — vialiki honar." />
+    <string id="nc_response_1.named_companion_spartan_text" text="Takaja dakładnaść u pracy — taksama svajho rodu vajskovaje mastactva." />
+    <string id="nc_response_1.named_companion_swan_text" text="Rozum strateha i serca vajara. Uražvaje." />
+    <string id="nc_response_1.named_companion_thyrell_text" text="Dla mianie honar sustreć naščadka takoha šlachietnaha rodu." />
+    <string id="nc_response_1.named_companion_whitegoat_text" text="Pravadnik u ličbavym śviecie. Biez takoha ciažka abyścisia." />
+    <string id="nc_response_1.named_companion_yotthani_text" text="Stvarać niešta ź ničoha? Sapraŭdy ŭražvaje." />
+    <string id="nc_response_2.named_companion_aragorn_text" text="Uciakaješ ad svajho losu? Ci rychtujeśsia da jaho?" />
+    <string id="nc_response_2.named_companion_balakhor_text" text="Stolki viedaŭ... Nie ciažka nasić usio heta ŭ hałavie?" />
+    <string id="nc_response_2.named_companion_blackrose_text" text="Uruk, jaki vučyć inšych, a nie rabuje ich? Saruman byŭ by ŭ žachu." />
+    <string id="nc_response_2.named_companion_gimli_text" text="Jašče adzin šukalnik słavy? Spadziajusia, za tvaimi słovami stajać i ŭčynki." />
+    <string id="nc_response_2.named_companion_hart_text" text="Pryhožymi krajavidami vajny nia vyjhraješ, końnik." />
+    <string id="nc_response_2.named_companion_haterade_text" text="Hnom, što ŭjaviŭ siabie boham? Takoha ja jašče nia {?PLAYER.GENDER}bačyła{?}bačyŭ{\?}." />
+    <string id="nc_response_2.named_companion_igor_text" text="Mastak z narodu Charadrym? Niečakana." />
+    <string id="nc_response_2.named_companion_legolas_text" text="Kniaź vandruje jak prosty łučnik? Jakaja ścipłaść." />
+    <string id="nc_response_2.named_companion_leovsilva_text" text="Pryhožyja vyraby — heta dobra, ale ci ŭmieješ ty bicca?" />
+    <string id="nc_response_2.named_companion_maztog_text" text="Uruk-maderatar? Śviet sapraŭdy źmianiŭsia." />
+    <string id="nc_response_2.named_companion_rcmcplayz_text" text="Pryhožaj kavalskaj pracaj u bai nie ŭratujeśsia, ramieśnik." />
+    <string id="nc_response_2.named_companion_solus_text" text="Zbrojnik, što zmahajecca? Niezvyčajnaje spałučeńnie." />
+    <string id="nc_response_2.named_companion_spartan_text" text="Zdajecca, ty pamianiaŭ ščyt na klavijaturu." />
+    <string id="nc_response_2.named_companion_swan_text" text="Mapy i miačy? Za ŭsio biareśsia, dy ni ŭ čym nie majstar?" />
+    <string id="nc_response_2.named_companion_thyrell_text" text="Pryhožyja tytuły i załatyja kvietki — a bicca ty ŭmieješ?" />
+    <string id="nc_response_2.named_companion_whitegoat_text" text="Mieniu i knopki? Jak heta dapamahaje ŭ bai?" />
+    <string id="nc_response_2.named_companion_yotthani_text" text="Kod i sistiemy? A sa sapraŭdnaj zbrojaj ty abychodzicca ŭmieješ?" />
+    <!--named_companions.xml-->
+    <string id="nc_aragorn_name" text="Arahorn" />
+    <string id="nc_balakhor_name" text="Bałachor, Vialiki Znaŭca Daŭniny" />
+    <string id="nc_blackrose_name" text="Čornaja Ruža" />
+    <string id="nc_gimli_name" text="Himli" />
+    <string id="nc_hart_name" text="Eachart, z Voldu" />
+    <string id="nc_haterade_name" text="Chaterad" />
+    <string id="nc_igor_name" text="Ihar Fałun, Zhubleny" />
+    <string id="nc_legolas_name" text="Lehałas" />
+    <string id="nc_leovsilva_name" text="Leoŭłas, ź Lasnych Elfaŭ" />
+    <string id="nc_maztog_name" text="Maztoh, Žach Kaniušaha" />
+    <string id="nc_rcmcplayz_name" text="Rukumazih-chamiz, Kaval" />
+    <string id="nc_solus_name" text="Sołus, Kurhan" />
+    <string id="nc_spartan_name" text="Belektar, Spartaniec" />
+    <string id="nc_swan_name" text="Lebiedź, Kartohraf" />
+    <string id="nc_thyrell_name" text="Tyreł, Załaty" />
+    <string id="nc_whitegoat_name" text="Bieły Kazioł, Pieršaprachodca" />
+    <string id="nc_yotthani_name" text="Tanar" />
+  </strings>
+</base>

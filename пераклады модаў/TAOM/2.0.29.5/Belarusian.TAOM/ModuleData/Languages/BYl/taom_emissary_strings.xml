@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--taom_emissary_strings.xml-->
+    <string id="taom_emissary_back" text="Nazad" />
+    <string id="taom_emissary_bought" text="Rekrutavana {QTY} {TROOP} za {COST} {RESOURCE}." />
+    <string id="taom_emissary_buy" text="Ja žadaju nabyć elitnych vajaroŭ." />
+    <string id="taom_emissary_cant_afford" text="Brakuje {RESOURCE} — treba {COST}." />
+    <string id="taom_emissary_confirm" text="Rekrutavać" />
+    <string id="taom_emissary_coop_guest" text="Emisar maje spravu tolki z chastami hetaj kampanii." />
+    <string id="taom_emissary_failed" text="Emisar nia zmoh zaklučyć uhodu." />
+    <string id="taom_emissary_greet" text="Šukajecie najlepšych vajaroŭ našaha narodu? Nazavicie ich, i jany vašyja — za naležnuju canu." />
+    <string id="taom_emissary_leave" text="Nia siońnia." />
+    <string id="taom_emissary_list_desc" text="Bałans: {AMOUNT} {RESOURCE}" />
+    <string id="taom_emissary_list_title" text="Elitnyja Vajary" />
+    <string id="taom_emissary_menu" text="Pahavaryć z emisaram frakcyi" />
+    <string id="taom_emissary_no_offers" text="Zaraz emisar nia maje elitnych vajaroŭ na prodaž." />
+    <string id="taom_emissary_no_resource" text="U hetym sieliščy niama emisarskaha handlu." />
+    <string id="taom_emissary_no_trade" text="Tut niama handlu elitnych vajarami hetaj frakcyi." />
+    <string id="taom_emissary_offer_afford" text="Vy možacie dazvolić sabie da {MAX}." />
+    <string id="taom_emissary_offer_cant" text="Nie chapaje {RESOURCE}." />
+    <string id="taom_emissary_offer_line" text="{NAME} — {COST} {RESOURCE}" />
+    <string id="taom_emissary_qty_desc" text="Košt kožnaha: {COST} {RESOURCE}. Vy majecie {BALANCE}." />
+    <string id="taom_emissary_qty_line" text="{QTY} (×{COST} = {TOTAL} {RESOURCE})" />
+    <string id="taom_emissary_qty_title" text="Jak mnoha {TROOP}?" />
+    <string id="taom_emissary_select" text="Abrać" />
+  </strings>
+</base>

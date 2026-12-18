@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--comment_strings.xslt-->
+    <string id="3UucAOBW" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}." />
+    <string id="62vceTar" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}." />
+    <string id="99gE1ZoY" text="Ja — {CONVERSATION_CHARACTER.LINK} z frakcyi {FACTION}." />
+    <string id="FFXqPFwl" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}, adnaho z najsłaŭniejšych rodaŭ u letapisach Vlandyjskaha karaleŭstva." />
+    <string id="JJAWbuNT" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Kažuć, naš prodak byŭ siarod tych, chto prybyŭ na załatych karablach u hetuju ziamlu z Zachadu ŭ Čas Herojaŭ. Viadoma, kali pavieryć, što ŭsie, pra kaho tak kažuć, sapraŭdy byli na tych karablach, jany b pierakulilisia ad vahi." />
+    <string id="L2GbDVja" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}, {?PLAYER.GENDER}maja pani{?}moj panie{\?}, i słužyć vam dla mianie — honar." />
+    <string id="Nq2dyiO1" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}; hetaje imia vy nieadnarazova čuli ŭ Sturhijskich sahach." />
+    <string id="PBgLvyOa" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Našyja prodki byli siarod tych, chto pryjšoŭ z dalokaj poŭnačy pa denary kniazioŭ i prysiahnuŭ abaraniać hetyja ziemli. My zastalisia viernymi toj prysiazie." />
+    <string id="S1vGzr8z" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}, kłanu Aserajaŭ." />
+    <string id="TAOM_liege_dale" text="Karol Dejłu" />
+    <string id="TAOM_liege_dale_female" text="Karaleva Dejłu" />
+    <string id="TAOM_liege_dunland" text="Brenin Dunłandu" />
+    <string id="TAOM_liege_dunland_female" text="Brenhines Dunłandu" />
+    <string id="TAOM_liege_harad" text="Taskrał Charadu" />
+    <string id="TAOM_liege_harad_female" text="Taskrał Charadu" />
+    <string id="TAOM_liege_khand" text="Chudryjah Chandu" />
+    <string id="TAOM_liege_khand_female" text="Chudryjah Chandu" />
+    <string id="TAOM_liege_rhun" text="Łoke-Kan Runu" />
+    <string id="TAOM_liege_rhun_female" text="Łoke-Kan Runu" />
+    <string id="TAOM_liege_rohan" text="Karol Marki" />
+    <string id="TAOM_liege_rohan_female" text="Karaleva Marki" />
+    <string id="U4p70l9B" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}." />
+    <string id="U770Bvy8" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Słava našaha rodu nia maje roŭnych u Batanijskich pieśniach." />
+    <string id="Ua0T0A7t" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}, adnaho sa staražytnych Batanijskich rodaŭ." />
+    <string id="WH8P3Y5F" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}." />
+    <string id="a8584KD0" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Peŭna, vy čuli imia našaha kłanu ŭ stepavych epasach. My nosim imia adnaho z 12 synoŭ vialikaj vaŭčycy, maci Chuzaitaŭ." />
+    <string id="cMO9JXvk" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Našyja ziemli — lennyja ŭładańni; naš haspadar — {LIEGE_TITLE}, i my šanujem svaje prysiahi viernaści." />
+    <string id="dC8acIya" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}." />
+    <string id="dlkg2jQf" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}, adnaho sa staražytnych Sturhijskich rodaŭ." />
+    <string id="eyxfHmCU" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Naš rod pakaleńniami słužyć karalam Vlandyi." />
+    <string id="l2nEIZV5" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}." />
+    <string id="pn79h0aj" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Naš tytuł daŭ nam sam impieratar Vortyjos. Nia toje kab u jaho byŭ vialiki vybar: tady jon byŭ pałońnikam na adnym z našych nabiehavych karabloŭ. Ale ja ŭpeŭnieny, što jon pryznaŭ šlachietnaść našaj kryvi." />
+    <string id="rhTUDKhJ" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Niama takoha Batanijskaha kłanu, jaki nie papoŭniŭ by našu kalekcyju pitnych čaraŭ čerapam adnaho sa svaich čempijonaŭ." />
+    <string id="z2yr4mc6" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}. Naš kłan pakaleńniami addana słužyć Chuzaickamu chanstvu." />
+    <string id="zZ9FQJRI" text="Ja — {CONVERSATION_CHARACTER.LINK} z kłanu {CLAN_NAME}, najstaražytniejšaha j najšlachietniejšaha z Aserajskaha radavodu." />
+  </strings>
+</base>

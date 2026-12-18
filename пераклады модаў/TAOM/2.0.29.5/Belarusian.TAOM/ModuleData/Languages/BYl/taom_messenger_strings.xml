@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--taom_messenger_strings.xml-->
+    <string id="taom_messenger_already_sent" text="Haniec užo vysłany da hetaj asoby." />
+    <string id="taom_messenger_arrived" text="Prybyŭ haniec ad {HERO_NAME}. Žadajecie pahavaryć ź im?" />
+    <string id="taom_messenger_arrived_title" text="Haniec Prybyŭ" />
+    <string id="taom_messenger_cannot_send" text="Nielha Pasłać Hanca" />
+    <string id="taom_messenger_confused" text="Haniec vyhladaje razhublenym — jon sprabavaŭ znajści kahości ŭ vašaj ža partyi!" />
+    <string id="taom_messenger_dialog_decline" text="Paśla rozdumu, nia treba." />
+    <string id="taom_messenger_dialog_decline_ack" text="Jak pažadajecie." />
+    <string id="taom_messenger_dialog_init" text="Mahčyma, paźniej mnie spatrebicca dasłać tabie paviedamleńnie. Ci mahu ja pasłać hanca?" />
+    <string id="taom_messenger_dialog_npc_accept" text="Viadoma. Ja abaviazkova prymu tvajho hanca, kali jon prybudzie." />
+    <string id="taom_messenger_dialog_send" text="Pasłać hanca ({COST} denaraŭ)" />
+    <string id="taom_messenger_dialog_sent" text="Tady budu čakać vašaha hanca." />
+    <string id="taom_messenger_disabled" text="Sistema hancoŭ vyklučanaja ŭ naładach." />
+    <string id="taom_messenger_dismiss" text="Adchilić" />
+    <string id="taom_messenger_error" text="Pamyłka Hanca" />
+    <string id="taom_messenger_hero_child" text="Uzrost {HERO_NAME} jašče zamały dla pryjomu hancoŭ." />
+    <string id="taom_messenger_hero_dead" text="{HERO_NAME} užo {?HERO_NAME.GENDER}zahinuła{?}zahinuŭ{\?}." />
+    <string id="taom_messenger_hero_fugitive" text="{HERO_NAME} va ŭciokach, {?HERO_NAME.GENDER}jaje{?}jaho{\?} nielha znajści." />
+    <string id="taom_messenger_hero_prisoner" text="{HERO_NAME} u pałonie i nia moža atrymać hanca." />
+    <string id="taom_messenger_invalid_target" text="Niapravilny adrasat." />
+    <string id="taom_messenger_lost" text="Vaš haniec trapiŭ u pastku bandytaŭ i nikoli nie dabiarecca da {HERO_NAME}." />
+    <string id="taom_messenger_lost_title" text="Haniec Stračany" />
+    <string id="taom_messenger_no_gold" text="Brakuje zołata! Vam treba {COST} denaraŭ." />
+    <string id="taom_messenger_not_available" text="Sistema hancoŭ niedastupnaja." />
+    <string id="taom_messenger_recipient_gone" text="Vaš haniec da {HERO_NAME} viarnuŭsia, nie pieradaŭšy paviedamleńnia; źviazacca ź im bolš niemahčyma." />
+    <string id="taom_messenger_sent" text="Haniec vysłany da {HERO_NAME} и prybudzie ciaham {DAYS} dzion." />
+    <string id="taom_messenger_sent_title" text="Haniec Vysłany" />
+    <string id="taom_messenger_speak" text="Pahavaryć" />
+    <string id="taom_messenger_target_unavailable" text="Ciapier z hetaj piersonaj nielha źviazacca praz hanca." />
+    <string id="taom_send_messenger" text="Pasłać Hanca" />
+  </strings>
+</base>

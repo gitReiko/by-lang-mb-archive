@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--taom_spkingdoms.xml-->
+    <string id="taom_bluecraig_desc" text="Hoblinskija padziemnyja chady Siniaj Skały ŭ Sinich Horach (Ered Luinie) na dalokim zachadzie, pobač z Šerymi Havaniami Lindanu. Asobnaje nieźličonaje vojska Hoblinaŭ, adździelenaje ad svaich rodzičaŭ z Hoblin-Horadu ŭ Imhlistych Horach, roicca siarod zachodnich skałaŭ i turbuje Elfaŭ zachodniaha bierahu." />
+    <string id="taom_bluecraig_name" text="Hobliny Siniaj Skały" />
+    <string id="taom_bluecraig_ruler_title" text="Vialiki Hoblin" />
+    <string id="taom_bluecraig_short_name" text="Siniaja Skała" />
+    <string id="taom_bluecraig_title" text="Panstva Hoblinaŭ Siniaj Skały" />
+    <string id="taom_dolguldur_desc" text="Doł Hułdur, ćviardynia cieniu i rospačy, staić złaviesnym majakom ciomnaj voli Niekramanta. Orki i brydkija istoty, što nasialajuć jahonyja hłybini, siejuć strach va ŭsich sercach." />
+    <string id="taom_dolguldur_name" text="Doł Hułdur" />
+    <string id="taom_dolguldur_ruler_title" text="Vaładar Žachu" />
+    <string id="taom_dolguldur_short_name" text="Doł Hułdur" />
+    <string id="taom_dolguldur_title" text="Niekramanstva Doł Hułduru" />
+    <string id="taom_erebor_desc" text="Samotnaja Hara, Erebor, — najvialikšaje z Hnomskich karaleŭstvaŭ na poŭnačy. Bahataja zołatam i mitryłam, jana słužyć domam rodu Duryna. Hnomy Ereboru — słavutyja ramieśniki i lutyja vajary, a ŭ ichnych zalach hučać pieśni prodkaŭ." />
+    <string id="taom_erebor_name" text="Erebor" />
+    <string id="taom_erebor_ruler_title" text="Karol" />
+    <string id="taom_erebor_short_name" text="Erebor" />
+    <string id="taom_erebor_title" text="Karaleŭstva Ereboru" />
+    <string id="taom_goblin_desc" text="Hobliny Vysokaha Pieravału rojacca ŭ tunelach pad Imhlistymi Horami — vypłod vojska, jakoje Vialiki Hoblin niekali vioŭ u boj i suprać Hnomaŭ, i suprać padarožnikaŭ. Nieźličonyja i złyja, jany vychodziać z Hoblin-Horadu rabavać hornyja darohi." />
+    <string id="taom_goblin_name" text="Hobliny" />
+    <string id="taom_goblin_ruler_title" text="Vialiki Hoblin" />
+    <string id="taom_goblin_short_name" text="Hobliny" />
+    <string id="taom_goblin_title" text="Panstva Hoblinaŭ Vysokaha Pieravału" />
+    <string id="taom_gundabad_desc" text="Hundabad, staražytnaja i zmročnaja ćviardynia Orkaŭ, staić bastyjonam dzikaści i panavańnia. Orki Hundabadu, vyviedzienyja dla vajny i chaosu, źbirajucca pad akryvaŭlenymi ściahami." />
+    <string id="taom_gundabad_name" text="Hundabad" />
+    <string id="taom_gundabad_ruler_title" text="Vojskavod" />
+    <string id="taom_gundabad_short_name" text="Hundabad" />
+    <string id="taom_gundabad_title" text="Hundabad" />
+    <string id="taom_isengard_desc" text="Izienhard, ćviardynia Biełaha Čaradzieja Sarumana, staić bastyjonam ułady i ambicyjaŭ. Uruk-chai iduć pad ściaham Biełaj Ruki, i niama roŭnych ichnaj dyscyplinie dy dzikaści." />
+    <string id="taom_isengard_name" text="Izienhard" />
+    <string id="taom_isengard_ruler_title" text="Vojskavod" />
+    <string id="taom_isengard_short_name" text="Izienhard" />
+    <string id="taom_isengard_title" text="Vaładarstva Izienhardu" />
+    <string id="taom_lindon_desc" text="Lindan, zialonaja ziamla na zachad ad Sinich Horaŭ, — apošniaje panstva Vysokich Elfaŭ na bierahach Mižziemja. Z Šerych Havaniaŭ Mitłandu biełyja karabli płyvuć na Zachad, a Kirdan Karabielnik pilnuje zhasłaje śviatło Eldaraŭ." />
+    <string id="taom_lindon_name" text="Lindan" />
+    <string id="taom_lindon_ruler_title" text="Vaładar Havaniaŭ" />
+    <string id="taom_lindon_short_name" text="Lindan" />
+    <string id="taom_lindon_title" text="Vysokaje Panstva Lindanu" />
+    <string id="taom_lothlorien_desc" text="Załaty Les prytuliŭsia pamiž Srebnaj Žyłaj i mahutnym Anduinam. Abaronieny volaj Haładryel i Kieleborna, jon staić bastyjonam Elfijskaj hracyi i supracivu — ziamloj, jakuju nia kranaje čas i dzie nie apadaje liście." />
+    <string id="taom_lothlorien_name" text="Łatłoryjen" />
+    <string id="taom_lothlorien_ruler_title" text="Pani" />
+    <string id="taom_lothlorien_short_name" text="Łatłoryjen" />
+    <string id="taom_lothlorien_title" text="Karaleŭstva Łatłoryjenu" />
+    <string id="taom_mirkwood_desc" text="Lasnoje Panstva Zmročnaha Lesu za hady pieražyło šmat biedaŭ. Pad kiraŭnictvam Tranduiła Lasnyja Elfy stali zamknionymi i naściarožanymi da čužyncaŭ. Ale ŭ sercy Tranduiła ŭsio jašče haryć ahoń, zapaleny ŭ staražytnyja dni Pieršaj Epochi." />
+    <string id="taom_mirkwood_name" text="Łoshalen" />
+    <string id="taom_mirkwood_ruler_title" text="Aran" />
+    <string id="taom_mirkwood_short_name" text="Zmročny Les" />
+    <string id="taom_mirkwood_title" text="Panstva Zmročnaha Lesu" />
+    <string id="taom_mistymountainorcs_desc" text="Orčaje Vojska Imhlistych Horaŭ utrymlivaje vysokija miaściny i hłybokija padziamielli ad hary Hram da bramaŭ Moryi. Vyviedzienyja dla vajny siarod chałodnych viaršyniaŭ, jany adhukajucca na zaklik Cieniu i prahnuć viarnuć hory sabie." />
+    <string id="taom_mistymountainorcs_name" text="Orki Imhlistych Horaŭ" />
+    <string id="taom_mistymountainorcs_ruler_title" text="Vojskavod" />
+    <string id="taom_mistymountainorcs_short_name" text="Imhlistyja Orki" />
+    <string id="taom_mistymountainorcs_title" text="Vojska Orkaŭ Imhlistych Horaŭ" />
+    <string id="taom_rivendell_desc" text="Schavany hłyboka ŭ ciaśninach Imhlistych Horaŭ, Ryviendeł — Apošni Ŭtulny Dom na ŭschod ad Mora. Zasnavany Ełrondam Paŭelfam, jon słužyć prystankam ad narastajučaj ciemry, miescam lekavańnia, padańniaŭ i cichaj siły." />
+    <string id="taom_rivendell_name" text="Imładrys" />
+    <string id="taom_rivendell_ruler_title" text="Pan" />
+    <string id="taom_rivendell_short_name" text="Imładrys" />
+    <string id="taom_rivendell_title" text="Prytułak Imładrysu" />
+    <string id="taom_umbar_desc" text="Umbar, ciomnaja havań karsaraŭ, — panstva, prasiaknutaje marskoj mahutnaściu i zdradlivymi ambicyjami. Karsary rabujuć bierahi Mižziemja, siejučy strach svaimi chutkimi karablami." />
+    <string id="taom_umbar_name" text="Umbar" />
+    <string id="taom_umbar_ruler_title" text="Karol Karsaraŭ" />
+    <string id="taom_umbar_short_name" text="Umbar" />
+    <string id="taom_umbar_title" text="Havań Umbaru" />
+  </strings>
+</base>

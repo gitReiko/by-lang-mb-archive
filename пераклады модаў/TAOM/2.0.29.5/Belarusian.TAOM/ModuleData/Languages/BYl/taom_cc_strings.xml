@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--taom_cc_strings.xml-->
+    <string id="taom_cc_career_desc" text="Vaš dośvied vyznačyŭ vaš šlach. Abiarycie karjeru, što stanie asnovaj vašaj lehiendy." />
+    <string id="taom_cc_career_none" text="Bieź śpiecyjalizacyi" />
+    <string id="taom_cc_career_none_desc" text="Vy jašče nie abrali peŭnaha šlachu. Vašu karjeru vyznačać vašy ŭčynki ŭ śviecie." />
+    <string id="taom_cc_career_title" text="Karjera" />
+    <string id="taom_cc_taom_adulthood_aserai_1_desc" text="Vojska Charadrym rušyła na Hondar, i vy jechali na čale bajavoj kałony, udzielničajučy ŭ sutyčkach, što rasčyščali šlach. Kali vialikaja bitva skončyłasia, Čorny Źmiej viedaŭ vaša imia — prynamsi, kali vyžyli tyja, chto moh jamu raskazać." />
+    <string id="taom_cc_taom_adulthood_aserai_1_text" text="Vy jechali ŭ avanhardzie Čornaha Źmieja padčas pachodu na poŭnač." />
+    <string id="taom_cc_taom_adulthood_aserai_2_desc" text="Karavan vioz daninu, i varožyja plamiony dvojčy napadali na jaho. Abodva razy vy bilisia ŭ pieršych šerahach i padtrymlivali paradak u kałonie. Mumak dajšoŭ, danina była dastaŭlenaja, a handlary zapłacili vam biez sprečak — heta była ichnaja najvyšejšaja pachvała." />
+    <string id="taom_cc_taom_adulthood_aserai_2_text" text="Vy biaśpiečna praviali karavan z Mumakam praz varožyja ŭnutranyja ziemli pustelni." />
+    <string id="taom_cc_taom_adulthood_aserai_3_desc" text="Kroŭnaja pomsta ciahnułasia try hady i abychodziłasia abodvum plamionam daražej, čym jany pryznavali. Vy paprasili słova na schodzie, bieź lišnich pačućciaŭ vykłali ličby i prapanavali ŭmovy, jakija nikomu nie padabalisia, ale zadavalniali abodva baki. Ich pryniali." />
+    <string id="taom_cc_taom_adulthood_aserai_3_text" text="Vy damovilisia pra mir pamiž dvuma varožymi pustelnymi plamionami." />
+    <string id="taom_cc_taom_adulthood_aserai_4_desc" text="Arašalnyja kanały nie pašyrali ŭžo cełaje pakaleńnie. Vy ahladzieli miascovaść, prapanavali novaje adhalinavańnie, arhanizavali pracu i skončyli budaŭnictva da viasnovych pavodak. Aazis daŭ udvaja bolšy ŭradžaj, čym letaś. Try inšyja sieliščy prysłali pasłancaŭ, kab daviedacca, jak heta ŭdałosia." />
+    <string id="taom_cc_taom_adulthood_aserai_4_text" text="Vy pašyryli arašalnuju sietku aazisu i padvoili jahony ŭradžaj." />
+    <string id="taom_cc_taom_adulthood_aserai_5_desc" text="Aazis ličyli lehiendaj. Vy vyvučyli staryja apoviedy, znajšli hieahrafičnyja padkazki i rušyli ŭ hłyb pustelni z zapasam vady na dziesiać dzion. Na dziaviaty dzień vy jaho znajšli. Viartańnie zaniało bolš času, čym čakałasia, ale ŭžo ŭ toj samy siezon paznačanym vami šlacham tudy pajšli karavany." />
+    <string id="taom_cc_taom_adulthood_aserai_5_text" text="Vy samastojna prajšli hłybokuju pustelniu i znajšli stračany aazis, zhadany ŭ starych tekstach." />
+    <string id="taom_cc_taom_adulthood_aserai_6_desc" text="Varožaje plemia hadami bahacieła dziakujučy niavyhadnym mytnym pahadnieńniam, naviazanym vašym handlovym šlacham. Vy ceły siezon vyvučali raskład jahonych karavanaŭ, abrali słušny momant u hłybokaj pustelni i viarnuli zabranaje. Vaša plemia ličyła heta spraviadlivaściu; varožaje nazyvała inačaj." />
+    <string id="taom_cc_taom_adulthood_aserai_6_text" text="Vy abrabavali karavan sa skarbam varožaha plemieni i razdali zdabyču svajmu." />
+    <string id="taom_cc_taom_adulthood_battania_1_desc" text="Zahon napaŭ na čatyry sieliščy, i rejndžary nijak nie mahli jaho złavić. Vy zaŭvažyli zakanamiernaść, vyznačyli nastupnuju cel i rušyli napiarejmy. Troje rejndžaraŭ, što byli z vami, potym pryznalisia, što nie čakali słušnaści vašaha mierkavańnia. Ale vy nie pamylilisia." />
+    <string id="taom_cc_taom_adulthood_battania_1_text" text="Vy vysačyli i źniščyli Orčy zahon, što rabavaŭ sieliščy Paŭnočnych Uzhorkaŭ." />
+    <string id="taom_cc_taom_adulthood_battania_2_desc" text="Da dapamohi było try dni šlachu, kali kamieniapad pakalečyŭ dvuch rejndžaraŭ z patrula. Vy apracavali najciažejšyja rany, zbudavali schovišča z taho, što znajšłosia ŭ harach, i adzinaccać dzion padtrymlivali žyćcio atradu, pakul vas nie znajšli rataŭniki. Usie viarnulisia dadomu." />
+    <string id="taom_cc_taom_adulthood_battania_2_text" text="Vy dapamahli atradu z paranienymi pieražyć zimu ŭ Imhlistych Horach." />
+    <string id="taom_cc_taom_adulthood_battania_3_desc" text="Pieravał byŭ taki vuzki, što jaho moh utrymać adzin čałaviek, i niechta musiŭ zastacca. Vy dobraachvotna ŭzialisia za heta, dastatkova doŭha strymlivali Orkaŭ, a potym adstupili ŭmoŭlenym šlacham. Atrad vybraŭsia. Vy taksama, choć pra toje, jak heta ŭdałosia, havaryć nie zachacieli." />
+    <string id="taom_cc_taom_adulthood_battania_3_text" text="Vy samastojna ŭtrymlivali horny pieravał suprać Orčaha patrula, kab dać atradu čas adstupić." />
+    <string id="taom_cc_taom_adulthood_battania_4_desc" text="Šlach zabieśpiačeńnia sielišča byŭ pierarezany, a pryłady vychodzili z ładu. Vy acanili, što možna adnavić, adabrali najlepšy materyjał sa złamanych rečaŭ i pierakavali jaho ŭ prydatny ryštunak. Kali zabieśpiačeńnie adnaviłasia, troje rejndžaraŭ addali pieravahu vašaj pracy pierad novymi vyrabami." />
+    <string id="taom_cc_taom_adulthood_battania_4_text" text="Vy vykavali ryštunak z uratavanych Dunedajnskich materyjałaŭ, jaki pieražyŭ usie novyja vyraby." />
+    <string id="taom_cc_taom_adulthood_battania_5_desc" text="Siem patruloŭ šukali i ničoha nie znajšli. Vy pajšli inšym šlacham: sačyli za tym, što paźbiahała Orkaŭ, zaŭvažali maŭčańnie ptušak i prabieły ŭ vaŭčynych śladach. Lahier byŭ tam, dzie ŭsie hetyja prabieły sychodzilisia. Rejndžary jaho źniščyli." />
+    <string id="taom_cc_taom_adulthood_battania_5_text" text="Vy znajšli schavany Orčy lahier, ź jakoha ŭžo hod rabavali Vietranyja Ŭzhorki." />
+    <string id="taom_cc_taom_adulthood_battania_6_desc" text="Dunedajny nazirali za Šyram z-za jahonych miežaŭ, ale časam źviestki patrabavali bližejšaha nazirańnia. Vy ŭvajšli, try dni chadzili pa sielskich ziemlach, sabrali patrebnaje i syšli, nie patryvožyŭšy nivodnaj sadovaj bramki. Chobity ničoha nie daviedalisia. U hetym i byŭ sens." />
+    <string id="taom_cc_taom_adulthood_battania_6_text" text="Vy dvojčy prajšli praz Šyr, i nivodny Chobit nie zaŭvažyŭ vašaj prysutnaści." />
+    <string id="taom_cc_taom_adulthood_bluecraig_1_desc" text="Turnir składaŭsia z troch žorstkich raŭndaŭ u hałoŭnaj zali. Na ŭvachodzie nichto nie ličyŭ vas favarytam, a na vychadzie ŭ vas byli srebny branzalet vajennaha pravadyra i lepšaje spalnaje miesca. Hetaja pieramoha pryniesła vam bolš pavahi inšych udzielnikaŭ, čym usie raniejšyja ŭčynki." />
+    <string id="taom_cc_taom_adulthood_bluecraig_1_text" text="Vy pieramahli na Vialikim Hornym Turniry i stali kampańjonam vajennaha pravadyra." />
+    <string id="taom_cc_taom_adulthood_bluecraig_2_desc" text="Paŭdniovy kłan mieŭ žaleza, ale nia mieŭ kavaloŭ. U Siniaj Skały byli ramieśniki, ale nie stavała ježy i futraŭ. Vy naładzili pieršy abmien, vyznačyli ŭmovy i dastatkova doŭha nie davali bakam pierabić adzin adnaho, kab uhoda stała zvykłaj spravaj. Vajenny pravadyr daŭ vam dolu prybytku." />
+    <string id="taom_cc_taom_adulthood_bluecraig_2_text" text="Vy naładzili prybytkovy handal zbrojaj z paŭdniovym Orčym kłanam." />
+    <string id="taom_cc_taom_adulthood_bluecraig_3_desc" text="Abvał zamknuŭ vosiem Orkaŭ u nižniaj halerei. Vy acanili raźmierkavańnie nahruzki, kiravali ŭmacavańniem sklapieńnia i vyvieli rabočych u biaśpieku, pierš čym druhi abvał moh ich zabić. Inžyner vajennaha pravadyra addaŭ vam čarciažy." />
+    <string id="taom_cc_taom_adulthood_bluecraig_3_text" text="Vy ŭmacavali nižnija halerei šachty paśla častkovaha abvału." />
+    <string id="taom_cc_taom_adulthood_bluecraig_4_desc" text="Hnomy ŭmacavali pieravał, jakim Siniaja Skała karystałasia dla zimovych nabiehaŭ, i pazbavili haru zdabyčy na ceły siezon. Vy splanavali šturm, uznačalili avanhard i źnieśli bramu zastavy adnym naciskam. Pieravał znoŭ adkryŭsia. Hnomy nie viarnulisia." />
+    <string id="taom_cc_taom_adulthood_bluecraig_4_text" text="Vy ŭznačalili nabieh, što źniščyŭ Hnomskuju zastavu ŭ Šerych Horach." />
+    <string id="taom_cc_taom_adulthood_bluecraig_5_desc" text="Hnomy niešta nanasili na mapy ŭ Šerych Horach, i Siniaj Skale treba było viedać što. Vy nieprykmietna išli za imi praz vysokija pieravały, dačakalisia stajanki, zabrali mapy i viarnulisia ŭ ćviardyniu raniej, čym jany ŭźniali tryvohu." />
+    <string id="taom_cc_taom_adulthood_bluecraig_5_text" text="Vy čatyry dni sačyli za Hnomskim vyviednym zahonam i prynieśli jahonyja mapy." />
+    <string id="taom_cc_taom_adulthood_bluecraig_6_desc" text="Supiernik dva hady pieraškadžaŭ vašamu prasoŭvańniu podkupam i lepšymi suviaziami. Vy vyśvietlili, što jon cenić, zrabili tak, kab patrebnyja rečy apynulisia nia tam i nia ŭ toj čas, i «znajšli» ich u słušny momant. Da kanca miesiaca jahonaje miesca ŭžo było vašym." />
+    <string id="taom_cc_taom_adulthood_bluecraig_6_text" text="Vy abvinavacili supiernika-vojskavoda ŭ padstrojenym kradziažy i zaniali jahonaje miesca." />
+    <string id="taom_cc_taom_adulthood_dolguldur_1_desc" text="Elfijskija pamiežnyja vartaŭniki dva siezony ŭtrymlivali podstupy. Vy znajšli prabieł u źmienach varty, raźličyli pierachod da chviliny i praviali patrul tudy i nazad biez strataŭ. Haspadary cieniaŭ adznačyli vašu spravazdaču i dali vam stały zahon pad kamandu." />
+    <string id="taom_cc_taom_adulthood_dolguldur_1_text" text="Vy kamandavali patrulom, što pieršym prarvaŭ paŭnočnuju abaronu Zmročnaha Lesu." />
+    <string id="taom_cc_taom_adulthood_dolguldur_2_desc" text="Praviaralniki Niekramanta zabrakavali dźvie papiarednija partyi vyrabaŭ kavaloŭ ćviardyni. Vy źmianili praces vypłaŭki, nie dapuścili chibaŭ u zahartoŭcy i zdali partyju, jakuju praviaralnik moŭčki ahladzieŭ i ŭchvaliŭ. Heta było pieršaje takoje ŭchvaleńnie za try hady." />
+    <string id="taom_cc_taom_adulthood_dolguldur_2_text" text="Vy vykavali zbroju ź cieniavoj stali, jakaja prajšła Saŭronavu pravierku jakaści." />
+    <string id="taom_cc_taom_adulthood_dolguldur_3_desc" text="Praca spyniłasia na ceły siezon praz prasočvańnie hruntovych vodaŭ i nienadziejnyja padpory. Vy pierarabili vodaadvod, zamianili paškodžanyja belki i skončyli ŭzrovień u novy termin. Nahladčyki Niekramanta pierasialili viaźniaŭ na tym samym tydni." />
+    <string id="taom_cc_taom_adulthood_dolguldur_3_text" text="Vy skončyli pašyreńnie najnižejšaha ŭzroŭniu viaźnicy ćviardyni." />
+    <string id="taom_cc_taom_adulthood_dolguldur_4_desc" text="Źviestki, zdabytyja ŭ Elfijskaha vartaŭnika, apisvali ŭvieś raskład źmienaŭ uschodniaha pamiežnaha patrula Tranduiła. Heta była najkaryśniejšaja stratehičnaja infarmacyja, atrymanaja Doł Hułduram za hod. Nichto nie pytaŭsia, jak vy vyvieźli pałonnaha. Vy nie tłumačyli." />
+    <string id="taom_cc_taom_adulthood_dolguldur_4_text" text="Vy prarvali Elfijskuju vonkavuju vartu i ŭziali pałonnaha dla dopytu." />
+    <string id="taom_cc_taom_adulthood_dolguldur_5_desc" text="Pracujučy samastojna niekalki siezonaŭ, vy skłali poŭnuju karcinu raźmiaščeńnia siłaŭ na paŭdniovaj miažy Tranduiła. Atrymanaja mapa dała strateham Doł Hułduru toje, čaho jany nikoli nia mieli: ŭpeŭnienaść. Ahienty Niekramanta karystalisia joju dva hady." />
+    <string id="taom_cc_taom_adulthood_dolguldur_5_text" text="Za šeść miesiacaŭ vy nanieśli na mapu šlachi Elfijskich patruloŭ u paŭdniovym Zmročnym Lesie." />
+    <string id="taom_cc_taom_adulthood_dolguldur_6_desc" text="Try miesiacy ŭ zalach Tranduiła pad čužym imiem dazvolili vam pačuć razmovy, jakich nia čuŭ nivodzin ahient Doł Hułduru. Vy viarnulisia ź imionami, planami i źviestkami pra suviazi, jakimi haspadary cieniaŭ skarystalisia dla stratehii nastupnaha siezonu. Hety dośvied niečakana mnoha raskazaŭ vam pra Elfaŭ." />
+    <string id="taom_cc_taom_adulthood_dolguldur_6_text" text="Vy pranikli da pałacu Elfijskaha Karala pad vyhladam handlara i paviedamili pra pačutaje." />
+    <string id="taom_cc_taom_adulthood_empire_1_desc" text="Troje pravadyroŭ nie razmaŭlali miž saboj cełaje pakaleńnie, i Rochirym raźličvali na ichny razład. Vy tydzień jeździli pamiž lahierami, kazali patrebnyja rečy patrebnym ludziam u patrebnym paradku, i ŭ dzień prybyćcia karnaj ekspedycyi try kłany razam stajali na chrybcie. Rochirym paviarnuli nazad." />
+    <string id="taom_cc_taom_adulthood_empire_1_text" text="Vy abjadnali try varožyja kłany suprać karnaj ekspedycyi Rochiryma." />
+    <string id="taom_cc_taom_adulthood_empire_2_desc" text="Uradžaj zahinuŭ, a zimovyja zapasy byli małyja. Vy samastojna pajšli ŭ Izienhard, pahavaryli z patrebnym čałaviekam i viarnulisia sa zbožžam u abmien na žaleznuju rudu, što hadami lažała ŭ kłanu. Pravadyr byŭ ździŭleny; kłan atrymaŭ ježu." />
+    <string id="taom_cc_taom_adulthood_empire_2_text" text="Vy naładzili handal ź Izienhardam, dziakujučy jakomu vaš kłan pieražyŭ zimu biaz hoładu." />
+    <string id="taom_cc_taom_adulthood_empire_3_desc" text="Vieršniki ŭhnali plemiannuju žyviołu kłanu, pierš čym niechta ŭźniaŭ tryvohu. Vy sabrali šaścioch ludziej, usiu noč išli pa śladach zahonu, dahnali jaho na brodzie praź Izen i viarnuli žyviołu da ranicy. Pravadyr dadaŭ vaša imia na kamieni ćviardyni." />
+    <string id="taom_cc_taom_adulthood_empire_3_text" text="Vy adbili nabieh Rochiryma na žyviołu i viarnuli skradzieny statak." />
+    <string id="taom_cc_taom_adulthood_empire_4_desc" text="Staraja zala prastajała try pakaleńni, pierš čym vieršniki jaje spalili. Vy sprajektavali novuju, arhanizavali narychtoŭku draŭniny i sami ŭznačalili budoŭlu. Ciapierašniaja zala macniejšaja i bolšaja za zharełuju. U hetym i byŭ sens." />
+    <string id="taom_cc_taom_adulthood_empire_4_text" text="Vy zbudavali kłanavuju zalu zamiest spalenaj Rochirymam." />
+    <string id="taom_cc_taom_adulthood_empire_5_desc" text="Zahonu treba było dabracca da paŭdniovych podstupaŭ, abminuŭšy adkrytuju miascovaść, dzie jaho mahli zaŭvažyć patruli Rochiryma. Adziny šlach išoŭ uzdoŭž miažy Fanharnu. Vy praviali jaho za dźvie nočy, zachoŭvajučy cišyniu i nie tryvožačy Entaŭ. Abiedźvie hrupy zastalisia ŭ biaśpiecy, chacia heta było zusim nie harantavana." />
+    <string id="taom_cc_taom_adulthood_empire_5_text" text="Vy praviali Dunłandzki zahon uzdoŭž uskrainy Fanharnu, nie straciŭšy nivodnaha čałavieka." />
+    <string id="taom_cc_taom_adulthood_empire_6_desc" text="Vašym suviaznym byŭ niezadavoleny koniuch, jaki prahnuŭ hrošaj bolš, čym zachoŭvaŭ viernaść Marcy. Vy aściarožna naładzili suviaź i atrymali raskłady patruloŭ na dva siezony za sumu, jakuju pravadyr paličyŭ ścipłaj. Uvieś nastupny hod kłan chadziŭ u nabiehi bieź pieraškodaŭ." />
+    <string id="taom_cc_taom_adulthood_empire_6_text" text="Vy zdabyli vajskovyja plany Rochiryma praz suviaznoha ŭ Edarasie." />
+    <string id="taom_cc_taom_adulthood_erebor_1_desc" text="Viartajučysia z dalokaha patrula, vy natrapili na Orčy zahon, jaki abminuŭ vartu. Času klikać dapamohu nie było. Vy ŭtrymlivali vuzkuju ściežku siakieraj, pakul tryvoha nie dajšła da bramy. Troje Orkaŭ da jaje nie dajšli." />
+    <string id="taom_cc_taom_adulthood_erebor_1_text" text="Vy samastojna adbili Orčy nabieh u pieradhorjach." />
+    <string id="taom_cc_taom_adulthood_erebor_2_desc" text="Umovy vyvazu žaleza z Ereboru nie pierahladalisia ad času viartańnia Hary. Vy vyjavili niaroŭnaść, sabrali fakty i tak jasna vykłali spravu kiraŭniku haspadarki karala Daina, što pahadnieńnie pierahledzieli ciaham miesiaca." />
+    <string id="taom_cc_taom_adulthood_erebor_2_text" text="Vy zaklučyli najlepšaje handlovaje pahadnieńnie z Dejłam za cełaje pakaleńnie." />
+    <string id="taom_cc_taom_adulthood_erebor_3_desc" text="Staryja mapy pakazvali abvał, ale vy išli na huk vady ŭ hłybini kamieniu i znajšli cełuju halereju za zavałam. Mitryłavaja žyła ŭ joj była ścipłaja, ale inžynery, što jaje nanieśli na mapu, dadali vaša imia ŭ zapis daśledavańnia." />
+    <string id="taom_cc_taom_adulthood_erebor_3_text" text="Vy adšukali stračanuju halereju i adkryli novuju mitryłavuju žyłu." />
+    <string id="taom_cc_taom_adulthood_erebor_4_desc" text="Kali Orčaje vojska ŭvarvałasia ŭ nižnija bramy, vy ŭtrymali svoj učastak ściany ščytoŭ, pakul inšyja padavalisia nazad, i dali čas padrychtavać kontrataku. Kapitan Daina ŭpisaŭ vaša imia ŭ bajavy letapis — dla Hnoma heta amal paezija." />
+    <string id="taom_cc_taom_adulthood_erebor_4_text" text="Vy ŭtrymali ścianu ščytoŭ u Bitvie pad Haroj." />
+    <string id="taom_cc_taom_adulthood_erebor_5_desc" text="U knihach uliku ad času viartańnia Hary nie sychodzilisia sumy, a straty nichto nia moh rastłumačyć. Vy try miesiacy źviarali zapisy i vyjavili pamyłku: prosty chibny pieralik, što paŭtaraŭsia ŭ zapisach dvaccać hadoŭ. Karaleŭski skarbnik pacisnuŭ vam ruku." />
+    <string id="taom_cc_taom_adulthood_erebor_5_text" text="Vy ŭparadkavali rachunki skarbnicy paśla šmathadovaj błytaniny." />
+    <string id="taom_cc_taom_adulthood_erebor_6_desc" text="Zahon trojčy napadaŭ z adnaho kirunku i źnikaŭ, pierš čym jaho mahli pieraśledavać. Vy samastojna pajšli ŭ sasnovy les, znajšli lahier, padličyli vorahaŭ, nakreślili podstupy i viarnulisia sa spravazdačaj, jakoj harnizon paśpieŭ skarystacca." />
+    <string id="taom_cc_taom_adulthood_erebor_6_text" text="Vy vysačyli Orčy zahon da jaho łohava i paznačyli jaho dla varty." />
+    <string id="taom_cc_taom_adulthood_goblin_1_desc" text="Turnir składaŭsia z troch žorstkich raŭndaŭ u hałoŭnaj zali. Na ŭvachodzie nichto nie ličyŭ vas favarytam, a na vychadzie ŭ vas byli srebny branzalet vajskovaha pravadyra i lepšaje spalnaje miesca. Hetaja pieramoha pryniesła vam bolš pavahi inšych udzielnikaŭ, čym usie raniejšyja ŭčynki." />
+    <string id="taom_cc_taom_adulthood_goblin_1_text" text="Vy pieramahli na Vialikim Hornym Turniry i stali kampańjonam vajskovaha pravadyra." />
+    <string id="taom_cc_taom_adulthood_goblin_2_desc" text="Paŭdniovy kłan mieŭ žaleza, ale nia mieŭ kavaloŭ. U Hoblin-Horadzie byli ramieśniki, ale nie stavała ježy i futraŭ. Vy naładzili pieršy abmien, vyznačyli ŭmovy i dastatkova doŭha nie davali bakam pierabić adzin adnaho, kab uhoda stała zvykłaj spravaj. Vajskovy pravadyr daŭ vam dolu prybytku." />
+    <string id="taom_cc_taom_adulthood_goblin_2_text" text="Vy naładzili prybytkovy handal zbrojaj z paŭdniovym Orčym kłanam." />
+    <string id="taom_cc_taom_adulthood_goblin_3_desc" text="Abvał zamknuŭ vosiem Orkaŭ u nižniaj halerei. Vy acanili raźmierkavańnie nahruzki, kiravali ŭmacavańniem sklapieńnia i vyvieli rabočych u biaśpieku, pierš čym druhi abvał moh ich zabić. Inžyner vajskovaha pravadyra addaŭ vam čarciažy." />
+    <string id="taom_cc_taom_adulthood_goblin_3_text" text="Vy ŭmacavali nižnija halerei šachty paśla častkovaha abvału." />
+    <string id="taom_cc_taom_adulthood_goblin_4_desc" text="Hnomy ŭmacavali pieravał, jakim Hoblin-Horad karystaŭsia dla zimovych nabiehaŭ, i pazbavili haru zdabyčy na ceły siezon. Vy splanavali šturm, uznačalili avanhard i źnieśli bramu zastavy adnym naciskam. Pieravał znoŭ adkryŭsia. Hnomy nie viarnulisia." />
+    <string id="taom_cc_taom_adulthood_goblin_4_text" text="Vy ŭznačalili nabieh, što źniščyŭ Hnomskuju zastavu ŭ Šerych Horach." />
+    <string id="taom_cc_taom_adulthood_goblin_5_desc" text="Hnomy niešta nanosili na mapy ŭ Šerych Horach, i Hoblin-Horadu treba było viedać što. Vy nieprykmietna išli za imi praz vysokija pieravały, dačakalisia stajanki, zabrali mapy i viarnulisia ŭ ćviardyniu raniej, čym jany ŭźniali tryvohu." />
+    <string id="taom_cc_taom_adulthood_goblin_5_text" text="Vy čatyry dni sačyli za Hnomskim vyviednym zahonam i prynieśli jahonyja mapy." />
+    <string id="taom_cc_taom_adulthood_goblin_6_desc" text="Supiernik dva hady pieraškadžaŭ vašamu prasoŭvańniu podkupam i lepšymi suviaziami. Vy vyśvietlili, što jon cenić, zrabili tak, kab patrebnyja rečy apynulisia nia tam i nia ŭ toj čas, i «znajšli» ich u słušny momant. Da kanca miesiaca jahonaje miesca ŭžo było vašym." />
+    <string id="taom_cc_taom_adulthood_goblin_6_text" text="Vy abvinavacili supiernika-vojskavoda ŭ padstrojenym kradziažy i zaniali jahonaje miesca." />
+    <string id="taom_cc_taom_adulthood_gondor_1_desc" text="Kali Mordar mocna nacisnuŭ z-za raki, vy ŭtrymlivali svoj učastak mosta da zahadu adstupić. Kapitan z pachvałoj nazvaŭ vaša imia hieraldu Namieśnika, a vajary vašaha zahonu zapomnili vaš učynak u toj dzień." />
+    <string id="taom_cc_taom_adulthood_gondor_1_text" text="Vy vyznačylisia padčas abarony Ashilijatu." />
+    <string id="taom_cc_taom_adulthood_gondor_2_desc" text="Kali zasucha pahražała navakolnym haspadarkam, vy damovilisia z handlovymi damami navat z dalokaha Piełarhiru, kab haradzkija śvirny zastavalisia poŭnymi ŭsiu ciažkuju zimu. Kamierhier Namieśnika zapomniŭ vaša imia dla budučaj słužby." />
+    <string id="taom_cc_taom_adulthood_gondor_2_text" text="Vy zaklučyli žyćciova važnuju damovu na pastaŭku zbožža ŭ Minas Tyryt." />
+    <string id="taom_cc_taom_adulthood_gondor_3_desc" text="Kali z Efel Duatu vyjšli nalotniki, vy skaardynavali miascovaje apałčeńnie dla achovy žniacoŭ i sabrali ŭradžaj, pierš čym sapsavałasia nadvorje. Starastam dahetul pomnicca hod, kali niechta narešcie daŭ rady hetaj spravie." />
+    <string id="taom_cc_taom_adulthood_gondor_3_text" text="Vy arhanizavali žnivo ŭ Pielenory pad pahrozaj Orčych nabiehaŭ." />
+    <string id="taom_cc_taom_adulthood_gondor_4_desc" text="Kapitan čuŭ pra vašu pracu i zamoviŭ mieč dla ŭračystaści svajho pavyšeńnia. Kali jon ahaliŭ jaho pierad sabranaj vartaj i klinok čysta zaźvinieŭ, vy zrazumieli, što ramiastvo ŭznaharodziła vas za kožnuju ciažkuju ranicu ŭ kavalskim kvartale." />
+    <string id="taom_cc_taom_adulthood_gondor_4_text" text="Vy vykavali klinok, jaki ŭručyli kapitanu Viežavaj Varty." />
+    <string id="taom_cc_taom_adulthood_gondor_5_desc" text="Kali patrul adrezali na ŭschod ad Anduinu, vy praviali jaho ściežkaj, jakoj nia viedaŭ nivodny Orčy vyviednik, i nia stracili nivodnaha čałavieka. Pamočnik Faramira ścisnuŭ vašu ruku pa viartańni i skazaŭ, što bolš ničoha kazać nia treba." />
+    <string id="taom_cc_taom_adulthood_gondor_5_text" text="Vy praviali zahon rejndžaraŭ praz Orčaje atačeńnie ŭ Itylijenie." />
+    <string id="taom_cc_taom_adulthood_gondor_6_desc" text="Miesiacami kantrabanda išła praz ruiny Ashilijatu ŭ Minas Tyryt, i nichto nia viedaŭ jak. Vy nanieśli šlachi na mapu, vyjavili zavadatara i pieradali ŭsiu sietku haradzkoj varcie. Uznaharody chapiła na vaš pieršy sapraŭdny mieč." />
+    <string id="taom_cc_taom_adulthood_gondor_6_text" text="Vy vykryli kantrabandysckuju sietku ŭ nižnim horadzie." />
+    <string id="taom_cc_taom_adulthood_gundabad_1_desc" text="Turnir składaŭsia z troch žorstkich raŭndaŭ u hałoŭnaj zali. Na ŭvachodzie nichto nie ličyŭ vas favarytam, a na vychadzie ŭ vas byli srebny branzalet vajskovaha pravadyra i lepšaje spalnaje miesca. Hetaja pieramoha pryniesła vam bolš pavahi inšych udzielnikaŭ, čym usie raniejšyja ŭčynki." />
+    <string id="taom_cc_taom_adulthood_gundabad_1_text" text="Vy pieramahli na Vialikim Hornym Turniry i stali kampańjonam vajskovaha pravadyra." />
+    <string id="taom_cc_taom_adulthood_gundabad_2_desc" text="Paŭdniovy kłan mieŭ žaleza, ale nia mieŭ kavaloŭ. U Hundabadzie byli kavali, ale nie stavała ježy i futraŭ. Vy naładzili pieršy abmien, vyznačyli ŭmovy i dastatkova doŭha nie davali bakam pierabić adzin adnaho, kab uhoda stała zvykłaj spravaj. Vajskovy pravadyr daŭ vam dolu prybytku." />
+    <string id="taom_cc_taom_adulthood_gundabad_2_text" text="Vy naładzili prybytkovy handal zbrojaj z paŭdniovym Orčym kłanam." />
+    <string id="taom_cc_taom_adulthood_gundabad_3_desc" text="Abvał zamknuŭ vosiem Orkaŭ u nižniaj halerei. Vy acanili raźmierkavańnie nahruzki, kiravali ŭmacavańniem sklapieńnia i vyvieli rabočych u biaśpieku, pierš čym druhi abvał moh ich zabić. Inžyner vajskovaha pravadyra addaŭ vam čarciažy." />
+    <string id="taom_cc_taom_adulthood_gundabad_3_text" text="Vy ŭmacavali nižnija halerei šachty paśla častkovaha abvału." />
+    <string id="taom_cc_taom_adulthood_gundabad_4_desc" text="Hnomy ŭmacavali pieravał, jakim Hundabad karystaŭsia dla zimovych nabiehaŭ, i pazbavili haru zdabyčy na ceły siezon. Vy splanavali šturm, uznačalili avanhard i źnieśli bramu zastavy adnym naciskam. Pieravał znoŭ adkryŭsia. Hnomy nie viarnulisia." />
+    <string id="taom_cc_taom_adulthood_gundabad_4_text" text="Vy ŭznačalili nabieh, što źniščyŭ Hnomskuju zastavu ŭ Šerych Horach." />
+    <string id="taom_cc_taom_adulthood_gundabad_5_desc" text="Hnomy niešta nanosili na mapy ŭ Šerych Horach, i Hundabadu treba było viedać što. Vy nieprykmietna išli za imi praz vysokija pieravały, dačakalisia stajanki, zabrali mapy i viarnulisia ŭ ćviardyniu raniej, čym jany ŭźniali tryvohu." />
+    <string id="taom_cc_taom_adulthood_gundabad_5_text" text="Vy čatyry dni sačyli za Hnomskim vyviednym zahonam i prynieśli jahonyja mapy." />
+    <string id="taom_cc_taom_adulthood_gundabad_6_desc" text="Supiernik dva hady pieraškadžaŭ vašamu prasoŭvańniu podkupam i lepšymi suviaziami. Vy vyśvietlili, što jon cenić, zrabili tak, kab patrebnyja rečy apynulisia nia tam i nia ŭ toj čas, i «znajšli» ich u słušny momant. Da kanca miesiaca jahonaje miesca ŭžo było vašym." />
+    <string id="taom_cc_taom_adulthood_gundabad_6_text" text="Vy abvinavacili supiernika-vojskavoda ŭ padstrojenym kradziažy i zaniali jahonaje miesca." />
+    <string id="taom_cc_taom_adulthood_isengard_1_desc" text="Plan Sarumana patrabavaŭ prałomu da śvitańnia. Vaša kałona pieršaj udaryła pa bramie, i mienavita vy zakłali ŭ jaje padnožžy zarad vybuchovaha ahniu. Vybuch aśviatliŭ nieba. Pačaŭsia šturm. Što było ŭnutry Padzi, viedajecie tolki vy." />
+    <string id="taom_cc_taom_adulthood_isengard_1_text" text="Vy ŭznačalili šturmavuju kałonu ŭ Chelmavaj Padzi i prabili vonkavuju ścianu." />
+    <string id="taom_cc_taom_adulthood_isengard_2_desc" text="Raniej tracina stali išła ŭ adchody praz krochkaść paśla zahartoŭki. Vy vyjavili, što pryčyna ŭ temperatury, prapanavali vypraŭleńnie i, niahledziačy na sumnievy Sarumanavaha nahladčyka, daviali jaho słušnaść za adnu źmienu. Ciaham miesiaca vytvorčaść padvoiłasia." />
+    <string id="taom_cc_taom_adulthood_isengard_2_text" text="Vy raspracavali novy sposab atrymańnia spłavu, što padvoiŭ vytvorčaść zbroi ŭ Izienhardzie." />
+    <string id="taom_cc_taom_adulthood_isengard_3_desc" text="Vodaadvod byŭ patrebny, kab dno katłavanaŭ zastavałasia suchim padčas pavodak. Saruman daŭ tryccać dzion. Vy pieraraźmierkavali rabočyja hrupy, spraścili šlachi vodaadvodu i skončyli za dvaccać dva. Saruman ahladzieŭ pracu biez zaŭvahaŭ — značyć, jana jaho zadavoliła." />
+    <string id="taom_cc_taom_adulthood_isengard_3_text" text="Vy skončyli novuju ŭschodniuju vodaadvodnuju sistiemu Izienhardu raniej za termin Sarumana." />
+    <string id="taom_cc_taom_adulthood_isengard_4_desc" text="Heta byli najhoršyja navabrancy, jakich bačyŭ Izienhard: hałodnyja, niedyscyplinavanyja i ŭpeŭnienyja va ŭłasnaj nikčemnaści. Paśla dvanaccaci tydniaŭ vašaha navučańnia jany ŭtrymali stroj na vučeńniach, jakija naziralniki Uruk-chai paličyli zdavalniajučymi. Ad ich heta była vysokaja pachvała." />
+    <string id="taom_cc_taom_adulthood_isengard_4_text" text="Vy pieratvaryli zahon zialonych navabrancaŭ u dyscyplinavanaje piachotnaje padraździaleńnie." />
+    <string id="taom_cc_taom_adulthood_isengard_5_desc" text="Try miesiacy vy nazirali, zapisvali i źviarali pieramiaščeńni Rochiryma ŭzdoŭž Izenu. Kali vy pieradali mapu ichnych ruchaŭ strateham Sarumana, tyja na jaje asnovie źmianili ŭvieś raskład uschodniaj vyviedki. Na naradzie Saruman zhadaŭ vas pa imieni." />
+    <string id="taom_cc_taom_adulthood_isengard_5_text" text="Vy nanieśli na mapu ruchi patruloŭ Rochiryma i dali Sarumanu stratehičnuju pieravahu." />
+    <string id="taom_cc_taom_adulthood_isengard_6_desc" text="Vy vyjavili špieha praz supiarečnaści ŭ pavodzinach, pahavaryli ź im sam-nasam i prapanavali vybar, pry jakim rašeńnie było prostym. Dva siezony jon pieradavaŭ iłžyvyja źviestki ŭ Edaras, pierš čym u Rochanie niešta zapadozryli. Piśmovaha śviedčańnia pra hety pośpiech vam nie dali." />
+    <string id="taom_cc_taom_adulthood_isengard_6_text" text="Vy pieravierbavali špieha Rochiryma ŭ dvajnoha ahienta Izienhardu." />
+    <string id="taom_cc_taom_adulthood_khuzait_1_desc" text="Hondarskaje kare vytrymała try łobavyja ataki, i vajenny vaładar užo dumaŭ pra adstupleńnie. Vy vyznačyli momant źmieny ščytoŭ, paprasili końnicu dla abychodu i kinuli jaje ŭ ataku ŭ dakładna patrebnuju chvilinu. Kare razvaliłasia. Bitva była vyjhranaja." />
+    <string id="taom_cc_taom_adulthood_khuzait_1_text" text="Vy ŭznačalili ŭdar z fłanhu, jaki raźbiŭ Hondarskaje piachotnaje kare." />
+    <string id="taom_cc_taom_adulthood_khuzait_2_desc" text="Kłany zaŭsiody handlavali z uschodam, ale najlepšaja stal prychodziła z zachadu. Vy naładzili pieršuju suviaź, znajšli handlara, hatovaha jechać da Runskaha Mora, i damovilisia pra ŭmovy, vyhadnyja abodvum bakam. Pryviezienyja pryłady całkam źmianili pracu nastupnych troch zimaŭ." />
+    <string id="taom_cc_taom_adulthood_khuzait_2_text" text="Vy naładzili handal z zachodnimi handlarami i dali kłanam dostup da stalovych pryładaŭ." />
+    <string id="taom_cc_taom_adulthood_khuzait_3_desc" text="Staryja pašy byli vyjedzienyja, a rada starejšynaŭ spračałasia, kudy rušyć dalej. Vy prapanavali šlach, abhruntavali jaho ličbami i minułym dośviedam dy sami ŭznačalili pierasialeńnie. Trysta žyviołaŭ i vosiemdziesiat dva čałavieki dajšli da novych pašaŭ cełymi." />
+    <string id="taom_cc_taom_adulthood_khuzait_3_text" text="Vy ŭznačalili pierasialeńnie kłanu na novyja pašy, nie straciŭšy statku." />
+    <string id="taom_cc_taom_adulthood_khuzait_4_desc" text="Cełaje pakaleńnie sielišča ŭ dalinie haspadaryła starymi mietadami i ledź zabiaśpiečvała siabie. Na handlovych šlachach vy bačyli lepšyja sposaby i aściarožna ŭžyvali ich — kulturu za kulturaj, hod za hodam. Na treci siezon sielišča ŭpieršyniu na pamiaci žycharoŭ atrymała lišak uradžaju." />
+    <string id="taom_cc_taom_adulthood_khuzait_4_text" text="Vy prystasavali zachodnija ziemlarobčyja mietady da sielišča ŭ dalinie i ŭtraja pavialičyli jahony ŭradžaj." />
+    <string id="taom_cc_taom_adulthood_khuzait_5_desc" text="Atruta dziejničała chutka, i šaman skazaŭ, što ničoha zrabić nielha. Vy ŭspomnili inšy zaniatak: srodak z raślinaŭ chałodnaha stepu, jaki dapamahaŭ pry takich ranach. Vy pryhatavali jaho, užyli i prasiedzieli ŭsiu noč. Pravadyr ačuniaŭ i daŭ vam miesca ŭ svajoj radzie." />
+    <string id="taom_cc_taom_adulthood_khuzait_5_text" text="Viedy kłanavych starejšynaŭ dapamahli vam viarnuć pamirajučaha pravadyra ź miažy śmierci." />
+    <string id="taom_cc_taom_adulthood_khuzait_6_desc" text="Vajennamu vaładaru treba było viedać, ci možna abminuć ćviardyniu, ci daviadziecca jaje brać. Vy samastojna rušyli napierad, čatyry dni nazirali z uschodniaha bierahu raki i viarnulisia z padrabiaznaj acenkaj siły harnizonu, raskładam pastavak i najlepšym šlacham padychodu. Vajenny vaładar nazvaŭ heta najkaryśniejšaj spravazdačaj za ŭvieś pachod." />
+    <string id="taom_cc_taom_adulthood_khuzait_6_text" text="Vy vyviedali Hondarskuju ćviardyniu Kair Andras i nanieśli na mapu jaje słabyja miescy." />
+    <string id="taom_cc_taom_adulthood_lindon_1_desc" text="Pasłaniec trapiŭ u zasadu na ŭschod ad Brodu i nia moh jechać biez dapamohi. Vy znajšli jaho, adbilisia ad Orkaŭ, što jašče šukali na darozie, i pryvieźli jaho nazad. Sam Kirdan koratka pahavaryŭ z vami, pierš čym uziaŭsia za pasłańnie." />
+    <string id="taom_cc_taom_adulthood_lindon_1_text" text="Vy samastojna vyjechali, kab supravadzić paranienaha pasłanca nazad u Mitłand." />
+    <string id="taom_cc_taom_adulthood_lindon_2_desc" text="Vaš vyrab — padrabiaznuju reljefnuju mapu staražytnaj darožnaj sietki Eryjadoru, adnoŭlenuju pavodle ŭryŭkavych krynicaŭ, — paličyli dastatkova dakładnym, kab skapijavać u biblijatečny archiŭ. Troje znaŭcaŭ padańniaŭ spračalisia pra dźvie daliny; vy mieli racyju ŭ abodvuch vypadkach." />
+    <string id="taom_cc_taom_adulthood_lindon_2_text" text="Vy skončyli ramiesny vyrab, jaki karabielnyja majstry Kirdana vyrašyli zachavać." />
+    <string id="taom_cc_taom_adulthood_lindon_3_desc" text="Hrybkovaja chvaroba achapiła vierchnija sady i pahražała nižnim terasam. Vy rana vyjavili chvoryja drevy, uviali karantyn, jaki Elfy ličyli praźmiernym, i spynili raspaŭsiud chvaroby. Uradžaj taho hodu byŭ mienšy, ale ŭratavaŭsia." />
+    <string id="taom_cc_taom_adulthood_lindon_3_text" text="Vy dahladali terasy daliny ŭ siezon chvaroby raślinaŭ i ŭratavali ŭradžaj." />
+    <string id="taom_cc_taom_adulthood_lindon_4_desc" text="Try Kamiennyja Troli pasialilisia ŭ Viežavych Uzhorkach bližej da Brodu, čym kali-niebudź raniej. Vy zaŭvažyli ichny lahier, paznačyli jahonaje miesca, acanili abšar ichnych vandrovak i paviedamili vartaŭnikam, pierš čym Troli rušyli. Astatnim zanialisia vartaŭniki." />
+    <string id="taom_cc_taom_adulthood_lindon_4_text" text="Vy papiaredzili Mitłand pra trolski lahier, pierš čym jon staŭ pahrozaj Brodu." />
+    <string id="taom_cc_taom_adulthood_lindon_5_desc" text="Padarožnik atrymaŭ ranu, atručanuju Morhulskaj skviernaj, i starejšyja lekary ŭžo rychtavalisia vykazać spačuvańni. Ale ŭ starych biblijatečnych tekstach vy čytali inšaje apisańnie dziejańnia hetaj atruty. Vy ŭžyli pračytanaje, i padarožnik ačuniaŭ." />
+    <string id="taom_cc_taom_adulthood_lindon_5_text" text="Vy ŭratavali žyćcio padarožnika, na jakoha lekary Kirdana ŭžo machnuli rukoj." />
+    <string id="taom_cc_taom_adulthood_lindon_6_desc" text="Asabisty list z Domu Kirdana źnik pry abstavinach, što pakazvali na torbu adnaho hościa. Vy viarnuli jaho, pierš čym niechta zaŭvažyŭ źniknieńnie, pryviali ŭsio ŭ raniejšy vyhlad i addali list, nie pramoviŭšy ni słova pra zdareńnie." />
+    <string id="taom_cc_taom_adulthood_lindon_6_text" text="Vy nieprykmietna viarnuli skradzieny dakumient ź lahieru rejndžaraŭ." />
+    <string id="taom_cc_taom_adulthood_lothlorien_1_desc" text="Post achoŭvaŭ abodva podstupy i nia moh zastacca biez varty. Vy sami prastajali na im chałodnuju noč i jašče paŭdnia biez adpačynku, paviedamiŭšy pra try zdareńni, jakija źmiennaja varta vyjaviła dakładna takimi, jak vy apisali." />
+    <string id="taom_cc_taom_adulthood_lothlorien_1_text" text="Vy samastojna nieśli vartu ŭ Dalinie Ćmianych Strumieniaŭ, kali vaš naparnik zachvareŭ." />
+    <string id="taom_cc_taom_adulthood_lothlorien_2_desc" text="Haładryel patrebny byŭ płašč, hodny dyplamatyčnaha daru panu, jaki prybyŭ u hości. Vam dali zamovu, materyjały i tydzień. Płašč, što vyjšaŭ z Karas Haładonu, prymusiŭ troch Elfijskich tkačoŭ spytać, chto jaho zrabiŭ. Haładryel uśmichnułasia i ničoha nie skazała." />
+    <string id="taom_cc_taom_adulthood_lothlorien_2_text" text="Vy vytkali ŭračysty płašč, jaki Vaładarka Lesu padaryła hościu." />
+    <string id="taom_cc_taom_adulthood_lothlorien_3_desc" text="Orčyja vyviedniki minuli vonkavyja znaki i išli da serca lesu. Vy ŭhladzieli ich u ciemry za šeśćdziesiat jardaŭ: try streły, troje pavalenych, nichto nie ŭźniaŭ tryvohi. Ranicaj patrul znajšoŭ ich i nia zmoh vyznačyć, adkul prylacieli streły." />
+    <string id="taom_cc_taom_adulthood_lothlorien_3_text" text="Unačy, padčas uvarvańnia na miažy, vy zastralili troch Orkaŭ z placoŭki na drevie." />
+    <string id="taom_cc_taom_adulthood_lothlorien_4_desc" text="Nienaturalny choład i maŭčańnie ptušak stali pieršymi prykmietami. Vy paviedamili kamandavańniu Haładrymaŭ pra svaje adčuvańni, pierš čym niechta inšy štości zaŭvažyŭ. Siła Vaładarki ŭmacavała miežy. Potym Kieleborn skazaŭ, što vašaje čućcio niezvyčajna vostraje." />
+    <string id="taom_cc_taom_adulthood_lothlorien_4_text" text="Vy adčuli nabližeńnie Nazhuła, pierš čym jon dasiahnuŭ miežaŭ lesu." />
+    <string id="taom_cc_taom_adulthood_lothlorien_5_desc" text="Ranu lačyli dvoje lekaraŭ, i abodva ličyli vyzdaraŭleńnie małavierahodnym. U starym tekście vy znajšli inšy sposab pryhatavańnia karaleŭskaha liścia i ŭžyli jaho, niahledziačy na ichnyja piarečańni. Elf ačuniaŭ. Paźniej abodva lekary raspytvali vas pra hety srodak." />
+    <string id="taom_cc_taom_adulthood_lothlorien_5_text" text="Vy vylečyli ciažkuju ranu ad Orkaŭ, pra jakuju inšyja kazali, što jana nie zahoicca." />
+    <string id="taom_cc_taom_adulthood_lothlorien_6_desc" text="Pierš čym planavać dziejańni, Haładrymam treba było viedać kolkaść harnizonu paŭdniovaj ćviardyni. Vy dobraachvotna pajšli na vyviedku i adsutničali šeść dzion. Zdabytyja vami źviestki dali Haładryel usio patrebnaje dla rašeńnia." />
+    <string id="taom_cc_taom_adulthood_lothlorien_6_text" text="Vy praśliznuli praz vonkavyja pasty Doł Hułduru i viarnulisia sa źviestkami pra kolkaść viaźniaŭ." />
+    <string id="taom_cc_taom_adulthood_mirkwood_1_desc" text="Istota prymusiła adstupić try vyviednyja zahony i zabiła dvaich vyviednikaŭ. Vy vyvučyli jaje pavucińnie, znajšli dreva, da jakoha jana viartałasia, i na śvitańni adoleli jaje doŭhim Elfijskim klinkom, pakul jana jeła. Kapitany Tranduiła paviesili trafej la ŭvachodu na ściežku." />
+    <string id="taom_cc_taom_adulthood_mirkwood_1_text" text="Vy złavili pavučynuju karalevu, jakaja teraryzavała paŭdniovyja darohi." />
+    <string id="taom_cc_taom_adulthood_mirkwood_2_desc" text="Daroha faktyčna była zakrytaja dva siezony praź źniasilvalnyja napady pavukoŭ i Orkaŭ. Vy nanieśli na mapu najmienš niebiaśpiečnyja prachody, damovilisia pra achovu z kapitanam Tranduiła i paśpiachova praviali pieršy handlarski aboz. Ciaham miesiaca handal adnaviŭsia." />
+    <string id="taom_cc_taom_adulthood_mirkwood_2_text" text="Vy adnavili handal pa Lasnoj Darozie paśla šmathadovaha zakryćcia." />
+    <string id="taom_cc_taom_adulthood_mirkwood_3_desc" text="Ciemra z Doł Hułduru prasačyłasia na palanu la ŭskrainy panstva, začarniła hlebu i zabiła ŭsio, što tam rasło. Dva siezony vy prybirali skviernu i sadzili novyja raśliny, i sadžancy pryžylisia. Leśniki Tranduiła pryjšli pabačyć heta na svaje vočy." />
+    <string id="taom_cc_taom_adulthood_mirkwood_3_text" text="Vy ačyścili apahanienuju palanu i adnavili jaje novymi pasadkami." />
+    <string id="taom_cc_taom_adulthood_mirkwood_4_desc" text="Čempijon złamaŭ svoj raniejšy łuk, abaraniajučy ŭschodnija pieravały, i jamu patrebny byŭ novy da siezonnaha turniru. Vy try dni biez adpačynku pracavali nad narychtoŭkaj. Upieršyniu naciahnuŭšy łuk, čempijon kiŭnuŭ i moŭčki syšoŭ. Hetaha było dastatkova." />
+    <string id="taom_cc_taom_adulthood_mirkwood_4_text" text="Vy zrabili łuk, jaki čempijon Elfijskaha Karala abraŭ dla siabie." />
+    <string id="taom_cc_taom_adulthood_mirkwood_5_desc" text="Nichto nia moh nanieści na mapu padziemnyja pavučynyja prachody, nie trapiŭšy ŭ pastku. Vy pranikli nieprykmietna, ruchalisia aściarožna i vyjšli z mapaj, jakoj vyviedniki Elfijskaha Karala karystajucca dahetul. Raskazać dakładna, jak vy vybralisia, vy admovilisia." />
+    <string id="taom_cc_taom_adulthood_mirkwood_5_text" text="Vy nanieśli na mapu sietku tunelaŭ z pavucińniem u paŭdniovym lesie." />
+    <string id="taom_cc_taom_adulthood_mirkwood_6_desc" text="Vyviednikaŭ zachapili hłyboka ŭ apahanienym paŭdniovym lesie, kudy patruli nie chadzili. Vy samastojna pajšli ŭnačy, razrezali ichnyja puty i vyvieli ich praz try ściežki, jakija achoŭvali pavuki. Dvoje spytalisia, adkul vy viedali šlach. Vy adkazali, što padkazała čućcio." />
+    <string id="taom_cc_taom_adulthood_mirkwood_6_text" text="Vy samastojna vyzvalili troch pałonnych Elfaŭ z pavučynaha schovišča." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_1_desc" text="Turnir składaŭsia z troch žorstkich raŭndaŭ u hałoŭnaj zali. Na ŭvachodzie nichto nie ličyŭ vas favarytam, a na vychadzie ŭ vas byli srebny branzalet vajskovaha pravadyra i lepšaje spalnaje miesca. Hetaja pieramoha pryniesła vam bolš pavahi inšych udzielnikaŭ, čym usie raniejšyja ŭčynki." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_1_text" text="Vy pieramahli na Vialikim Hornym Turniry i stali kampańjonam vajskovaha pravadyra." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_2_desc" text="Paŭdniovy kłan mieŭ žaleza, ale nia mieŭ kavaloŭ. U Moryi byli kavali, ale nie stavała ježy i futraŭ. Vy naładzili pieršy abmien, vyznačyli ŭmovy i dastatkova doŭha nie davali bakam pierabić adzin adnaho, kab uhoda stała zvykłaj spravaj. Vajskovy pravadyr daŭ vam dolu prybytku." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_2_text" text="Vy naładzili prybytkovy handal zbrojaj z paŭdniovym Orčym kłanam." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_3_desc" text="Abvał zamknuŭ vosiem Orkaŭ u nižniaj halerei. Vy acanili raźmierkavańnie nahruzki, kiravali ŭmacavańniem sklapieńnia i vyvieli rabočych u biaśpieku, pierš čym druhi abvał moh ich zabić. Inžyner vajskovaha pravadyra addaŭ vam čarciažy." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_3_text" text="Vy ŭmacavali nižnija halerei šachty paśla častkovaha abvału." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_4_desc" text="Hnomy ŭmacavali pieravał, jakim žychary Imhlistych Horaŭ karystalisia dla zimovych nabiehaŭ, i pazbavili haru zdabyčy na ceły siezon. Vy splanavali šturm, uznačalili avanhard i źnieśli bramu zastavy adnym naciskam. Pieravał znoŭ adkryŭsia. Hnomy nie viarnulisia." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_4_text" text="Vy ŭznačalili nabieh, što źniščyŭ Hnomskuju zastavu ŭ Šerych Horach." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_5_desc" text="Hnomy niešta nanosili na mapy ŭ Šerych Horach, i žycharam Imhlistych Horaŭ treba było viedać što. Vy nieprykmietna išli za imi praz vysokija pieravały, dačakalisia stajanki, zabrali mapy i viarnulisia ŭ ćviardyniu raniej, čym jany ŭźniali tryvohu." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_5_text" text="Vy čatyry dni sačyli za Hnomskim vyviednym zahonam i prynieśli jahonyja mapy." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_6_desc" text="Supiernik dva hady pieraškadžaŭ vašamu prasoŭvańniu podkupam i lepšymi suviaziami. Vy vyśvietlili, što jon cenić, zrabili tak, kab patrebnyja rečy apynulisia nia tam i nia ŭ toj čas, i «znajšli» ich u słušny momant. Da kanca miesiaca jahonaje miesca ŭžo było vašym." />
+    <string id="taom_cc_taom_adulthood_mistymountainorcs_6_text" text="Vy abvinavacili supiernika-vojskavoda ŭ padstrojenym kradziažy i zaniali jahonaje miesca." />
+    <string id="taom_cc_taom_adulthood_mordor_1_desc" text="Mała kaho z tych, chto ŭvajšoŭ u jamy, pryznavali hodnym. Vy nia prosta vyžyli: vy złamali troch supiernikaŭ zapar, pierš čym nahladčyki spynili vyprabavańnie. Klajmo lehijanera vypalili na vašaj ruce raniej, čym razyšoŭsia natoŭp." />
+    <string id="taom_cc_taom_adulthood_mordor_1_text" text="Vy pieražyli vyprabavańnie Čornych Jamaŭ i trapili ŭ lehijon Voka." />
+    <string id="taom_cc_taom_adulthood_mordor_2_desc" text="Papiaredni pieravozčyk miesiacami spustašaŭ abozy zabieśpiačeńnia praz drennyja šlachi i jašče horšyja ŭhody. Vy adkinuli lišniaje, pierahledzieli mytnyja pahadnieńni i za siezon padvoili pieravozki. Nahladčyki ŭznaharodzili vas bolšaj dolaj i ciažejšym sumleńniem." />
+    <string id="taom_cc_taom_adulthood_mordor_2_text" text="Vy pieratvaryli stratny šlach zabieśpiačeńnia ŭ najprybytkovuju darohu Ciomnaj Ziamli." />
+    <string id="taom_cc_taom_adulthood_mordor_3_desc" text="Nahladčyk abiacaŭ pakarańnie, kali kavalskaja vieža nia budzie hatovaja da ahladu Ciomnaha Vaładara. Vy prymusili rabočyja hrupy pracavać macniej, čym chto ličyŭ mahčymym, i viežu skončyli na dva dni raniej. Nahladčyk prysvoiŭ zasłuhu; vy zastalisia žyvyja." />
+    <string id="taom_cc_taom_adulthood_mordor_3_text" text="Vy skončyli budaŭnictva kavalskaj viežy raniej za termin." />
+    <string id="taom_cc_taom_adulthood_mordor_4_desc" text="Kali źniasilenyja rabočyja pakłali pryłady i admovilisia pracavać, vy samastojna ŭmiašalisia, vyjavili troch padbuchtorščykaŭ i raźviazali spravu, pierš čym nahladčyki zaŭvažyli zatrymku. Rabočyja viarnulisia da pracy. Padbuchtorščyki bolš nie stvarali kłopataŭ." />
+    <string id="taom_cc_taom_adulthood_mordor_4_text" text="Vy zadušyli bunt rabočaj hrupy biez straty dzionnaj vypracoŭki." />
+    <string id="taom_cc_taom_adulthood_mordor_5_desc" text="Dezertyr zabiŭ dvuch nahladčykaŭ i źnik u pustkach Harharotu. Vy samastojna pajšli pa jahonych śladach, čatyry dni pierasiakali popielnyja raŭniny i viarnulisia z dokazam svajoj znachodki. Nichto nie pytaŭsia pra padrabiaznaści." />
+    <string id="taom_cc_taom_adulthood_mordor_5_text" text="Vy vysačyli i zabili dezertyra, jakoha nie znajšli try patruli." />
+    <string id="taom_cc_taom_adulthood_mordor_6_desc" text="Bramnik Morananu abkładaŭ paboram kožny zahon, što prachodziŭ, i pałovu kłaŭ u svaju kišeniu. Vy sabrali dokazy, u patrebny momant pieradali ich jahonamu načalniku i nazirali, jak pasada źmianiaje haspadara. Vy pakłapacilisia, kab novym haspadarom stali vy." />
+    <string id="taom_cc_taom_adulthood_mordor_6_text" text="Vy vykryli pradažnaha bramnika i zaniali jahony post." />
+    <string id="taom_cc_taom_adulthood_rivendell_1_desc" text="Pasłaniec trapiŭ u zasadu na ŭschod ad Brodu i nia moh jechać biez dapamohi. Vy znajšli jaho, adbilisia ad Orkaŭ, što jašče šukali na darozie, i pryvieźli jaho nazad. Sam Ełrond koratka pahavaryŭ z vami, pierš čym uziaŭsia za pasłańnie." />
+    <string id="taom_cc_taom_adulthood_rivendell_1_text" text="Vy samastojna vyjechali, kab supravadzić paranienaha pasłanca nazad u Imładrys." />
+    <string id="taom_cc_taom_adulthood_rivendell_2_desc" text="Vaš vyrab — padrabiaznuju reljefnuju mapu staražytnaj darožnaj sietki Eryjadoru, adnoŭlenuju pavodle ŭryŭkavych krynicaŭ, — paličyli dastatkova dakładnym, kab skapijavać u biblijatečny archiŭ. Troje znaŭcaŭ padańniaŭ spračalisia pra dźvie daliny; vy mieli racyju ŭ abodvuch vypadkach." />
+    <string id="taom_cc_taom_adulthood_rivendell_2_text" text="Vy skončyli ramiesny vyrab, jaki znaŭcy padańniaŭ Ełronda vyrašyli zachavać." />
+    <string id="taom_cc_taom_adulthood_rivendell_3_desc" text="Hrybkovaja chvaroba achapiła vierchnija sady i pahražała nižnim terasam. Vy rana vyjavili chvoryja drevy, uviali karantyn, jaki Elfy ličyli praźmiernym, i spynili raspaŭsiud chvaroby. Uradžaj taho hodu byŭ mienšy, ale ŭratavaŭsia." />
+    <string id="taom_cc_taom_adulthood_rivendell_3_text" text="Vy dahladali terasy daliny ŭ siezon chvaroby raślinaŭ i ŭratavali ŭradžaj." />
+    <string id="taom_cc_taom_adulthood_rivendell_4_desc" text="Try Kamiennyja Troli pasialilisia ŭ Trolskich Hajach bližej da Brodu, čym kali-niebudź raniej. Vy zaŭvažyli ichny lahier, paznačyli jahonaje miesca, acanili abšar ichnych vandrovak i paviedamili vartaŭnikam, pierš čym Troli rušyli. Astatnim zanialisia vartaŭniki." />
+    <string id="taom_cc_taom_adulthood_rivendell_4_text" text="Vy papiaredzili Imładrys pra trolski lahier, pierš čym jon staŭ pahrozaj Brodu." />
+    <string id="taom_cc_taom_adulthood_rivendell_5_desc" text="Padarožnik atrymaŭ ranu, atručanuju morhulskaj skviernaj, i starejšyja lekary ŭžo rychtavalisia vykazać spačuvańni. Ale ŭ starych biblijatečnych tekstach vy čytali inšaje apisańnie dziejańnia hetaj atruty. Vy ŭžyli pračytanaje, i padarožnik ačuniaŭ." />
+    <string id="taom_cc_taom_adulthood_rivendell_5_text" text="Vy ŭratavali žyćcio padarožnika, na jakoha lekary Ełronda ŭžo machnuli rukoj." />
+    <string id="taom_cc_taom_adulthood_rivendell_6_desc" text="Asabisty list z Domu Ełronda źnik pry abstavinach, što pakazvali na torbu adnaho hościa. Vy viarnuli jaho, pierš čym niechta zaŭvažyŭ źniknieńnie, pryviali ŭsio ŭ raniejšy vyhlad i addali list, nie pramoviŭšy ni słova pra zdareńnie." />
+    <string id="taom_cc_taom_adulthood_rivendell_6_text" text="Vy nieprykmietna viarnuli skradzieny dakumient ź lahieru rejndžaraŭ." />
+    <string id="taom_cc_taom_adulthood_sturgia_1_desc" text="Kali siły Ŭschodnikaŭ nachłynuli z poŭnačy i ŭvarvalisia na haradzkija vulicy, vy byli siarod varty, što ŭtrymlivała centralny plac, pakul Brand kiravaŭ abaronaj. Vy apošnimi zastalisia stajać pobač z karalom, pierš čym praz uschodniuju bramu pryjšła dapamoha." />
+    <string id="taom_cc_taom_adulthood_sturgia_1_text" text="Vy stajali z karalom Brandam u Bitvie za Dejł." />
+    <string id="taom_cc_taom_adulthood_sturgia_2_desc" text="Na miažy było tryvožna, i nichto nie chacieŭ iści pieršym. Vy pajšli, naładzili suviaź, praviali pieršy abmien i pražyli dastatkova doŭha, kab pravieści druhi. Za hod jašče dvoje handlaroŭ rušyli vašym śledam. Zasnavany vami handlovy dom staŭ uzoram dla astatnich." />
+    <string id="taom_cc_taom_adulthood_sturgia_2_text" text="Vy adkryli pieršy stały handlovy dom pamiž Dejłam i pamiežnymi sieliščami Ŭschodnikaŭ." />
+    <string id="taom_cc_taom_adulthood_sturgia_3_desc" text="Rybałoŭnyja zaharodki byli źniščanyja padčas nabiehaŭ, i aziorny ŭłoŭ składaŭ tolki małuju častku zvyčajnaha. Vy arhanizavali adbudovu, vypravili kanstrukcyjnuju chibu staroha ŭzoru i za miesiac zapuścili novyja zaharodki. Rybaki nazvali adnu ź ich vašym imiem." />
+    <string id="taom_cc_taom_adulthood_sturgia_3_text" text="Vy adbudavali rybałoŭnyja zaharodki Doŭhaha Voziera, paškodžanyja vajnoj z Uschodnikami." />
+    <string id="taom_cc_taom_adulthood_sturgia_4_desc" text="Hildyja štohod vystaŭlała dvanaccać vyrabaŭ ramieśnikaŭ z usiaho kraju. Vy padali try — klinok, zamkovy miechanizm i dekaratyŭnuju detal, — i pryniali ŭsie try. Majstar hildyi skazaŭ, što ŭpieršyniu adzin ramieśnik vystaviŭ try vyraby za adzin hod." />
+    <string id="taom_cc_taom_adulthood_sturgia_4_text" text="Vy stvaryli šerah vyrabaŭ, jakija ramiesnaja hildyja Dejłu vystaviła ŭ svajoj zali." />
+    <string id="taom_cc_taom_adulthood_sturgia_5_desc" text="Kali skvierna Doł Hułduru pranikła ŭ paŭdniovy les i vyhnała pasialencaŭ, vy dobraachvotna ŭzialisia vieści ich na poŭnač uzdoŭž uźlesku. Šlach byŭ niajasny, i dvojčy vas pieraśledavali. Usie sorak try čałavieki, ź jakimi vy rušyli, dabralisia da Esharatu." />
+    <string id="taom_cc_taom_adulthood_sturgia_5_text" text="Vy vyvieli ŭciekačoŭ z paŭdniovaj uskrainy Zmročnaha Lesu padčas pašyreńnia cieniu." />
+    <string id="taom_cc_taom_adulthood_sturgia_6_desc" text="Čynoŭnik try hady prysvojvaŭ hruzy, i ŭsie heta viedali, ale nichto nia mieŭ dakumientaŭ. Vy zdabyli dakumienty, viarnuli hruzy handlaram i padali haradzkoj radzie rachunki razam sa śpisam atrymalnikaŭ. Čynoŭnik cicha pakinuŭ Dejł." />
+    <string id="taom_cc_taom_adulthood_sturgia_6_text" text="Vy viarnuli skradzieny hruz ad pradažnaha partovaha čynoŭnika i zachavali jahonyja rachunki." />
+    <string id="taom_cc_taom_adulthood_umbar_1_desc" text="Vaš karabiel minuŭ Hondarski račny łancuh, udaryŭ pa składzie zabieśpiačeńnia ŭ Piełarhiry i viarnuŭsia ŭ mora raniej, čym dahareli syhnalnyja vohniščy harnizonu. Kapitany Karsarskaha fłotu padniali kielichi za vas pa viartańni — inšych uračystaściaŭ jany nia viedali." />
+    <string id="taom_cc_taom_adulthood_umbar_1_text" text="Vy kamandavali najchutčejšym nabieham uvierch pa Anduinie za dziesiacihodździe." />
+    <string id="taom_cc_taom_adulthood_umbar_2_desc" text="Raniejšyja šlachi abkłali takimi paborami, što handlary šukali inšyja. Vy znajšli redka ŭžyvany prachod pamiž astravami zatoki, uzhadnili płaty i za siezon pryviali ŭ havań try novyja handlovyja damy. Načalniki havani byli niezadavolenyja, ale bahaciejšyja." />
+    <string id="taom_cc_taom_adulthood_umbar_2_text" text="Vy naładzili novy handlovy šlach praz zatoku, što padvoiŭ prybytak havani." />
+    <string id="taom_cc_taom_adulthood_umbar_3_desc" text="Stary suchi dok prymaŭ tolki adzin korpus za raz, i karabli čakali ŭ čarzie. Vaš novy prajekt dazvoliŭ adnačasova pracavać nad dvuma sudnami. Karabielnyja majstry sumniavalisia, pakul abodva pieršyja karabli nia skončyli raniej za termin. Paśla hetaha sumnievaŭ nie zastałosia." />
+    <string id="taom_cc_taom_adulthood_umbar_3_text" text="Vy sprajektavali novy suchi dok, što likvidavaŭ zatrymki ŭ absłuhoŭvańni fłotu Ŭmbaru." />
+    <string id="taom_cc_taom_adulthood_umbar_4_desc" text="Vajskovy karabiel byŭ udvaja bolšy za vaš, i jahonaja kamanda była šmatličniejšaja. Vy nablizilisia ŭ tumanie, pieršymi pierabralisia praz bort, zachapili styrno i razzbroili kamandu, pierš čym jana zrazumieła, što adbyvajecca. Praz dva dni karabiel byŭ u havani Ŭmbaru." />
+    <string id="taom_cc_taom_adulthood_umbar_4_text" text="Vy ŭznačalili abardažny atrad, što zachapiŭ Hondarski vajskovy karabiel la Bełfałasu." />
+    <string id="taom_cc_taom_adulthood_umbar_5_desc" text="Fłot zabieśpiačeńnia byŭ užo try hadziny ŭ darozie, kali vy zaŭvažyli niezvyčajnyja pavodziny bierahavych ptušak la adnaho mysa. Vy zahadali spynicca, rušyli napierad na małym sudnie i vyjavili Hondarskuju eskadru ŭ cichaj vadzie za mysam. Fłot paviarnuŭ nazad. Admirał addaŭ vam nastupnaje kamandavańnie." />
+    <string id="taom_cc_taom_adulthood_umbar_5_text" text="Vy zaŭvažyli Hondarskuju marskuju pastku, pierš čym u jaje trapiŭ vaš fłot." />
+    <string id="taom_cc_taom_adulthood_umbar_6_desc" text="Vaša sietka vaziła tavary, jakich nielha było deklaravać, šlachami, što aficyjna nie isnavali, pakupnikam, čyje maniety nidzie nie ŭličvalisia. Vy viali spravu tak čysta, što nivodzin kapitan varty nia zmoh sabrać abvinavačańnie. Kali vy jaje zakryli, to tolki z ułasnaj voli." />
+    <string id="taom_cc_taom_adulthood_umbar_6_text" text="Vy dva hady kiravali najpaśpiachoviejšym čornym kirmašom u nižniaj havani Ŭmbaru." />
+    <string id="taom_cc_taom_adulthood_vlandia_1_desc" text="Kali siły Sarumana pierajšli Izen, stroj Rochiryma prahnuŭsia ŭ centry. Vy byli siarod tych, chto ŭtrymlivaŭ brod dastatkova doŭha, kab adstupleńnie zastałosia arhanizavanym i nie pieratvaryłasia va ŭcioki. Maršał zhadaŭ vas u svaim apoviedzie pra bitvu." />
+    <string id="taom_cc_taom_adulthood_vlandia_1_text" text="Vy ŭdzielničali ŭ konnaj atacy na Brodach Izenu i ŭtrymali stroj." />
+    <string id="taom_cc_taom_adulthood_vlandia_2_desc" text="Pakupniki z poŭdnia pryjechali, raźličvajučy zvykła pryznačyć canu sami. Da kirmašu vy abjadnali pradaŭcoŭ Rochiryma, uzhadnili minimalnuju canu i ŭtrymali jaje. Pakupniki zapłacili sapraŭdny košt koniej. Pradaŭcy zapomnili, chto hetaha damohsia." />
+    <string id="taom_cc_taom_adulthood_vlandia_2_text" text="Vy damovilisia pra najlepšyja ceny na konnym kirmašy Edarasu za piać hadoŭ." />
+    <string id="taom_cc_taom_adulthood_vlandia_3_desc" text="Nalotniki prymierkavali napad da žniva, kali siadziby byli biezabaronnyja. Vy pradbačyli takuju mahčymaść, zahadzia arhanizavali miascovaje apałčeńnie i sustreli ich la ŭvachodu ŭ dalinu. Nabieh raźbiŭsia ab šerah kopjaŭ, nie dasiahnuŭšy nivodnaj siadziby." />
+    <string id="taom_cc_taom_adulthood_vlandia_3_text" text="Vy raźbili Dunłandzki nabieh na Zachodniuju Marku ŭ pačatku vosieni." />
+    <string id="taom_cc_taom_adulthood_vlandia_4_desc" text="Zamova pryjšła sa stajniaŭ: patrebny byŭ klinok, ź jakim zručna jeździć viarchom. Vy vyvučyli zadaču, źmianili balans i padali vynik. Kapitan Teodena vyprabavaŭ jaho ŭ dvary i ŭ toj samy dzień adpraviŭ u karaleŭskuju zbrajoŭniu." />
+    <string id="taom_cc_taom_adulthood_vlandia_4_text" text="Vy vykavali mieč, jaki Karol Marki abraŭ dla svajoj asabistaj varty." />
+    <string id="taom_cc_taom_adulthood_vlandia_5_desc" text="Vy zaŭvažyli prykmiety starannaha nazirańnia: złamanaja trava była vyprastanaja, kamiani viernutyja na miesca. Vy zrazumieli, što niechta tydniami vyvučaŭ podstupy da Padzi. Vy prajšli ichnymi śladami, znajšli lahier i paviedamili kapitanu harnizonu. Chelmava Padź padrychtavałasia adpaviedna." />
+    <string id="taom_cc_taom_adulthood_vlandia_5_text" text="Vy vysačyli Izienhardzkich vyviednikaŭ, jakija nanosili na mapu podstupy da Chelmavaj Padzi." />
+    <string id="taom_cc_taom_adulthood_vlandia_6_desc" text="Špieh dva hady žyŭ u horadzie i pieradavaŭ kłanam źviestki pra siły harnizonaŭ Rochiryma. Vy zaŭvažyli zakanamiernaść u niaŭdałych nabiehach, padrabiaznaści jakich viedali niamnohija. Paśla troch razmovaŭ u vas byli imia i sposab pieradačy." />
+    <string id="taom_cc_taom_adulthood_vlandia_6_text" text="Vy vykryli Dunłandzkaha špieha ŭ Edarasie." />
+    <string id="taom_cc_taom_childhood_charge_desc" text="Vy ad pryrody dobra razumieli inšych, lohka spyniali sprečki i znachodzili siabroŭ. Starejšyja kazali, što ŭ vas abajańnie Elfijskaha šlachcica, a adnahodki išli za vami ź niaźmiennaj addanaściu." />
+    <string id="taom_cc_taom_childhood_charge_text" text="vaša ŭmieńnie brać situacyju ŭ svaje ruki." />
+    <string id="taom_cc_taom_childhood_convince_desc" text="Pakul inšyja hulali, vy zatrymlivalisia na kirmašy i hladzieli, jak handlary tarhujucca i ličać prybytak. Handlovaje ramiastvo zachaplała vas, i vy časta ŭjaŭlali siabie namieśnikam Hondaru abo Hnomskim majstram, što ličyć samaćviety." />
+    <string id="taom_cc_taom_childhood_convince_text" text="vaša ŭmieńnie pierakonvać inšych." />
+    <string id="taom_cc_taom_childhood_fighting_desc" text="Pra vašu siłu dzieci ŭ vioscy raskazvali historyi. Ich dziviła, jak vy nasili ciažary, niby daśviedčany vajar, i kidali kamiani ź siłaj trebušeta. Užo tady vas paraŭnoŭvali z hierojami lehiendaŭ." />
+    <string id="taom_cc_taom_childhood_fighting_text" text="vaša bajavoje majsterstva." />
+    <string id="taom_cc_taom_childhood_history_desc" text="Ź pilnymi vačyma, ad jakich nie ŭciačy nivodny ruch, i chutkimi nahami, što apiaredžvali bolšaść, vy časta pieršymi zaŭvažali alenievuju ściežku abo blask schavanaj cacki. Siabry paraŭnoŭvali vas z maŭklivymi i ŭvažlivymi rejndžarami poŭnačy." />
+    <string id="taom_cc_taom_childhood_history_text" text="vašy viedy historyi." />
+    <string id="taom_cc_taom_childhood_horses_desc" text="Vy adčuvali hłybokuju suviaź z žyviołami, asabliva z końmi. Koniuchaŭ dziviła, jak vy supakojvali navat samych naravistych koniej, a vaša ŭmieńnie lačyć rany naradžała čutki, što adnojčy vy zraŭniajeciesia z konnymi majstrami Rochanu." />
+    <string id="taom_cc_taom_childhood_horses_text" text="vaša ŭmieńnie abychodzicca z końmi." />
+    <string id="taom_cc_taom_childhood_leadership_desc" text="U cieni staražytnych ruinaŭ vaš juny zahon siabroŭ bačyŭ u vas svajho lidara. Kali vy šukali biaśpiečny šlach praź les abo ŭzdymali duch suprać ujaŭnych vorahaŭ, vaša pryrodnaje liderstva źziała, niby ściahi daŭnich karaloŭ." />
+    <string id="taom_cc_taom_childhood_leadership_text" text="vašy navyki kiraŭnictva." />
+    <string id="taom_cc_taom_education_aserai_1_desc" text="Vy vučylisia siarod vajaroŭ pad ściahami Čornaha Źmieja, asvojvajučy konny boj i ciažki klinok pad haračym paŭdniovym soncam. Kožnaje vučeńnie kančałasia abiacańniem paŭnočnaha pachodu i słavy, što čakała tam vajaroŭ Charadu." />
+    <string id="taom_cc_taom_education_aserai_1_text" text="Jeździli z vojskam Čornaha Źmieja." />
+    <string id="taom_cc_taom_education_aserai_2_desc" text="Vy vučylisia ŭ źniasilvajučaj śpiakocie paŭdniovych pustelniaŭ, trymajučy stroj ź siakieraj i kapjom pavodle niaŭmolnych zvyčajaŭ Charadzkaj piachoty. Tryvałaść pad soncam caniłasia vyšej za ŭsio." />
+    <string id="taom_cc_taom_education_aserai_2_text" text="Vučylisia z pustelnymi Charadzkimi kapijnikami." />
+    <string id="taom_cc_taom_education_aserai_3_desc" text="Vy vandravali pa raspalenych karavannych šlachach Charadu, mianiali ekzatyčnyja tavary na kirmašach pustelnych haradoŭ i vučylisia pierakonvać u zahartavanych handlaroŭ, što šmat razoŭ pierasiakali Soniečnyja Ziemli. Daroha navučyła vas bolš, čym lubaja zala." />
+    <string id="taom_cc_taom_education_aserai_3_text" text="Vieźli tavary pa paŭdniovych pustelnych darohach." />
+    <string id="taom_cc_taom_education_aserai_4_desc" text="Vy pracavali na zrošvanych palach vakoł pustelnych aazisaŭ, vučylisia zdabyvać uradžaj z suchoj ziamli i vytrymlivać ciažkuju ziemlarobčuju pracu pad biaźlitasnym soncam. Kali pryjšoŭ vajskovy nabor, vy byli padciahnutyja, dužyja i hatovyja." />
+    <string id="taom_cc_taom_education_aserai_4_text" text="Pracavali na palach aazisaŭ u sercy Charadu." />
+    <string id="taom_cc_taom_education_aserai_5_desc" text="Vy vandravali z kačavymi plamionami, vučylisia aryjentavacca pa zorkach i čytać ledź zaŭvažnyja prykmiety pustelni. Łuk byŭ vašaj najnadziejniejšaj pryładaj, a biaźmiežnyja Soniečnyja Ziemli navučyli bačyć cel zadoŭha da taho, jak jana zaŭvažyć vas." />
+    <string id="taom_cc_taom_education_aserai_5_text" text="Jeździli z kačavymi plamionami pa Soniečnych Ziemlach." />
+    <string id="taom_cc_taom_education_aserai_6_desc" text="Vy dałučylisia da zahonaŭ, što rabavali karavany ŭ hłybini pustelni, vučylisia chutka pierasiakać piaski i kidać drotyk z kania, pierš čym achova karavanu paśpieje stać u stroj. Žyćcio pustelnych razbojnikaŭ było žorstkaje, ale pavučalnaje." />
+    <string id="taom_cc_taom_education_aserai_6_text" text="Chadzili z zahonami piasčanych nalotnikaŭ za miežami aazisaŭ." />
+    <string id="taom_cc_taom_education_battania_1_desc" text="Z maładości vas uziali pad svaju apieku Rejndžary Poŭnačy. Vy vučylisia biasšumna ruchacca pa dzikich ziemlach Eryjadoru i vysočvać vorahaŭ siarod ruinaŭ Arnoru. Rejndžary prasili mała, ale patrabavali ŭsiaho, i vy navučylisia heta davać." />
+    <string id="taom_cc_taom_education_battania_1_text" text="Vandravali pa paŭnočnych dzikich ziemlach z Dunedajnami." />
+    <string id="taom_cc_taom_education_battania_2_desc" text="Vy stali vučniami adnaho ź lekaraŭ Dunedajnaŭ, što zachoŭvali na poŭnačy viedy Zachodniaj Ziamli, i vučylisia paznavać raśliny dy lačyć rany srodkami, jakija davała dzikaja pryroda. Mudraść i praktyčnyja viedy šanavalisia adnolkava." />
+    <string id="taom_cc_taom_education_battania_2_text" text="Vyvučali lekavańnie i ziołki ŭ rejndžara-lekara." />
+    <string id="taom_cc_taom_education_battania_3_desc" text="Vy patrulavali ruiny Arnoru z Dunedajnami, vučylisia bicca miačom i kapjom suprać Orčych zahonaŭ, što vypraboŭvali paŭnočnyja rubiažy. Rejndžary nia mieli ćviardyniaŭ, tolki pilnaść, i vy spaznali jaje košt." />
+    <string id="taom_cc_taom_education_battania_3_text" text="Bilisia z patrulami rejndžaraŭ suprać Orkaŭ i vaŭkoŭ." />
+    <string id="taom_cc_taom_education_battania_4_desc" text="Vy rabili klinki i ramantavali ryštunak u małych schavanych sieliščach, dzie zimavali Dunedajny. Vy vučylisia aščadnamu ramiastvu: materyjałaŭ było mała, i kožnaja reč musiła słužyć doŭha. U vas vypracavalisia dakładnaść majstra i vajarskaje razumieńnie taho, što patrebna zbroi." />
+    <string id="taom_cc_taom_education_battania_4_text" text="Pracavali ŭ kuźni sielišča rejndžaraŭ." />
+    <string id="taom_cc_taom_education_battania_5_desc" text="Vy vučylisia čytać ślady ludziej i źviaroŭ u starych lasach i vierasovych pustkach Eryjadoru, palujučy na dzičynu dziela ježy i na Orčych vyviednikaŭ dziela biaśpieki sieliščaŭ. Łuk byŭ vašaj pieršaj movaj, a dzikija ziemli — druhim domam." />
+    <string id="taom_cc_taom_education_battania_5_text" text="Vysočvali dzičynu i vorahaŭ u dzikich ziemlach Eryjadoru." />
+    <string id="taom_cc_taom_education_battania_6_desc" text="Vy žyli svajoj kiemnaściu na darohach Poŭnačy, mianiali drobnuju pracu na ježu i načleh, a časam brali toje, čaho vam nie prapanoŭvali. Dunedajny prachodzili praz tyja samyja sieliščy, ale ni z kim nie razmaŭlali. Heta navučyła vas, što nieprykmietnaść — taksama ŭłada." />
+    <string id="taom_cc_taom_education_battania_6_text" text="Vandravali miž vioskami biezymienna." />
+    <string id="taom_cc_taom_education_bluecraig_1_desc" text="U aśvietlenych pachodniami vučebnych zalach hornaj ćviardyni vy spaznali pieršyja bai, vučylisia imkliva jeździć i vałodać ciažkaj zbrojaj pavodle zvyčajaŭ paŭnočnych Orčych kłanaŭ. Stanovišča atrymlivali tyja, chto moh pakazać siabie ŭ jamie pierad starejšynami." />
+    <string id="taom_cc_taom_education_bluecraig_1_text" text="Vučylisia ŭ skalnych zalach Siniaj Skały." />
+    <string id="taom_cc_taom_education_bluecraig_2_desc" text="U šumnych kavalskich zalach hary vy vučylisia kavać hrubuju, ale dziejsnuju zbroju i mianiać jaje na prypasy dy pasłuhi. Praca była niepryhožaja, ale majsterstva sapraŭdnaje. Z kuźni vy vyjšli, razumiejučy i žaleza, i handal." />
+    <string id="taom_cc_taom_education_bluecraig_2_text" text="Vučylisia ŭ zbrojnych kavaloŭ Siniaj Skały." />
+    <string id="taom_cc_taom_education_bluecraig_3_desc" text="Vy machali kirkaj u ciomnych šachtach Siniaj Skały, spaznajučy budovu hary i kanstrukcyju padporaŭ. Tuneli byli vašym domam, i vy mahli aryjentavacca ŭ ich navobmacak, što časta i davodziłasia rabić." />
+    <string id="taom_cc_taom_education_bluecraig_3_text" text="Kapali ŭ šachtach pad haroj." />
+    <string id="taom_cc_taom_education_bluecraig_4_desc" text="Vy chadzili z zahonami ŭ nabiehi na Šeryja Hory, vučylisia bicca siakieraj i kapjom pavodle žorstkaha zvyčaju paŭnočnych kłanaŭ: udaryć i źniknuć. Kožny raz vy viartalisia złaśniejšymi i krychu bolš upeŭnienymi ŭ svaim vyžyvańni." />
+    <string id="taom_cc_taom_education_bluecraig_4_text" text="Bilisia na pieravałach Šerych Horaŭ." />
+    <string id="taom_cc_taom_education_bluecraig_5_desc" text="Vy patrulavali skalistyja dzikija ziemli vakoł hornaj ćviardyni, vysočvali čužyncaŭ i čytali prykmiety varožaha ruchu. Chałodnaja paŭnočnaja hłuš dała vam ciarpieńnie i nieruchomaść łučnika, zdolnuju pieračakać lubuju cel." />
+    <string id="taom_cc_taom_education_bluecraig_5_text" text="Vandravali pa dzikich ziemlach vakoł Siniaj Skały." />
+    <string id="taom_cc_taom_education_bluecraig_6_desc" text="Vyhnanyja abo ŭciakajučy ad niejkaha doŭhu, vy sami dbali pra siabie na niebiaśpiečnych pieravałach vakoł hary, vyžyvajučy kradziažom i kiemnaściu. Hety dośvied pazbaviŭ vas iluzijaŭ pra viernaść i daŭ vostry talent vybiracca ź niepryjemnaściaŭ." />
+    <string id="taom_cc_taom_education_bluecraig_6_text" text="Vyžyvali samastojna na hornych pieravałach." />
+    <string id="taom_cc_taom_education_dolguldur_1_desc" text="Vy vučylisia ŭ ciomnych pałacach ćviardyni Niekramanta, asvojvajučy alebardu i vialiki klinok pad pilnym vokam nahladnikaŭ u kapturach. Cień, što lažaŭ na hetym miescy, pranikaŭ vam u kości i abvastraŭ schilnaść da hvałtu." />
+    <string id="taom_cc_taom_education_dolguldur_1_text" text="Vučylisia ŭ cieniavych pałacach Doł Hułduru." />
+    <string id="taom_cc_taom_education_dolguldur_2_desc" text="Vy pracavali ŭ kuźniach čornaha žaleza Doł Hułduru, vučylisia vyrablać zbroju va ŭmovach, što złamali b słabiejšuju moładź. Materyjały byli ciomnyja, a mietady jašče ciamniejšyja. Vy vyjšli ź viedami, u jakich mała chto pryznaŭsia b." />
+    <string id="taom_cc_taom_education_dolguldur_2_text" text="Kavali cieniavuju stal u ciomnych majsterniach." />
+    <string id="taom_cc_taom_education_dolguldur_3_desc" text="Vy pracavali na padziemnych raskopkach Doł Hułduru, ciahali bloki i ŭmacoŭvali tuneli ŭ viečnaj ciemry pad apahanienym uzhorkam. Praca nia mieła kanca, i tolki tryvałaść mahła kupić krychu palohki." />
+    <string id="taom_cc_taom_education_dolguldur_3_text" text="Ciahali kamień u piačorach ćviardyni." />
+    <string id="taom_cc_taom_education_dolguldur_4_desc" text="Vy chadzili ź ciomnymi patrulami, što pašyrali skviernu Doł Hułduru ŭ paŭdniovym Zmročnym Lesie, siakieraj i kapjom źniščajučy supraciŭ. Kožny vychad zavodziŭ vas hłybiej u skažony les i pakidaŭ usio mienš ad vas raniejšych." />
+    <string id="taom_cc_taom_education_dolguldur_4_text" text="Bilisia ŭ cieniavych patrulach Začaravanaha Lesu." />
+    <string id="taom_cc_taom_education_dolguldur_5_desc" text="Vy vysočvali zdabyču ŭ apahanienych zaraśnikach paŭdniovaha Zmročnaha Lesu, zabivali kožnuju istotu, što nabližałasia da ćviardyni, i vučylisia biasšumna ruchacca ŭ lesie, jaki pierakručvaŭ kožnuju ściežku. Vašy vočy pryzvyčailisia da śvietu biaz sonca." />
+    <string id="taom_cc_taom_education_dolguldur_5_text" text="Palavali na ŭskrainach ciomnaha lesu." />
+    <string id="taom_cc_taom_education_dolguldur_6_desc" text="Vy słužyli kurjeram i ahientam u sietcy Niekramanta, nieśli paviedamleńni praź ciomny les suviaznym, što nikoli nie pakazvali tvaraŭ. Vy spaznali, što cieni — vašyja daśpiechi, a maŭčańnie — najlepšaja zbroja." />
+    <string id="taom_cc_taom_education_dolguldur_6_text" text="Ruchalisia praź cieni jak špieh Niekramanta." />
+    <string id="taom_cc_taom_education_empire_1_desc" text="Vy vučylisia z synami pravadyra na hrazkich placoŭkach hornaj ćviardyni, asvojvajučy imklivuju jazdu i dvuchručnuju zbroju ŭ hrubym Dunłandzkim styli. Kožny siniak byŭ urokam, a kožny ŭrok nios staruju kryŭdu na konnych panoŭ." />
+    <string id="taom_cc_taom_education_empire_1_text" text="Vučylisia z maładymi vajarami kłanavaha pravadyra." />
+    <string id="taom_cc_taom_education_empire_2_desc" text="Vy nieśli tavary i naviny pamiž hornymi sieliščami i račnymi kirmašami, vučylisia ŭparta tarhavacca i ŭśmichacca pakupnikam, jakim nie daviarali. Darohi pamiž Dunłandam i vialikim śvietam byli ciažkija, i abajańnie časta kaštavała tańniej za mieč." />
+    <string id="taom_cc_taom_education_empire_2_text" text="Handlavali miž hornymi kłanami i nizinnymi kirmašami." />
+    <string id="taom_cc_taom_education_empire_3_desc" text="Maładość vy praviali, dahladajučy statki na vietranych schiłach Dunłandu, a kali pryjšoŭ zaklik, vam uručyli kapjo i šturchnuli ŭ apałčeńnie. Uzhorki zrabili vas tryvałymi, a apałčeńnie — niebiaśpiečnymi." />
+    <string id="taom_cc_taom_education_empire_3_text" text="Paśvili aviečak i vastryli kopji na ŭzhorkach Dunłandu." />
+    <string id="taom_cc_taom_education_empire_4_desc" text="Vy vučylisia apracoŭvać mietał i dreva ŭ praktyčnych ramiostvach Dunłandzkich sieliščaŭ, robiačy pryłady, zbroju i detali dla kłanaŭ. Praca dała vam sprytnyja ruki i razumieńnie taho, jak rečy źbirajucca i jak ich možna razabrać." />
+    <string id="taom_cc_taom_education_empire_4_text" text="Pracavali ŭ kuźni i za raźbiarskim varštatam." />
+    <string id="taom_cc_taom_education_empire_5_desc" text="U maładości vy spaznavali lasnyja chrybty la Imhlistych Horaŭ, vysočvali aleniaŭ i ŭzialisia za łuk raniej, čym bolšaść dziaciej mahła pravilna jaho trymać. Les zachoŭvaŭ tajamnicy, i vy spaznali bolšaść ź ich." />
+    <string id="taom_cc_taom_education_empire_5_text" text="Palavali i źbirali ježu ŭ lasach Dunłandu." />
+    <string id="taom_cc_taom_education_empire_6_desc" text="Vas vyhnali abo vy sami syšli, pravioŭšy junyja hady na ŭskrainie Dunłandzkaha hramadztva, znachodziačy pracu i kłopaty ŭ roŭnaj miery. Vy spaznali, što trapny kidok abo pierakanaŭčaja chłuśnia adčyniajuć dźviery, jakich nie adčynić nivodny kłanavy znak." />
+    <string id="taom_cc_taom_education_empire_6_text" text="Vandravali miž kłanami ŭ vyhnańni." />
+    <string id="taom_cc_taom_education_erebor_1_desc" text="Vy praktykavalisia ŭ bai z maładymi vajarami Domu Daina, vučylisia machać dvuchručnaj siakieraj u hułkich vučebnych zalach hłyboka pad Samotnaj Haroj. Kožny šnar byŭ urokam; kožny ŭrok — nahodaj dla honaru." />
+    <string id="taom_cc_taom_education_erebor_1_text" text="Vučylisia ŭ vialikaj zali z karaleŭskimi bratami siakiery." />
+    <string id="taom_cc_taom_education_erebor_2_desc" text="Maładość vy praviali za kavalskim varštatam, vučylisia apracoŭvać mietał u raspalenym sercy Samotnaj Hary. Vy spaznavali kaštoŭnaść ramiastva i handlu, niesučy hatovyja klinki na kirmašy Dejłu, kali zhasała śviatło ŭ kuźni." />
+    <string id="taom_cc_taom_education_erebor_2_text" text="Vučylisia ŭ kuźniach Ereboru." />
+    <string id="taom_cc_taom_education_erebor_3_desc" text="Vy machali kirkaj u najnižejšych halerejach Ereboru jašče da taho, jak pačali halicca, spaznajučy tajemnyja prachody hary i budovu tunelaŭ dy padporaŭ. Hłybinny kamień staŭ vam hetak ža znajomy, jak adkrytaje nieba." />
+    <string id="taom_cc_taom_education_erebor_3_text" text="Pracavali ŭ hłybokich šachtach Samotnaj Hary." />
+    <string id="taom_cc_taom_education_erebor_4_desc" text="Vy vučylisia dyscyplinavanamu blizkamu boju vajaroŭ Daina Žaleznanohaha, trymajučy ščyt i pracujučy siakieraj u ciesnym tunelnym šychcie. Vaš karotki krok byŭ pieravahaj u kalidorach, dzie vyšejšyja spatykalisia." />
+    <string id="taom_cc_taom_education_erebor_4_text" text="Vučylisia ŭ ścianie ščytoŭ Žaleznanohaha." />
+    <string id="taom_cc_taom_education_erebor_5_desc" text="Z malenstva vy dapamahali ŭličvać vielizarnaje bahaćcie Ereboru, vučylisia vieści knihi i razumieć zabieśpiačeńnie hornaha haspadarstva. Praca zrabiła vas mietadyčnymi i dała stratehičnaje razumieńnie resursaŭ." />
+    <string id="taom_cc_taom_education_erebor_5_text" text="Ličyli maniety ŭ schoviščach skarbnicy." />
+    <string id="taom_cc_taom_education_erebor_6_desc" text="Vy vandravali pa schiłach vakoł Ereboru ŭ składzie vonkavaj varty, vučylisia vysočvać Orčyja atrady i stralać sa schovišča ŭ sasnovym lesie. Hornaje pavietra abvastryła vašyja pačućci, a adlehłaść stała chaŭruśnikam." />
+    <string id="taom_cc_taom_education_erebor_6_text" text="Patrulavali pieradhorji i lasnyja ściežki." />
+    <string id="taom_cc_taom_education_goblin_1_desc" text="U aśvietlenych pachodniami vučebnych zalach hornaj ćviardyni vy spaznali pieršyja bai, vučylisia imkliva jeździć i vałodać ciažkaj zbrojaj pavodle zvyčajaŭ paŭnočnych Orčych kłanaŭ. Stanovišča atrymlivali tyja, chto moh pakazać siabie ŭ jamie pierad starejšynami." />
+    <string id="taom_cc_taom_education_goblin_1_text" text="Vučylisia ŭ tunelnych zalach Hoblin-Horadu." />
+    <string id="taom_cc_taom_education_goblin_2_desc" text="U šumnych kavalskich zalach hary vy vučylisia kavać hrubuju, ale dziejsnuju zbroju i mianiać jaje na prypasy dy pasłuhi. Praca była niepryhožaja, ale majsterstva sapraŭdnaje. Z kuźni vy vyjšli, razumiejučy i žaleza, i handal." />
+    <string id="taom_cc_taom_education_goblin_2_text" text="Vučylisia ŭ zbrojnych kavaloŭ Hoblin-Horadu." />
+    <string id="taom_cc_taom_education_goblin_3_desc" text="Vy machali kirkaj u ciomnych šachtach Hoblin-Horadu, spaznajučy budovu hary i kanstrukcyju padporaŭ. Tuneli byli vašym domam, i vy mahli aryjentavacca ŭ ich navobmacak, što časta i davodziłasia rabić." />
+    <string id="taom_cc_taom_education_goblin_3_text" text="Kapali ŭ šachtach pad haroj." />
+    <string id="taom_cc_taom_education_goblin_4_desc" text="Vy chadzili z zahonami ŭ nabiehi na Šeryja Hory, vučylisia bicca siakieraj i kapjom pavodle žorstkaha zvyčaju paŭnočnych kłanaŭ: udaryć i źniknuć. Kožny raz vy viartalisia złaśniejšymi i krychu bolš upeŭnienymi ŭ svaim vyžyvańni." />
+    <string id="taom_cc_taom_education_goblin_4_text" text="Bilisia na pieravałach Šerych Horaŭ." />
+    <string id="taom_cc_taom_education_goblin_5_desc" text="Vy patrulavali skalistyja dzikija ziemli vakoł hornaj ćviardyni, vysočvali čužyncaŭ i čytali prykmiety varožaha ruchu. Chałodnaja paŭnočnaja hłuš dała vam ciarpieńnie i nieruchomaść łučnika, zdolnuju pieračakać lubuju cel." />
+    <string id="taom_cc_taom_education_goblin_5_text" text="Vandravali pa dzikich ziemlach vakoł Hoblin-Horadu." />
+    <string id="taom_cc_taom_education_goblin_6_desc" text="Vyhnanyja abo ŭciakajučy ad niejkaha doŭhu, vy sami dbali pra siabie na niebiaśpiečnych pieravałach vakoł hary, vyžyvajučy kradziažom i kiemnaściu. Hety dośvied pazbaviŭ vas iluzijaŭ pra viernaść i daŭ vostry talent vybiracca ź niepryjemnaściaŭ." />
+    <string id="taom_cc_taom_education_goblin_6_text" text="Vyžyvali samastojna na hornych pieravałach." />
+    <string id="taom_cc_taom_education_gondor_1_desc" text="Vy raśli i vučylisia ź dziećmi Hondarskich šlachietnych radavodach u pałacach Minas Tyrytu. Vy asvojvali mieč i dzidu pad kiraŭnictvam rycaraŭ, prysiahłych Namieśniku, i doŭhimi hadzinami praktykavali vierchavuju jazdu ŭ Pielenory." />
+    <string id="taom_cc_taom_education_gondor_1_text" text="Vučylisia z synami šlachietnych damoŭ." />
+    <string id="taom_cc_taom_education_gondor_2_desc" text="Padletkavyja hady vy praviali, vykonvajučy daručeńni i vyvučajučy rachunki ŭ šmatjarusnych kirmašovych zalach Biełaha Horadu. Vy chutka spaznali mastactva ŭhody, leściačy handiałram i ličačy maniety ŭ cieni Biełaj Viežy." />
+    <string id="taom_cc_taom_education_gondor_2_text" text="Vučylisia na kirmašach Minas Tyrytu." />
+    <string id="taom_cc_taom_education_gondor_3_desc" text="Vy pracavali ad śvitańnia da zmroku na ŭradlivych ziemlach za haradzkimi ścienami, ciahali snapy i hnali vałoŭ pa Pielenory. Kali sklikali apałčeńnie, vam dali kapjo, i surovy vieteran pamiežnych vojnaŭ pačaŭ vučyć vas strajavomu boju." />
+    <string id="taom_cc_taom_education_gondor_3_text" text="Pracavali na palach Pielenoru." />
+    <string id="taom_cc_taom_education_gondor_4_desc" text="Vy vučylisia ramiastvu ŭ kavalskim kvartale Minas Tyrytu, raźdźmuchvali miachi i vastryli lazo pad strohim nahladam majstra-zbrojnika. Da staleńnia vašy ruki byli ŭ mazalach ad mołata, i vy mahli paznać zahartoŭku klinka pa jahonym źvinie." />
+    <string id="taom_cc_taom_education_gondor_4_text" text="Vučylisia ŭ zbrojnika Biełaha Horadu." />
+    <string id="taom_cc_taom_education_gondor_5_desc" text="Z maładości vy chadzili za Rejndžarami Itylijenu, vučylisia biasšumna ruchacca pa zarosłych sadach na ŭschod ad Anduinu. Vy naciahnuli pieršy łuk raniej, čym vyraśli dastatkova, kab pravilna stralać, i navučylisia čytać ślady botaŭ u hrazi." />
+    <string id="taom_cc_taom_education_gondor_5_text" text="Vandravali pa dzikich ziemlach Itylijenu." />
+    <string id="taom_cc_taom_education_gondor_6_desc" text="Vy raśli, korpajučysia ŭ raźbitych kamianiach Ashilijatu, pradavali znojdzienaje sałdatam i za hrošy nasili paviedamleńni miž zastavami. Razburany horad navučyŭ vas sprytu i chitraści: kinuty kamień moh adahnać čałavieka ŭdvaja bolšaha za vas." />
+    <string id="taom_cc_taom_education_gondor_6_text" text="Šukali zdabyču siarod ruinaŭ Ashilijatu." />
+    <string id="taom_cc_taom_education_gundabad_1_desc" text="U aśvietlenych pachodniami vučebnych zalach hornaj ćviardyni vy spaznali pieršyja bai, vučylisia imkliva jeździć i vałodać ciažkaj zbrojaj pavodle zvyčajaŭ paŭnočnych Orčych kłanaŭ. Stanovišča atrymlivali tyja, chto moh pakazać siabie ŭ jamie pierad starejšynami." />
+    <string id="taom_cc_taom_education_gundabad_1_text" text="Vučylisia ŭ bajavych zalach hary Hundabad." />
+    <string id="taom_cc_taom_education_gundabad_2_desc" text="U šumnych kavalskich zalach hary vy vučylisia kavać hrubuju, ale dziejsnuju zbroju i mianiać jaje na prypasy dy pasłuhi. Praca była niepryhožaja, ale majsterstva sapraŭdnaje. Z kuźni vy vyjšli, razumiejučy i žaleza, i handal." />
+    <string id="taom_cc_taom_education_gundabad_2_text" text="Vučylisia ŭ zbrojnych kavaloŭ Hundabadu." />
+    <string id="taom_cc_taom_education_gundabad_3_desc" text="Vy machali kirkaj u ciomnych šachtach Hundabadu, spaznajučy budovu hary i kanstrukcyju padporaŭ. Tuneli byli vašym domam, i vy mahli aryjentavacca ŭ ich navobmacak, što časta i davodziłasia rabić." />
+    <string id="taom_cc_taom_education_gundabad_3_text" text="Kapali ŭ šachtach pad haroj." />
+    <string id="taom_cc_taom_education_gundabad_4_desc" text="Vy chadzili z zahonami ŭ nabiehi na Šeryja Hory, vučylisia bicca siakieraj i kapjom pavodle žorstkaha zvyčaju paŭnočnych kłanaŭ: udaryć i źniknuć. Kožny raz vy viartalisia złaśniejšymi i krychu bolš upeŭnienymi ŭ svaim vyžyvańni." />
+    <string id="taom_cc_taom_education_gundabad_4_text" text="Bilisia na pieravałach Šerych Horaŭ." />
+    <string id="taom_cc_taom_education_gundabad_5_desc" text="Vy patrulavali skalistyja dzikija ziemli vakoł hornaj ćviardyni, vysočvali čužyncaŭ i čytali prykmiety varožaha ruchu. Chałodnaja paŭnočnaja hłuš dała vam ciarpieńnie i nieruchomaść łučnika, zdolnuju pieračakać lubuju cel." />
+    <string id="taom_cc_taom_education_gundabad_5_text" text="Vandravali pa dzikich ziemlach vakoł Hundabadu." />
+    <string id="taom_cc_taom_education_gundabad_6_desc" text="Vyhnanyja abo ŭciakajučy ad niejkaha doŭhu, vy sami dbali pra siabie na niebiaśpiečnych pieravałach vakoł hary, vyžyvajučy kradziažom i kiemnaściu. Hety dośvied pazbaviŭ vas iluzijaŭ pra addanaść i daŭ vostry talent vybiracca ź niepryjemnaściaŭ." />
+    <string id="taom_cc_taom_education_gundabad_6_text" text="Vyžyvali samastojna na hornych pieravałach." />
+    <string id="taom_cc_taom_education_isengard_1_desc" text="Vas haniali praz žorstkija vučeńni na ŭtrambavanych dvarach Izienhardu, dzie vy asvojvali alebardu i dvuchručnuju zbroju pad nahladam siaržantaŭ Uruk-chajaŭ. Vojski Sarumana treniravalisia biaź litaści, i miakkaść chutka ź vas vybili." />
+    <string id="taom_cc_taom_education_isengard_1_text" text="Vučylisia ŭ bajavym dvary Ortanku." />
+    <string id="taom_cc_taom_education_isengard_2_desc" text="U dymnych majsterniach, što karmili vajennuju mašynu Sarumana, vy vučylisia apracoŭvać mietał i raźmiarkoŭvać materyjały, asvojvajučy ramiastvo i zabieśpiačeńnie pad ciskam. Praca była niaspynnaja i vynachodlivaja, a Saruman uznaharodžvaŭ kiemnaść." />
+    <string id="taom_cc_taom_education_isengard_2_text" text="Vučylisia ŭ miechaničnych majsterniach pad Ortankam." />
+    <string id="taom_cc_taom_education_isengard_3_desc" text="Vas adpravili ŭ jamy, jak tolki stała chapać siły, kab raźbivać skały i ciahać parodu dla biaskoncych budoŭlaŭ Sarumana. Praca pavialičyła vašuju tryvałaść za miežy taho, što mahło vynieści cieła bolšaści ludziej." />
+    <string id="taom_cc_taom_education_isengard_3_text" text="Kapali i ciahali parodu ŭ jamach Izienhardu." />
+    <string id="taom_cc_taom_education_isengard_4_desc" text="Vy vučylisia razam z vyviedzienymi vajarami Izienhardu, trymajučy kapjo i siekučy miačom u ščylnym šychcie. Pakolki vy nie byli ni Urukam, ni čystym Čałaviekam, dziela pryznańnia davodziłasia być udvaja bolš niaŭmolnymi." />
+    <string id="taom_cc_taom_education_isengard_4_text" text="Vučylisia razam ź piachotaj Uruk-chajaŭ." />
+    <string id="taom_cc_taom_education_isengard_5_desc" text="Vy vyviedvali Ŭołd i podstupy da Chelmavaj Padzi dla Izienhardu, vučylisia chutka i nieprykmietna pierasiakać adkrytyja ziemli. Čytańnie miascovaści i paźbiahańnie patruloŭ Rochiryma abvastryli vašyja instynkty." />
+    <string id="taom_cc_taom_education_isengard_5_text" text="Vyviedvali raŭniny Rochanu dla vačej Sarumana." />
+    <string id="taom_cc_taom_education_isengard_6_desc" text="Vašyja sprytnyja palcy i kiemnaść dazvolili vykarystoŭvać vas kurjeram i danosčykam u šerym śviecie špiehaŭ Sarumana. Vy spaznali, kolki kaštuje tajamnica i kolki bolu treba, kab jaje zachavać." />
+    <string id="taom_cc_taom_education_isengard_6_text" text="Pieradavali źviestki praź cieni Izienhardu." />
+    <string id="taom_cc_taom_education_khuzait_1_desc" text="Vy vučylisia jak bajavy vieršnik Runu, pierajmajučy stepavy konny boj u starejšynaŭ, čyje baćki chadzili na Hondar pad ściaham čyrvonaha śvitańnia. Vialikija ŭschodnija raŭniny byli vašaj vučebnaj placoŭkaj, a koń — najnadziejniejšaj zbrojaj." />
+    <string id="taom_cc_taom_education_khuzait_1_text" text="Jeździli i vučylisia z bajavymi vieršnikami Ŭschodnikaŭ." />
+    <string id="taom_cc_taom_education_khuzait_2_desc" text="Vy vandravali handlovymi šlachami pamiž Runskim Moram i zachodnimi ziemlami, vučylisia mieć spravu z handlarami roznych narodaŭ i abajańniem raźviazvać sprečki. Uschodnija darohi byli niebiaśpiečnyja, i vaš jazyk musiŭ być vastrejšy za luby mieč." />
+    <string id="taom_cc_taom_education_khuzait_2_text" text="Tarhavalisia na handlovych darohach Uschodu." />
+    <string id="taom_cc_taom_education_khuzait_3_desc" text="Vy išli za siezonnymi pierasialeńniami stepavych kłanaŭ, vučylisia zhortvać lahier i pieraadolvać vialikija adlehłaści pieššu dy viarchom u luboje nadvorje. Kačavoje žyćcio dało tryvałuju vytryvałaść i zvyčku da kopji." />
+    <string id="taom_cc_taom_education_khuzait_3_text" text="Vandravali z kačavymi kłanami pa ŭschodnich stepach." />
+    <string id="taom_cc_taom_education_khuzait_4_desc" text="Vy haspadaryli va ŭradlivych dalinach vakoł unutranaha mora, vučylisia rabić pryłady i aščadna karystacca materyjałami pavodle zvyčajaŭ Uschodnikaŭ. Kali pryjšoŭ čas vučycca klinku, vy ŭzialisia za jaho ź mietadyčnaj dyscyplinaj, vyhadavanaj haspadarkaj." />
+    <string id="taom_cc_taom_education_khuzait_4_text" text="Pracavali ŭ haspadarkach dalinaŭ la Runskaha Mora." />
+    <string id="taom_cc_taom_education_khuzait_5_desc" text="Vy siadzieli z šamanami i lekarami kłanaŭ Uschodnikaŭ, vyvučali abradavyja viedy i praktyčnaje lekavańnie, što padtrymlivali žyćcio kačeŭnikaŭ na adkrytych raŭninach. Słovy i razumieńnie byli vašymi pryładami zadoŭha da zbroi." />
+    <string id="taom_cc_taom_education_khuzait_5_text" text="Vyvučali viedy pra duchaŭ i lekavańnie ŭ kłanavych starejšynaŭ." />
+    <string id="taom_cc_taom_education_khuzait_6_desc" text="Vy słužyli pieradavymi vyviednikami konnych kałonaŭ Uschodnikaŭ, jechali na niekalki dzion napieradzie hałoŭnych siłaŭ i paviedamlali pra znojdzienaje. Praca patrabavała nieprykmietnaści, trapnaj stralby z kania i razumieńnia, kali lepš uciakać, čym bicca." />
+    <string id="taom_cc_taom_education_khuzait_6_text" text="Vyviedvali daloka napieradzie ŭschodniaha vojska." />
+    <string id="taom_cc_taom_education_lindon_1_desc" text="Na cichich vučebnych placoŭkach Lindanu vy asvojvali vierchavuju jazdu i boj z płaŭnaj hracyjaj, jakoj patrabavała Elfijskaja tradycyja. Vialikaja biblijateka zaŭsiody była pobač, i klinok dy padańni vyvučalisia razam." />
+    <string id="taom_cc_taom_education_lindon_1_text" text="Vučylisia ŭ konnych dvarach Mitłandu." />
+    <string id="taom_cc_taom_education_lindon_2_desc" text="Junyja hady vy praviali, vyvučajučy ramiostvy i historyju, zachavanyja ŭ Lindanie, pobač z majstrami i znaŭcami padańniaŭ. Doŭhija viečary razmovaŭ abvastrali vaš jazyk i razumieńnie daŭniaha minułaha śvietu." />
+    <string id="taom_cc_taom_education_lindon_2_text" text="Vyvučali ramiostvy i padańni ŭ zalach Kirdana." />
+    <string id="taom_cc_taom_education_lindon_3_desc" text="Vy pracavali ŭ terasnych sadach Mitłandu, vučylisia ciarpieńniu i starannaści ŭ Elfaŭ, što dahladali tyja samyja hradki cełuju epochu. Miž radoŭ vy praktykavali mieč i zaŭvažali, što dohlad žyvoha vučyć suraźmiernaj sile." />
+    <string id="taom_cc_taom_education_lindon_3_text" text="Dahladali sady i pładovyja drevy Šerych Havaniaŭ." />
+    <string id="taom_cc_taom_education_lindon_4_desc" text="Vy supravadžali Elfijskich vartaŭnikoŭ u doŭhich abychodach schavanych ściežak daliny, vučylisia čytać les i vypuskać strału raniej, čym zdabyča pačuje vas. Mir daliny byŭ ciažka zdabyty, i vy dapamahali jaho zachoŭvać." />
+    <string id="taom_cc_taom_education_lindon_4_text" text="Nieśli pamiežnuju vartu Mitłandu." />
+    <string id="taom_cc_taom_education_lindon_5_desc" text="Vy słužyli ŭ lačebnych pakojach Lindanu, vyvučali ziołki i majsterstva lekavańnia pad kiraŭnictvam lekaraŭ Kirdana. Dohlad stomlenych padarožnikaŭ i paranienych Elfaŭ daŭ vam viedy i spahadu, što prychodzić ź imi." />
+    <string id="taom_cc_taom_education_lindon_5_text" text="Vučylisia lekavańniu ŭ zalach Kirdana." />
+    <string id="taom_cc_taom_education_lindon_6_desc" text="Vy pry kožnaj mahčymaści vychodzili za miežy Lindanu, daśledavali Viežavyja Ŭzhorki i bierahi Zatoki Łun. Vy palubili ryzyku i vyjavili, što možacie vyžyć chitraściu tam, dzie mieč tolki prynios by kłopaty." />
+    <string id="taom_cc_taom_education_lindon_6_text" text="Vandravali dzikimi darohami za miežami daliny." />
+    <string id="taom_cc_taom_education_lothlorien_1_desc" text="Vy asvojvali vajarskaje majsterstva ŭ srebnych dvarach Karas Haładonu, vyvučali šyrokija ŭzmachi miača Haładrymaŭ u śviatle siły Vaładarki. Kožnaja ranica pačynałasia z vučeńniaŭ, a kožny viečar — z zornaha śviatła i daŭniaj pamiaci." />
+    <string id="taom_cc_taom_education_lothlorien_1_text" text="Vučylisia z vartaŭnikami Karas Haładonu." />
+    <string id="taom_cc_taom_education_lothlorien_2_desc" text="Vy vyvučali tkactva i ramiostvy Łatłoryjenu razam sa słavutymi Elfijskimi tkačami, što rabili srebnyja i załatyja tkaniny. Praca patrabavała niezvyčajnaj dakładnaści, i ŭ Załatym Lesie vy spaznali nieparyŭnaść pryhažości i pierakanańnia." />
+    <string id="taom_cc_taom_education_lothlorien_2_text" text="Tkali i zajmalisia ramiastvom u małarnavym horadzie." />
+    <string id="taom_cc_taom_education_lothlorien_3_desc" text="Vy doŭha i cicha nieśli vartu na vysokich placoŭkach siarod halinaŭ małarnaŭ, vučylisia čytać les unizie i vypuskać streły sa srebnymi nakaniečnikami sa śmiarotnym spakojem. Biaskoncaje ciarpieńnie hetaj varty zahartavała vaš pohlad i supakoiła ruku." />
+    <string id="taom_cc_taom_education_lothlorien_3_text" text="Nieśli vartu na placoŭkach małarnavych drevaŭ." />
+    <string id="taom_cc_taom_education_lothlorien_4_desc" text="Vy chadzili pa vonkavych rubiažach Łatłoryjenu, vučylisia zaŭvažać prykmiety Orčych uvarvańniaŭ na pieravałach Daliny Ćmianych Strumieniaŭ. Doŭhija dni maŭklivaha nazirańnia i raptoŭnych dziejańniaŭ zrabili vas palaŭničymi, ciarplivymi, jak les, i chutkimi, jak strała." />
+    <string id="taom_cc_taom_education_lothlorien_4_text" text="Patrulavali srebnyja miežy Załatoha Lesu." />
+    <string id="taom_cc_taom_education_lothlorien_5_desc" text="Vy vučylisia ŭ lekaraŭ Łatłoryjenu, źbirali atełas i vyvučali ziołki dy rany ŭ tych, chto zajmaŭsia hetym majsterstvam stahodździami. Łaska Vaładarki dakranałasia da ŭsiaho lekavańnia ŭ hetych miežach." />
+    <string id="taom_cc_taom_education_lothlorien_5_text" text="Vyvučali lačebnaje majsterstva Załatoha Lesu." />
+    <string id="taom_cc_taom_education_lothlorien_6_desc" text="Niaŭrymślivaja cikaŭnaść časta vyvodziła vas samastojna za schavanyja miežy Łatłoryjenu daśledavać bierahi Anduinu i buryja ziemli za imi. Vy vučylisia prachodzić nieprykmietna i ŭžyvać padman, kali prostyja šlachi byli zakrytyja." />
+    <string id="taom_cc_taom_education_lothlorien_6_text" text="Vandravali za miežami lesu pa ŭłasnych spravach." />
+    <string id="taom_cc_taom_education_mirkwood_1_desc" text="Vy vučylisia z maładymi vajarami Domu Lasnoha Karala, asvojvali ruch i boj siarod vialikich bukaŭ pad hornymi zalami. Pałac byŭ patrabavalny: ad vas čakali hetkaj ža vastryni słovaŭ, jak i klinka." />
+    <string id="taom_cc_taom_education_mirkwood_1_text" text="Vučylisia z damašniaj vartaj pałacu Tranduiła." />
+    <string id="taom_cc_taom_education_mirkwood_2_desc" text="Vy supravadžali tavary praź cieni Zmročnaha Lesu, vučylisia čytać les i tarhavacca ŭ kancy niebiaśpiečnaha šlachu. Šlach nikoli nia byŭ biaśpiečny, i handlary, jakija vyžyvali, byli abajalnyja, chutkija i pilnyja." />
+    <string id="taom_cc_taom_education_mirkwood_2_text" text="Nieśli tavary pa Lasnoj Darozie." />
+    <string id="taom_cc_taom_education_mirkwood_3_desc" text="Vy raśli, dahladajučy palany i apracavanyja ŭčastki na ŭskrainach Lasnoha Panstva, źbirali toje, što davaŭ zacienieny les. Praca była ciažkaja i niebiaśpiečnaja, i vy navučylisia chutka ruchacca, kali nabližalisia ciomnyja istoty." />
+    <string id="taom_cc_taom_education_mirkwood_3_text" text="Źbirali ježu i haspadaryli na ŭźlesku." />
+    <string id="taom_cc_taom_education_mirkwood_4_desc" text="Vy vučylisia ŭ Elfijskich majstroŭ łukaŭ Zmročnaha Lesu, apracoŭvali narychtoŭki i naciahvali ciecivy słavutych lasnych łukaŭ. Praca patrabavała ciarpieńnia i trapnaści, i vašyja ruki navučylisia hetak ža dobra stvarać zbroju, jak i ŭžyvać jaje." />
+    <string id="taom_cc_taom_education_mirkwood_4_text" text="Rabili łuki i draŭlanyja vyraby ŭ zalach Elfijskaha Karala." />
+    <string id="taom_cc_taom_education_mirkwood_5_desc" text="Vy išli za lasnymi palaŭničymi ŭ najciamniejšyja častki Zmročnaha Lesu, vysočvali aleniaŭ i dzikoŭ u apahanienych zaraśnikach. Kožnaje palavańnie pahražała sustrečaj ź lasnymi istotami, i vy navučylisia stralać raniej, čym vyrazna pačujecie huk." />
+    <string id="taom_cc_taom_education_mirkwood_5_text" text="Palavali ŭ hłybini zacienienaha lesu." />
+    <string id="taom_cc_taom_education_mirkwood_6_desc" text="Vy čas ad času dałučalisia da patruloŭ za aficyjnymi miežami Tranduiła, vučylisia stavić pastki i zasady na pavučynych istotaŭ i Orčych vyviednikaŭ, što vypraboŭvali ŭskrainy Lasnoha Panstva. Chitraść zachoŭvała vam žyćcio tam, dzie adnoj advahi nie chapała." />
+    <string id="taom_cc_taom_education_mirkwood_6_text" text="Chadzili ź lasnoj pamiežnaj vartaj." />
+    <string id="taom_cc_taom_education_mistymountainorcs_1_desc" text="U aśvietlenych pachodniami vučebnych zalach hornaj ćviardyni vy spaznali pieršyja bai, vučylisia imkliva jeździć i vałodać ciažkaj zbrojaj pavodle zvyčajaŭ paŭnočnych Orčych kłanaŭ. Stanovišča atrymlivali tyja, chto moh pakazać siabie ŭ jamie pierad starejšynami." />
+    <string id="taom_cc_taom_education_mistymountainorcs_1_text" text="Vučylisia ŭ bajavych zalach Moryi." />
+    <string id="taom_cc_taom_education_mistymountainorcs_2_desc" text="U šumnych kavalskich zalach hary vy vučylisia kavać hrubuju, ale dziejsnuju zbroju i mianiać jaje na prypasy dy pasłuhi. Praca była hrubaja, ale majsterstva sapraŭdnaje. Z kuźni vy vyjšli, razumiejučy i žaleza, i handal." />
+    <string id="taom_cc_taom_education_mistymountainorcs_2_text" text="Vučylisia ŭ zbrojnych kavaloŭ Imhlistych Horaŭ." />
+    <string id="taom_cc_taom_education_mistymountainorcs_3_desc" text="Vy machali kirkaj u ciomnych šachtach Imhlistych Horaŭ, paznajučy budovu hary i kanstrukcyju padporaŭ. Tuneli byli vašym domam, i vy mahli aryjentavacca ŭ ich navobmacak, što časta i davodziłasia rabić." />
+    <string id="taom_cc_taom_education_mistymountainorcs_3_text" text="Kapali ŭ šachtach pad haroj." />
+    <string id="taom_cc_taom_education_mistymountainorcs_4_desc" text="Vy chadzili z zahonami ŭ nabiehi na Šeryja Hory, vučylisia bicca siakieraj i kapjom pavodle žorstkaha zvyčaju paŭnočnych kłanaŭ: udaryć i źniknuć. Kožny raz vy viartalisia złaśniejšymi i krychu bolš upeŭnienymi ŭ svaim vyžyvańni." />
+    <string id="taom_cc_taom_education_mistymountainorcs_4_text" text="Bilisia na pieravałach Šerych Horaŭ." />
+    <string id="taom_cc_taom_education_mistymountainorcs_5_desc" text="Vy patrulavali skalistyja dzikija ziemli vakoł hornaj ćviardyni, vysočvali čužyncaŭ i čytali prykmiety varožaha ruchu. Chałodnaja paŭnočnaja hłuš dała vam ciarpieńnie i nieruchomaść łučnika, zdolnuju pieračakać lubuju cel." />
+    <string id="taom_cc_taom_education_mistymountainorcs_5_text" text="Vandravali pa dzikich ziemlach vakoł Imhlistych Horaŭ." />
+    <string id="taom_cc_taom_education_mistymountainorcs_6_desc" text="Vyhnanyja abo ŭciakajučy ad niejkaha doŭhu, vy sami dbali pra siabie na niebiaśpiečnych pieravałach vakoł hary, vyžyvajučy kradziažom i kiemnaściu. Hety dośvied pazbaviŭ vas iluzijaŭ pra viernaść i daŭ vostry talent vybiracca ź niepryjemnaściaŭ." />
+    <string id="taom_cc_taom_education_mistymountainorcs_6_text" text="Vyžyvali samastojna na hornych pieravałach." />
+    <string id="taom_cc_taom_education_mordor_1_desc" text="Vas kidali na placoŭki jamnych bajoŭ Ciomnaj Viežy, jak tolki vy mahli trymać zbroju. Starejšyja vajary nie škadavali vas, i vy chutka spaznali, što vahańnie aznačaje bol. Bol navučyŭ bić pieršymi i mocna." />
+    <string id="taom_cc_taom_education_mordor_1_text" text="Bilisia ŭ vučebnych jamach Barad-duru." />
+    <string id="taom_cc_taom_education_mordor_2_desc" text="Vy vieźli tavary pa zacienienych darohach Mordaru, vučylisia tarhavacca i padmanam prachodzić mima mytnikaŭ dy pradažnych nahladčykaŭ. Niebiaśpieka abvastryła vaš rozum, i vy vyjavili, što ŭ Ciomnaj Ziamli źviestki daražejšyja za žaleza." />
+    <string id="taom_cc_taom_education_mordor_2_text" text="Viali abozy zabieśpiačeńnia pa Čornym Šlachu." />
+    <string id="taom_cc_taom_education_mordor_3_desc" text="Vy ciahali kamień i raźdźmuchvali miachi ŭ dymnych kuźniach vakoł Barad-duru, vytrymlivajučy žar i popieł ad času pierad śvitańniem da poźniaj nočy. Praca łamała słabiejšuju moładź, ale vy znajšli zmročnuju tryvałaść, jakoj nia moh źniščyć nivodny nahladčyk." />
+    <string id="taom_cc_taom_education_mordor_3_text" text="Pracavali ŭ kuźniach Ciomnaj Ziamli." />
+    <string id="taom_cc_taom_education_mordor_4_desc" text="Vam dali dubinu, kut dvara i zahad trymać rabočyja hrupy ŭ paradku. Vy chutka navučylisia razumieć natoŭp i bić tak, kab damahčysia pasłuchmianaści biez zabojstva. Stratehija i žorstkaść stali vašaj druhoj pryrodaj." />
+    <string id="taom_cc_taom_education_mordor_4_text" text="Padtrymlivali paradak siarod Orčych rabočych hrupaŭ." />
+    <string id="taom_cc_taom_education_mordor_5_desc" text="Vy vysočvali zdabyču na spustošanych vulkaničnych raŭninach Harharotu, vučylisia čytać ślady ŭ popiele i aryjentavacca pa blasku dalokich ahnioŭ. Palavańnia było mała, a niešmatlikaja zdabyča davała adpor. Vy viartalisia chudymi i pilnavokimi." />
+    <string id="taom_cc_taom_education_mordor_5_text" text="Palavali na raŭninach Harharotu." />
+    <string id="taom_cc_taom_education_mordor_6_desc" text="Vy vyžyvali na ŭskrainach panstva Ciomnaha Vaładara z zahonami sprytnych złodziejaŭ, što minali patruli i žyli kradziažom dy padmanam. U cieni Morananu vy spaznali kožny cień i canu kožnaha chabaru." />
+    <string id="taom_cc_taom_education_mordor_6_text" text="Chadzili z vyhnancami za Čornaj Bramaj." />
+    <string id="taom_cc_taom_education_rivendell_1_desc" text="Na cichich vučebnych placoŭkach Ryviendełu vy asvojvali vierchavuju jazdu i boj z płaŭnaj hracyjaj, jakoj patrabavała Elfijskaja tradycyja. Vialikaja biblijateka zaŭsiody była pobač, i klinok dy padańni vyvučalisia razam." />
+    <string id="taom_cc_taom_education_rivendell_1_text" text="Vučylisia ŭ konnych dvarach Imładrysu." />
+    <string id="taom_cc_taom_education_rivendell_2_desc" text="Junyja hady vy praviali, vyvučajučy ramiostvy i historyju, zachavanyja ŭ Ryviendele, pobač z majstrami i znaŭcami padańniaŭ. Doŭhija viečary razmovaŭ abvastrali vaš jazyk i razumieńnie daŭniaha minułaha śvietu." />
+    <string id="taom_cc_taom_education_rivendell_2_text" text="Vyvučali ramiostvy i padańni ŭ zalach Ełronda." />
+    <string id="taom_cc_taom_education_rivendell_3_desc" text="Vy pracavali ŭ terasnych sadach Imładrysu, vučylisia ciarpieńniu i starannaści ŭ Elfaŭ, što dahladali tyja samyja hradki cełuju epochu. Miž radoŭ vy praktykavali mieč i zaŭvažali, što dohlad žyvoha vučyć suraźmiernaj sile." />
+    <string id="taom_cc_taom_education_rivendell_3_text" text="Dahladali sady i pładovyja drevy Schavanaj Daliny." />
+    <string id="taom_cc_taom_education_rivendell_4_desc" text="Vy supravadžali Elfijskich vartaŭnikoŭ u doŭhich abychodach schavanych ściežak daliny, vučylisia čytać les i vypuskać strału raniej, čym zdabyča pačuje vas. Mir daliny byŭ ciažka zdabyty, i vy dapamahali jaho zachoŭvać." />
+    <string id="taom_cc_taom_education_rivendell_4_text" text="Nieśli pamiežnuju vartu Imładrysu." />
+    <string id="taom_cc_taom_education_rivendell_5_desc" text="Vy słužyli ŭ lačebnych pakojach Ryviendełu, vyvučali ziołki i majsterstva lekavańnia pad kiraŭnictvam lekaraŭ Ełronda. Dohlad stomlenych padarožnikaŭ i paranienych Elfaŭ daŭ vam viedy i spahadu, što prychodzić ź imi." />
+    <string id="taom_cc_taom_education_rivendell_5_text" text="Vučylisia lekavańniu ŭ zalach Ełronda." />
+    <string id="taom_cc_taom_education_rivendell_6_desc" text="Vy pry kožnaj mahčymaści vychodzili za miežy Ryviendełu, daśledavali Trolskija Hai i daliny Imhlistych Horaŭ. Vy palubili ryzyku i vyjavili, što možacie vyžyć chitraściu tam, dzie mieč tolki prynios by kłopaty." />
+    <string id="taom_cc_taom_education_rivendell_6_text" text="Vandravali dzikimi darohami za miežami daliny." />
+    <string id="taom_cc_taom_education_sturgia_1_desc" text="Vy vyvučali vajarskaje majsterstva Dejłu, asvojvali jazdu i ciažkuju zbroju pad kiraŭnictvam damašniaj varty Branda. Adbudavany horad byŭ zamožny i hordy, i ad jahonych sałdataŭ čakali adpaviednaści jahonaj słavie." />
+    <string id="taom_cc_taom_education_sturgia_1_text" text="Vučylisia ŭ karaleŭskaj zali karala Branda." />
+    <string id="taom_cc_taom_education_sturgia_2_desc" text="U kupieckich zalach Dejłu vy vučylisia vieści rachunki i pryvablivać pakupnikoŭ. Tut tavary z Uschodu i Poŭdnia sustrakalisia z tavarami Ereboru i Poŭnačy. Słavuty handal horadu zrabiŭ jaho najlepšaj škołaj dla kožnaha, chto chacieŭ zrazumieć bahaćcie." />
+    <string id="taom_cc_taom_education_sturgia_2_text" text="Słužyli pisarami ŭ handlovych damach Dejłu." />
+    <string id="taom_cc_taom_education_sturgia_3_desc" text="Vy raśli, ciahnučy sietki na Doŭhim Voziery i pracujučy na palach vakoł Esharatu, nabyvajučy vytryvałaść, jakoj patrabuje aziornaje žyćcio. Kali sklikali apałčeńnie, vy ŭziali kapjo razam ź inšymi volnymi ludźmi i rušyli baranić svoj dom." />
+    <string id="taom_cc_taom_education_sturgia_3_text" text="Łavili rybu na Doŭhim Voziery i pracavali na navakolnych palach." />
+    <string id="taom_cc_taom_education_sturgia_4_desc" text="Vy vučylisia ŭ majsterniach Dejłu, słavutych mietaličnymi i vytančanymi vyrabami, jakija handlary vieźli daloka na poŭdzień. Vy nabyli ruki i honar ramieśnika, a taksama klinok, dastatkova vostry, kab ich abaranić." />
+    <string id="taom_cc_taom_education_sturgia_4_text" text="Vučylisia ramiastvu ŭ majsterniach Dejłu." />
+    <string id="taom_cc_taom_education_sturgia_5_desc" text="Vy vandravali pa ciomnym uźlesku na poŭdzień ad Doŭhaha Voziera, vučylisia vysočvać dzičynu i paźbiahać uvahi horšych istotaŭ. Łuk byŭ vašym najnadziejniejšym spadarožnikam, a viedańnie lasnych ściežak nie raz ratavała žyćcio." />
+    <string id="taom_cc_taom_education_sturgia_5_text" text="Palavali na ŭskrainach Zmročnaha Lesu i lasnych ściežkach." />
+    <string id="taom_cc_taom_education_sturgia_6_desc" text="Vy raśli siarod partovych rabočych i drobnych złodziejaŭ Esharatu, vučylisia dapaŭniać sumlenny zarobak niesumlennym i źnikać da prychodu varty. Ludnyja prystani Aziornaha Horadu dobra vučyli tamu, jak śviet nasamreč uładkavany." />
+    <string id="taom_cc_taom_education_sturgia_6_text" text="Pierabivalisia la prystaniaŭ Aziornaha Horadu." />
+    <string id="taom_cc_taom_education_umbar_1_desc" text="Vas rana ŭziali ŭ mora, dzie vy vučylisia kiravać vietraziem i bicca Karsarskaj abardažnaj šablaj dy siakieraj. Pałuba vajennaha karabla była vašaj vučebnaj placoŭkaj, a Delta Anduinu — miescam vyprabavańnia." />
+    <string id="taom_cc_taom_education_umbar_1_text" text="Vučylisia marachodztvu i fechtavańniu na Čornych Karablach." />
+    <string id="taom_cc_taom_education_umbar_2_desc" text="Vy raśli chutkamoŭnymi i sprytnapałymi ŭ ludnych dokach Umbaru, vučylisia pryvablivać pakupnikoŭ, paznavać zavyšanyja rachunki i pieravozić tavary mima mytni bieź niazručnych pytańniaŭ. Havań była škołaj i handlu, i padmanu." />
+    <string id="taom_cc_taom_education_umbar_2_text" text="Pracavali na prystaniach i ŭ handlovych kantorach havani." />
+    <string id="taom_cc_taom_education_umbar_3_desc" text="U vialikich karabielnych pavieciach Umbaru vy vučylisia apracoŭvać dreva i kanapacić doški, vyvučali budaŭnictva sudnaŭ, što nieśli vajnu praz mora. Kali vy nie budavali karabli, to dumali, jak ich možna razburyć." />
+    <string id="taom_cc_taom_education_umbar_3_text" text="Pracavali na verfiach Umbaru." />
+    <string id="taom_cc_taom_education_umbar_4_desc" text="Pieršyja nabiehi na bierahi Hondaru vy rabili jašče ŭ junactvie, bilisia na čale abardažnaha atradu ź miačom i kidalnym nažom. Nabiehi byli žorstkija i imklivyja, i jany navučyli vas sapraŭdnamu koštu hvałtu." />
+    <string id="taom_cc_taom_education_umbar_4_text" text="Rabavali prybiarežnyja vioski Hondaru z karsarami." />
+    <string id="taom_cc_taom_education_umbar_5_desc" text="Vy słužyli naziralnikami i marakami-vyviednikami, vučylisia čytać mora i prakładać šlach pa niebiaśpiečnych vodach Zatoki Bełfałas. Zaŭvažanaje ź vierchaviny mačty vyznačała, ci budzie nabieh paśpiachovy, ci stanie katastrofaj." />
+    <string id="taom_cc_taom_education_umbar_5_text" text="Prakładali Karsarskija šlachi z naziralnaj placoŭki na mačcie." />
+    <string id="taom_cc_taom_education_umbar_6_desc" text="Vy dziejničali ŭ cieniavym handli partovaha horadu, nieśli tavary, jakich nielha było deklaravać, i paviedamleńni, jakich nielha było zapisvać. Płacili tajamnicami i drobnymi manietami, i vy spaznali kožnaha skupščyka kradzienaha, kožny chabar i kožnaje schovišča Ŭmbaru." />
+    <string id="taom_cc_taom_education_umbar_6_text" text="Pieravozili kantrabandu zavułkami Ŭmbaru." />
+    <string id="taom_cc_taom_education_vlandia_1_desc" text="Maładość vy praviali, vyvučajučy konnuju vajnu na słužbie adnaho z maršałaŭ Rydarmarku, praktykavali dzidu i mieč na šyrokich travianistych raŭninach Rochanu. U Rydarmarku vierchavoj jaździe nie vučyli — joju dychali." />
+    <string id="taom_cc_taom_education_vlandia_1_text" text="Praktykavali vierchavuju jazdu z Domam Maršała." />
+    <string id="taom_cc_taom_education_vlandia_2_desc" text="Vy vazili tavary i źviestki pra ceny pamiž umacavańniami Edarasu i małymi haradami Rochanu, vučylisia razumieć ludziej i zaklučać uhodu da zmroku. Raŭniny byli doŭhija i pustyja, a razmovy la kirmašovych pryłaŭkaŭ ruchali śviet." />
+    <string id="taom_cc_taom_education_vlandia_2_text" text="Handlavali tavarami na kirmašach Rydarmarku." />
+    <string id="taom_cc_taom_education_vlandia_3_desc" text="Vy pracavali na siamiejnych pašach Zachodniaj Marki, navučylisia abychodzicca z końmi amal raniej, čym chadzić, i trapili ŭ apałčeńnie, jak tolki vyraśli dastatkova dla kopjaŭ. Chvalistyja raŭniny zachodniaha Rochanu byli vašaj škołaj." />
+    <string id="taom_cc_taom_education_vlandia_3_text" text="Hadavali koniej i słužyli ŭ apałčeńni Zachodniaj Marki." />
+    <string id="taom_cc_taom_education_vlandia_4_desc" text="U kuźniach Aldburhu vy vučylisia apracoŭvać bliskučuju Rochanskuju stal, rabili klinki i detali dla Rochiryma. Kožny viečar vy viartalisia z balučymi rukami i honaram za ramiastvo, jakoha nia moh źmienšyć nivodny boj." />
+    <string id="taom_cc_taom_education_vlandia_4_text" text="Vučylisia ŭ kavaloŭ Aldburhu." />
+    <string id="taom_cc_taom_education_vlandia_5_desc" text="Vy daloka vandravali z łukam pa Ŭschodniaj Marcy, palavali na dzičynu i pilnavali ŭschodni dalahlad dziela prykmietaŭ Orčaha ruchu. Šyrokija raŭniny navučyli vas bačyć daloka i ruchacca cicha, i abodva ŭmieńni dobra słužyli vam." />
+    <string id="taom_cc_taom_education_vlandia_5_text" text="Palavali va Ŭschodniaj Marcy i nazirali za dalahladam." />
+    <string id="taom_cc_taom_education_vlandia_6_desc" text="Vy vandravali dzikimi travianistymi ziemlami Ŭołdu biez svajho kłanu i ćviardyni, vučylisia vyžyvać na darach raŭninaŭ, a časam na tym, što inšyja ludzi drenna schavali. Kiemnaść karmiła vas, kali ŭdača nie mahła." />
+    <string id="taom_cc_taom_education_vlandia_6_text" text="Vandravali pa Ŭołdzie biez stałaj viernaści kamuści." />
+    <string id="taom_cc_taom_parent_aserai_1_desc" text="Vaša siamja była viernaja Čornamu Źmieju i viała zahony ŭ paŭnočnyja ziemli na zahad Ciomnaha Vaładara." />
+    <string id="taom_cc_taom_parent_aserai_1_text" text="Chaŭruśniki Čornaha Źmieja" />
+    <string id="taom_cc_taom_parent_aserai_2_desc" text="Vaša siamja składałasia ź lutych vajaroŭ Charadrym, ź junactva navučanych bicca ŭ raspalenych pustelniach Poŭdnia." />
+    <string id="taom_cc_taom_parent_aserai_2_text" text="Pustelnyja Vajary" />
+    <string id="taom_cc_taom_parent_aserai_3_desc" text="Vaša siamja handlavała na paŭdniovych darohach, pryvoziačy ekzatyčnyja tavary i vostryja prypravy na kirmašy Charadu." />
+    <string id="taom_cc_taom_parent_aserai_3_text" text="Handlary Poŭdnia" />
+    <string id="taom_cc_taom_parent_aserai_4_desc" text="Vaša siamja pracavała ŭ aazisach i na zrošvanych ziemlach Charadu, majsterstvam i ciarpieńniem zdabyvajučy žyćcio z suchoj hleby." />
+    <string id="taom_cc_taom_parent_aserai_4_text" text="Pustelnyja Ziemlaroby" />
+    <string id="taom_cc_taom_parent_aserai_5_desc" text="Vaša siamja vandravała biaźmiežnymi pustelniami, išła staražytnymi šlachami pamiž krynicami vady i handlavała z asiełymi narodami." />
+    <string id="taom_cc_taom_parent_aserai_5_text" text="Kačeŭniki" />
+    <string id="taom_cc_taom_parent_aserai_6_desc" text="Vaša siamja vyžyvała na ŭskrainach Charadzkaha hramadztva, rabujučy karavany i žyvučy svajoj chitraściu ŭ biaskoncych piaskach." />
+    <string id="taom_cc_taom_parent_aserai_6_text" text="Pustelnyja Razbojniki" />
+    <string id="taom_cc_taom_parent_battania_1_desc" text="Vaša siamja była vaładarami konnych kłanaŭ Varahaŭ i kamandavała lutymi vieršnikami ŭ stepach Chandu." />
+    <string id="taom_cc_taom_parent_battania_1_text" text="Konnyja Vaładary Chandu" />
+    <string id="taom_cc_taom_parent_battania_2_desc" text="Vaša siamja była lekarami i mudracami kłanaŭ Varahaŭ, dahladała chvorych i zachoŭvała staražytnyja lekavyja srodki." />
+    <string id="taom_cc_taom_parent_battania_2_text" text="Kačavyja Lekary" />
+    <string id="taom_cc_taom_parent_battania_3_desc" text="Vaša siamja składałasia z vajaroŭ kłanaŭ Varahaŭ, umiełych u konnym bai i niaźmienna viernych svajmu pravadyru." />
+    <string id="taom_cc_taom_parent_battania_3_text" text="Kłanavyja Vajary" />
+    <string id="taom_cc_taom_parent_battania_4_desc" text="Vaša siamja była kavalami narodu Varahaŭ, rabiła zbroju i konski ryštunak ź mietałaŭ uschodnich horaŭ." />
+    <string id="taom_cc_taom_parent_battania_4_text" text="Kavali Stepaŭ" />
+    <string id="taom_cc_taom_parent_battania_5_desc" text="Vaša siamja palavała ŭ biaźmiežnych stepach Chandu, vysočvała dzičynu i baraniła statki ad drapiežnikaŭ." />
+    <string id="taom_cc_taom_parent_battania_5_text" text="Stepavyja Palaŭničyja" />
+    <string id="taom_cc_taom_parent_battania_6_desc" text="Vaša siamja była vandroŭnymi bardami i apaviadalnikami, što pieśniami i apoviedami zachoŭvali vusnyja tradycyi Varahaŭ." />
+    <string id="taom_cc_taom_parent_battania_6_text" text="Bardy Chandu" />
+    <string id="taom_cc_taom_parent_bluecraig_1_desc" text="Vaša siamja naležała da šlachietnaj viarchuški Siniaj Skały, imknułasia viarnuć spradviečny dom i baranić jaho ad zachopnikaŭ." />
+    <string id="taom_cc_taom_parent_bluecraig_1_text" text="Pravadyry Siniaj Skały" />
+    <string id="taom_cc_taom_parent_bluecraig_2_desc" text="Vaša siamja była ŭmiełymi kavalami, što rabili pryłady i zbroju dla abaroncaŭ Siniaj Skały." />
+    <string id="taom_cc_taom_parent_bluecraig_2_text" text="Ramieśniki Siniaj Skały" />
+    <string id="taom_cc_taom_parent_bluecraig_3_desc" text="Vaša siamja niastomna pracavała ŭ šachtach Siniaj Skały, adkryvajučy jaje schavanyja bahaćci." />
+    <string id="taom_cc_taom_parent_bluecraig_3_text" text="Rudniary Siniaj Skały" />
+    <string id="taom_cc_taom_parent_bluecraig_4_desc" text="Vaša siamja zmahałasia z Orkami i inšymi pahrozami ŭ Šerych Horach, baroniačy honar svajho rodu." />
+    <string id="taom_cc_taom_parent_bluecraig_4_text" text="Vajary Šerych Horaŭ" />
+    <string id="taom_cc_taom_parent_bluecraig_5_desc" text="Vaša siamja słužyła rejndžarami, patrulavała dzikija ziemli vakoł Siniaj Skały i abaraniała jaje miežy ad niebiaśpieki." />
+    <string id="taom_cc_taom_parent_bluecraig_5_text" text="Rejndžary Siniaj Skały" />
+    <string id="taom_cc_taom_parent_bluecraig_6_desc" text="Vaša siamja žyła na ŭskrainach hramadztva Siniaj Skały, vyžyvała chitraściu i biaźlitasnaściu na surovych hornych pieravałach." />
+    <string id="taom_cc_taom_parent_bluecraig_6_text" text="Hornyja Vyhnancy" />
+    <string id="taom_cc_taom_parent_dolguldur_1_desc" text="Vaša siamja słužyła niepasredna Niekramantu, vykonvała jahonyja ciomnyja daručeńni i nasadžała jahonuju volu va ŭsim krai." />
+    <string id="taom_cc_taom_parent_dolguldur_1_text" text="Słuhi Niekramanta" />
+    <string id="taom_cc_taom_parent_dolguldur_2_desc" text="Vaša siamja kavała zbroju i daśpiechi, prasiaknutyja ciomnaj mahijaj Doł Hułduru, rychtujučy jahonyja vojski da zavajovaŭ." />
+    <string id="taom_cc_taom_parent_dolguldur_2_text" text="Majstry Cieniavoj Stali" />
+    <string id="taom_cc_taom_parent_dolguldur_3_desc" text="Vaša siamja pracavała hłyboka ŭ piačorach Doł Hułduru, zdabyvajučy resursy dla jahonaj vajskovaj mašyny." />
+    <string id="taom_cc_taom_parent_dolguldur_3_text" text="Rudniary Cieniavych Zalaŭ" />
+    <string id="taom_cc_taom_parent_dolguldur_4_desc" text="Vaša siamja składałasia ź lutych vajaroŭ, što zmahalisia za pašyreńnie cieniu Doł Hułduru na navakolnyja ziemli." />
+    <string id="taom_cc_taom_parent_dolguldur_4_text" text="Vajary Začaravanaha Lesu" />
+    <string id="taom_cc_taom_parent_dolguldur_5_desc" text="Vaša siamja palavała na skažonych lasnych istotaŭ i vysočvała tych, chto advažvaŭsia ŭvajści va ŭładańni Niekramanta." />
+    <string id="taom_cc_taom_parent_dolguldur_5_text" text="Palaŭničyja Ciomnaha Lesu" />
+    <string id="taom_cc_taom_parent_dolguldur_6_desc" text="Vaša siamja była špiehami i dyviersantami, što pašyrali ŭpłyŭ Doł Hułduru padmanam i stracham." />
+    <string id="taom_cc_taom_parent_dolguldur_6_text" text="Kruciali Doł Hułduru" />
+    <string id="taom_cc_taom_parent_empire_1_desc" text="Vaša siamja była ŭpłyvovymi pravadyrami Dunłandzkich kłanaŭ, zasłužyła pavahu radavodam i siłaj. Vaš baćka źbiraŭ vajaroŭ padčas vojnaŭ, a maci kiravała spravami kłanu." />
+    <string id="taom_cc_taom_parent_empire_1_text" text="Naščadki Daŭnich Pravadyroŭ" />
+    <string id="taom_cc_taom_parent_empire_2_desc" text="Vaša siamja handlavała pamiž Dunłandzkimi kłanami i źniešnim śvietam. Viedańnie ziamli i jaje ludziej pryniesła vašamu domu zamožnaść." />
+    <string id="taom_cc_taom_parent_empire_2_text" text="Kłanavyja Handlary" />
+    <string id="taom_cc_taom_parent_empire_3_desc" text="Vaša siamja była volnymi ludźmi Dunłandu, apracoŭvała ziamlu i paśviła aviečak siarod uzhorkaŭ. Kali prychodziła vajna, jana adhukałasia na zaklik pravadyroŭ." />
+    <string id="taom_cc_taom_parent_empire_3_text" text="Volnyja Ludzi Kłanaŭ" />
+    <string id="taom_cc_taom_parent_empire_4_desc" text="Vaša siamja była ramieśnikami Dunłandzkich kłanaŭ, rabiła zbroju, pryłady i azdoby z bahaćciaŭ uzhorkaŭ." />
+    <string id="taom_cc_taom_parent_empire_4_text" text="Umiełyja Ramieśniki" />
+    <string id="taom_cc_taom_parent_empire_5_desc" text="Vaša siamja žyła darami dzikich ziemlaŭ Dunłandu, palavała i źbirała ziołki ŭ hustych lasach la Imhlistych Horaŭ." />
+    <string id="taom_cc_taom_parent_empire_5_text" text="Lasnyja Źbiralniki" />
+    <string id="taom_cc_taom_parent_empire_6_desc" text="Vaša siamja vandravała, vyhnanaja z kłanaŭ abo z ułasnaj voli žyvučy pa-za ichnym upłyvam. Jana vyžyvała kiemnaściu, a časam i mienš sumlennymi srodkami." />
+    <string id="taom_cc_taom_parent_empire_6_text" text="Vandroŭniki i Vyhnancy" />
+    <string id="taom_cc_taom_parent_erebor_1_desc" text="Vaša siamja naležała da šlachietnaha rodu Ereboru, była rodzičami karala Daina, vałodała mahutnymi siakierami i natchniała vajaroŭ baranić honar Samotnaj Hary." />
+    <string id="taom_cc_taom_parent_erebor_1_text" text="Šlachcičy Samotnaj Hary" />
+    <string id="taom_cc_taom_parent_erebor_2_desc" text="Vaša siamja kavała lehiendarnuju zbroju ŭ raspalenych zalach Ereboru, stvarała klinki i daśpiechi, jakich prahnuli va ŭsim Mižziemji, i handlavała imi dziela bahaćcia." />
+    <string id="taom_cc_taom_parent_erebor_2_text" text="Majstary-Kavali" />
+    <string id="taom_cc_taom_parent_erebor_3_desc" text="Vaša siamja pracavała ŭ najhłybiejšych šachtach Ereboru, zdabyvała mitrył i samaćviety dy vučyłasia ŭmacoŭvać haru suprać zachopnikaŭ." />
+    <string id="taom_cc_taom_parent_erebor_3_text" text="Rudniary Hłybiniaŭ" />
+    <string id="taom_cc_taom_parent_erebor_4_desc" text="Vaša siamja zmahałasia z vajarami Daina Žaleznanohaha, asvojvała siakieru i ščyt dy karystałasia arbaletami, kab utrymać bramy Ereboru." />
+    <string id="taom_cc_taom_parent_erebor_4_text" text="Vajary Žaleznanohaha" />
+    <string id="taom_cc_taom_parent_erebor_5_desc" text="Vaša siamja achoŭvała vializnyja skarbnicy Ereboru, kiravała jahonymi bahaćciami i planavała abaronu hornaha skarbu ad vorahaŭ." />
+    <string id="taom_cc_taom_parent_erebor_5_text" text="Zachavalniki Schovišča" />
+    <string id="taom_cc_taom_parent_erebor_6_desc" text="Vaša siamja patrulavała dzikija ziemli vakoł Ereboru, vysočvała Orkaŭ i stralała z łukaŭ, baroniačy miežy Samotnaj Hary." />
+    <string id="taom_cc_taom_parent_erebor_6_text" text="Hornyja Vyviedniki" />
+    <string id="taom_cc_taom_parent_goblin_1_desc" text="Vaša siamja naležała da šlachietnaj viarchuški Hoblin-Horadu, imknułasia viarnuć spradviečny dom i baranić jaho ad zachopnikaŭ." />
+    <string id="taom_cc_taom_parent_goblin_1_text" text="Pravadyry Hoblin-Horadu" />
+    <string id="taom_cc_taom_parent_goblin_2_desc" text="Vaša siamja była ŭmiełymi kavalami, što rabili pryłady i zbroju dla abaroncaŭ Hoblin-Horadu." />
+    <string id="taom_cc_taom_parent_goblin_2_text" text="Ramieśniki Hoblin-Horadu" />
+    <string id="taom_cc_taom_parent_goblin_3_desc" text="Vaša siamja niastomna pracavała ŭ šachtach Hoblin-Horadu, adkryvajučy jahonyja schavanyja bahaćci." />
+    <string id="taom_cc_taom_parent_goblin_3_text" text="Rudniary Hoblin-Horadu" />
+    <string id="taom_cc_taom_parent_goblin_4_desc" text="Vaša siamja zmahałasia z Orkami i inšymi pahrozami ŭ Šerych Horach, baroniačy honar svajho rodu." />
+    <string id="taom_cc_taom_parent_goblin_4_text" text="Vajary Šerych Horaŭ" />
+    <string id="taom_cc_taom_parent_goblin_5_desc" text="Vaša siamja słužyła rejndžarami, patrulavała dzikija ziemli vakoł Hoblin-Horadu i abaraniała jahonyja miežy ad niebiaśpieki." />
+    <string id="taom_cc_taom_parent_goblin_5_text" text="Rejndžary Hoblin-Horadu" />
+    <string id="taom_cc_taom_parent_goblin_6_desc" text="Vaša siamja žyła na ŭskrainach hramadztva Hoblin-Horadu, vyžyvała chitraściu i biaźlitasnaściu na surovych hornych pieravałach." />
+    <string id="taom_cc_taom_parent_goblin_6_text" text="Hornyja Vyhnancy" />
+    <string id="taom_cc_taom_parent_gondor_1_desc" text="Vaša siamja naležała da adnaho z šlachietnych damoŭ Hondaru, prysiahłaha baranić Biełaje Dreva. Vaš baćka byŭ rycaram, što advažna zmahaŭsia na słužbie Namieśnika, a maci kiravała siamiejnymi ziemlami i spravami." />
+    <string id="taom_cc_taom_parent_gondor_1_text" text="Šlachietnyja Damy Hondaru" />
+    <string id="taom_cc_taom_parent_gondor_2_desc" text="Vaša siamja była zamožnymi handlarami Minas Tyrytu i handlavała vytančanymi tavarami. Jaje ŭpłyŭ u haradzkich kupieckich hildyjach prynios vašamu domu bahaćcie i pavahu." />
+    <string id="taom_cc_taom_parent_gondor_2_text" text="Handlary Biełaha Horadu" />
+    <string id="taom_cc_taom_parent_gondor_3_desc" text="Vaša siamja apracoŭvała ŭradlivuju hlebu Pielenorskich Paloŭ i karmiła Minas Tyryt. Jana taksama słužyła ŭ apałčeńni, baroniačy horad padčas vojnaŭ." />
+    <string id="taom_cc_taom_parent_gondor_3_text" text="Ziemlaroby Pielenoru" />
+    <string id="taom_cc_taom_parent_gondor_4_desc" text="Vaša siamja była ŭmiełymi ramieśnikami Minas Tyrytu, stvarała vytančanyja daśpiechi, zbroju i habieleny, jakija ŭpryhožvali zali Biełaha Horadu. Jaje majsterstva słaviłasia va ŭsim Hondary." />
+    <string id="taom_cc_taom_parent_gondor_4_text" text="Ramieśniki Minas Tyrytu" />
+    <string id="taom_cc_taom_parent_gondor_5_desc" text="Vaša siamja naležała da Rejndžaraŭ Itylijenu i vałodała majsterstvam skrytnaści dy stralby z łuka. Jana patrulavała dzikija ziemli i baraniła miežy Hondaru ad siłaŭ Mordaru." />
+    <string id="taom_cc_taom_parent_gondor_5_text" text="Rejndžary Itylijenu" />
+    <string id="taom_cc_taom_parent_gondor_6_desc" text="Vaša siamja žyła siarod ruinaŭ Ashilijatu, vyžyvała chitraściu i vynachodlivaściu. Jana źbirała ŭsio prydatnaje i časam słužyła pad ściahami Hondaru ŭ nierehularnych atradach." />
+    <string id="taom_cc_taom_parent_gondor_6_text" text="Vuličnyja Padšyvancy Ashilijatu" />
+    <string id="taom_cc_taom_parent_gundabad_1_desc" text="Vaša siamja naležała da šlachietnaj viarchuški Hundabadu, imknułasia viarnuć spradviečny dom i baranić jaho ad zachopnikaŭ." />
+    <string id="taom_cc_taom_parent_gundabad_1_text" text="Šlachta Hundabadu" />
+    <string id="taom_cc_taom_parent_gundabad_2_desc" text="Vaša siamja była ŭmiełymi kavalami, što rabili pryłady i zbroju dla abaroncaŭ Hundabadu." />
+    <string id="taom_cc_taom_parent_gundabad_2_text" text="Kavali Hundabadu" />
+    <string id="taom_cc_taom_parent_gundabad_3_desc" text="Vaša siamja niastomna pracavała ŭ šachtach Hundabadu, adkryvajučy jahonyja schavanyja bahaćci." />
+    <string id="taom_cc_taom_parent_gundabad_3_text" text="Rudniary Hundabadu" />
+    <string id="taom_cc_taom_parent_gundabad_4_desc" text="Vaša siamja zmahałasia z Orkami i inšymi pahrozami ŭ Šerych Horach, baroniačy honar svajho rodu." />
+    <string id="taom_cc_taom_parent_gundabad_4_text" text="Vajary Šerych Horaŭ" />
+    <string id="taom_cc_taom_parent_gundabad_5_desc" text="Vaša siamja słužyła rejndžarami, patrulavała dzikija ziemli vakoł Hundabadu i abaraniała jahonyja miežy ad niebiaśpieki." />
+    <string id="taom_cc_taom_parent_gundabad_5_text" text="Rejndžary Hundabadu" />
+    <string id="taom_cc_taom_parent_gundabad_6_desc" text="Vaša siamja žyła na ŭskrainach hramadztva Hundabadu, vyžyvała chitraściu i biaźlitasnaściu na surovych hornych pieravałach." />
+    <string id="taom_cc_taom_parent_gundabad_6_text" text="Hornyja Vyhnancy" />
+    <string id="taom_cc_taom_parent_isengard_1_desc" text="Vaša siamja pracavała na zahad Sarumana Biełaha, kiravała jahonymi ŭładańniami i dapamahała jahonym zavajoŭnym zadumam." />
+    <string id="taom_cc_taom_parent_isengard_1_text" text="Słuhi Sarumana" />
+    <string id="taom_cc_taom_parent_isengard_2_desc" text="Vaša siamja rabiła pryłady i zbroju ŭ cieni Ortanku, kujučy instrumienty Sarumanavaj voli." />
+    <string id="taom_cc_taom_parent_isengard_2_text" text="Ramieśniki Ortanku" />
+    <string id="taom_cc_taom_parent_isengard_3_desc" text="Vaša siamja pracavała ŭ hłybokich jamach Izienhardu, zdabyvajučy kamień i rudu dziela ambicyjaŭ Sarumana." />
+    <string id="taom_cc_taom_parent_isengard_3_text" text="Rabočyja Hłybinnych Piačoraŭ" />
+    <string id="taom_cc_taom_parent_isengard_4_desc" text="Vaša siamja była siarod pieršych Uruk-chajaŭ, vyviedzienych Sarumanam, — vajaroŭ, stvoranych dla vajny i panavańnia." />
+    <string id="taom_cc_taom_parent_isengard_4_text" text="Vajary Uruk-chajaŭ" />
+    <string id="taom_cc_taom_parent_isengard_5_desc" text="Vaša siamja była vyviednikami i śledapytami, što zabiaśpiečvali nieprykmietny ruch vojskaŭ Sarumana pa raŭninach Rochanu." />
+    <string id="taom_cc_taom_parent_isengard_5_text" text="Vyviedniki Ŭołdu" />
+    <string id="taom_cc_taom_parent_isengard_6_desc" text="Vaša siamja dziejničała ŭ cieniach, źbirała źviestki i padryvała siły vorahaŭ Sarumana." />
+    <string id="taom_cc_taom_parent_isengard_6_text" text="Kruciali Izienhardu" />
+    <string id="taom_cc_taom_parent_khuzait_1_desc" text="Vaša siamja była blizkimi rodzičami pravadyra Ŭschodnikaŭ, zajmała ŭpłyvovyja pasady i karystałasia pavahaj siarod vajarskich kłanaŭ." />
+    <string id="taom_cc_taom_parent_khuzait_1_text" text="Rodzičy Pravadyra" />
+    <string id="taom_cc_taom_parent_khuzait_2_desc" text="Vaša siamja handlavała na ŭschodnich šlachach, pryvoziačy tavary z dalokich ziemlaŭ na kirmašy Runu." />
+    <string id="taom_cc_taom_parent_khuzait_2_text" text="Handlary Ŭschodu" />
+    <string id="taom_cc_taom_parent_khuzait_3_desc" text="Vaša siamja była kačeŭnikami ŭschodnich raŭninaŭ, vandravała sa źmienaj siezonaŭ i žyła darami ziamli." />
+    <string id="taom_cc_taom_parent_khuzait_3_text" text="Kačavyja Ludzi Plamionaŭ" />
+    <string id="taom_cc_taom_parent_khuzait_4_desc" text="Vaša siamja apracoŭvała ŭradlivyja daliny la ŭnutranaha Runskaha Mora, vyroščvała zbožža i hadavała žyviołu." />
+    <string id="taom_cc_taom_parent_khuzait_4_text" text="Stepavyja Ziemlaroby" />
+    <string id="taom_cc_taom_parent_khuzait_5_desc" text="Vaša siamja była šamanami i surazmoŭcami duchaŭ u kłanach Uschodnikaŭ, razmaŭlała z duchami ziamli i nieba." />
+    <string id="taom_cc_taom_parent_khuzait_5_text" text="Zaklikalniki Duchaŭ" />
+    <string id="taom_cc_taom_parent_khuzait_6_desc" text="Vaša siamja słužyła vyviednikami i pieradavymi vieršnikami vojska Ŭschodnikaŭ, vyjazdžała daloka napierad dziela zboru źviestak." />
+    <string id="taom_cc_taom_parent_khuzait_6_text" text="Vyviedniki Dalokich Ziemlaŭ" />
+    <string id="taom_cc_taom_parent_lindon_1_desc" text="Vaša siamja była šanavanymi Elfami Mitłandu, što prysiahli słužyć Kirdanu. Jana zachoŭvała mudraść epochaŭ i siłu baranić Lindan u čas patreby." />
+    <string id="taom_cc_taom_parent_lindon_1_text" text="Šlachta Mitłandu" />
+    <string id="taom_cc_taom_parent_lindon_2_desc" text="Vaša siamja była ŭmiełymi ramieśnikami i znaŭcami padańniaŭ, stvarała cudy Elfijskaha ramiastva i zachoŭvała staražytnyja viedy Mižziemja." />
+    <string id="taom_cc_taom_parent_lindon_2_text" text="Ramieśniki Lindanu" />
+    <string id="taom_cc_taom_parent_lindon_3_desc" text="Vaša siamja dahladała ŭradlivyja pali Lindanu, dbajučy, kab jahonyja žychary i hości byli sytyja ŭ mirnaj havani." />
+    <string id="taom_cc_taom_parent_lindon_3_text" text="Ziemlaroby Šerych Havaniaŭ" />
+    <string id="taom_cc_taom_parent_lindon_4_desc" text="Vaša siamja słužyła vyviednikami i achoŭnikami, patrulavała miežy Mitłandu i dbała, kab dalina zastavałasia prystankam biaz zła." />
+    <string id="taom_cc_taom_parent_lindon_4_text" text="Vartaŭniki Daliny" />
+    <string id="taom_cc_taom_parent_lindon_5_desc" text="Vaša siamja vyvučała padańni, lekavańnie i mahiju, zachoŭvała staražytnyja viedy Elfaŭ i dapamahała Volnym Narodam Mižziemja." />
+    <string id="taom_cc_taom_parent_lindon_5_text" text="Elfijskija Navukoŭcy" />
+    <string id="taom_cc_taom_parent_lindon_6_desc" text="Vaša siamja časta vychodziła za miežy Lindanu, dapamahała tym, chto mieŭ patrebu, i paznavała źmienlivy śviet za dalinaj." />
+    <string id="taom_cc_taom_parent_lindon_6_text" text="Vandroŭniki Dzikich Ziemlaŭ" />
+    <string id="taom_cc_taom_parent_lothlorien_1_desc" text="Vaša siamja słužyła niepasredna pad kiraŭnictvam Vaładarki Haładryel i Vaładara Kieleborna, ź niaźmiennaj addanaściu baroniačy serca Łatłoryjenu." />
+    <string id="taom_cc_taom_parent_lothlorien_1_text" text="Šlachta Karas Haładonu" />
+    <string id="taom_cc_taom_parent_lothlorien_2_desc" text="Vaša siamja była majstrami ramiastva, uvasablała pryhažość Załatoha Lesu ŭ svaich vyrabach — ad daśpiechaŭ da muzyčnych instrumientaŭ." />
+    <string id="taom_cc_taom_parent_lothlorien_2_text" text="Ramieśniki Załatoha Lesu" />
+    <string id="taom_cc_taom_parent_lothlorien_3_desc" text="Vaša siamja achoŭvała śviatyja małarnavyja drevy, dbajučy, kab vielič Łatłoryjenu vytrymała lubuju pahrozu." />
+    <string id="taom_cc_taom_parent_lothlorien_3_text" text="Achoŭniki Małarnavych Drevaŭ" />
+    <string id="taom_cc_taom_parent_lothlorien_4_desc" text="Vaša siamja patrulavała miežy Łatłoryjenu, achoŭvała pieravały i baraniłasia ad Orkaŭ dy inšych čužyncaŭ." />
+    <string id="taom_cc_taom_parent_lothlorien_4_text" text="Rejndžary Daliny Ćmianych Strumieniaŭ" />
+    <string id="taom_cc_taom_parent_lothlorien_5_desc" text="Vaša siamja dahladała paranienych i zachoŭvała staražytnuju mudraść lekavańnia ŭ Załatym Lesie." />
+    <string id="taom_cc_taom_parent_lothlorien_5_text" text="Lekary Załatoha Lesu" />
+    <string id="taom_cc_taom_parent_lothlorien_6_desc" text="Vaša siamja vandravała ziemlami za Łatłoryjenam, dapamahała chaŭruśnikam i pašyrała słavu vieličy Załatoha Lesu." />
+    <string id="taom_cc_taom_parent_lothlorien_6_text" text="Vandroŭniki Haładrymaŭ" />
+    <string id="taom_cc_taom_parent_mirkwood_1_desc" text="Vaša siamja pachodziła sa šlachietnych damoŭ Lasnoha Panstva i słužyła blizkimi daradcami dy abaroncami dvara karala Tranduiła." />
+    <string id="taom_cc_taom_parent_mirkwood_1_text" text="Naščadki Lasnoj Šlachty" />
+    <string id="taom_cc_taom_parent_mirkwood_2_desc" text="Vaša siamja była handlarami, što chadzili niebiaśpiečnymi ściežkami Zmročnaha Lesu, pryvoziačy tavary i handal u zali Elfijskaha Karala." />
+    <string id="taom_cc_taom_parent_mirkwood_2_text" text="Handlary Lasnoj Ściežki" />
+    <string id="taom_cc_taom_parent_mirkwood_3_desc" text="Vaša siamja žyła na ŭskrainach Lasnoha Panstva, apracoŭvała ziamlu i źbirała niešmatlikija dary zacienienaha lesu." />
+    <string id="taom_cc_taom_parent_mirkwood_3_text" text="Lasnyja Ziemlaroby" />
+    <string id="taom_cc_taom_parent_mirkwood_4_desc" text="Vaša siamja była ramieśnikami Lasnoha Panstva, rabiła vytančanuju zbroju i pryłady z daroŭ lesu." />
+    <string id="taom_cc_taom_parent_mirkwood_4_text" text="Ramieśniki Lasnych Zalaŭ" />
+    <string id="taom_cc_taom_parent_mirkwood_5_desc" text="Vaša siamja była ŭmiełymi palaŭničymi, što śmieła išli ŭ ciomnyja hłybini Zmročnaha Lesu dziela ježy i baraćby z istotami, što tam chavalisia." />
+    <string id="taom_cc_taom_parent_mirkwood_5_text" text="Palaŭničyja Hłybokich Lasoŭ" />
+    <string id="taom_cc_taom_parent_mirkwood_6_desc" text="Vaša siamja słužyła rejndžarami, baraniła miežy Lasnoha Panstva i achoŭvała lasnyja ściežki ad čužyncaŭ dy pahrozaŭ." />
+    <string id="taom_cc_taom_parent_mirkwood_6_text" text="Rejndžary Lasnoha Panstva" />
+    <string id="taom_cc_taom_parent_mistymountainorcs_1_desc" text="Vaša siamja naležała da šlachietnaj viarchuški Imhlistych Horaŭ, imknułasia viarnuć spradviečny dom i baranić jaho ad zachopnikaŭ." />
+    <string id="taom_cc_taom_parent_mistymountainorcs_1_text" text="Vajskovyja Vaładary Imhlistych Horaŭ" />
+    <string id="taom_cc_taom_parent_mistymountainorcs_2_desc" text="Vaša siamja była ŭmiełymi kavalami, što rabili pryłady i zbroju dla abaroncaŭ Imhlistych Horaŭ." />
+    <string id="taom_cc_taom_parent_mistymountainorcs_2_text" text="Kavali Moryi" />
+    <string id="taom_cc_taom_parent_mistymountainorcs_3_desc" text="Vaša siamja niastomna pracavała ŭ šachtach Imhlistych Horaŭ, adkryvajučy ichnyja schavanyja bahaćci." />
+    <string id="taom_cc_taom_parent_mistymountainorcs_3_text" text="Rudniary Imhlistych Horaŭ" />
+    <string id="taom_cc_taom_parent_mistymountainorcs_4_desc" text="Vaša siamja zmahałasia z Orkami i inšymi pahrozami Šerych Horaŭ, baroniačy honar svajho rodu." />
+    <string id="taom_cc_taom_parent_mistymountainorcs_4_text" text="Vajary Šerych Horaŭ" />
+    <string id="taom_cc_taom_parent_mistymountainorcs_5_desc" text="Vaša siamja słužyła rejndžarami, patrulavała dzikija ziemli vakoł Imhlistych Horaŭ i abaraniała ichnyja miežy ad niebiaśpieki." />
+    <string id="taom_cc_taom_parent_mistymountainorcs_5_text" text="Rejndžary Imhlistych Horaŭ" />
+    <string id="taom_cc_taom_parent_mistymountainorcs_6_desc" text="Vaša siamja žyła na ŭskrainach hramadztva Imhlistych Horaŭ, vyžyvała chitraściu i biaźlitasnaściu na surovych hornych pieravałach." />
+    <string id="taom_cc_taom_parent_mistymountainorcs_6_text" text="Hornyja Vyhnancy" />
+    <string id="taom_cc_taom_parent_mordor_1_desc" text="Vaša siamja słužyła niepasredna kamandavańniu Ciomnaj Viežy. Vaš baćka byŭ žorstkim karnikam, a maci nasadžała volu Saŭrona siarod prostaha ludu." />
+    <string id="taom_cc_taom_parent_mordor_1_text" text="Słuhi Ciomnaj Viežy" />
+    <string id="taom_cc_taom_parent_mordor_2_desc" text="Vaša siamja kiravała handlem i zabieśpiačeńniem u Mordary, dbajučy pra hatoŭnaść vojskaŭ Saŭrona da vajny. Jaje ŭhody supravadžalisia intryhami i hvałtam." />
+    <string id="taom_cc_taom_parent_mordor_2_text" text="Handlary Čornaha Šlachu" />
+    <string id="taom_cc_taom_parent_mordor_3_desc" text="Vaša siamja była źniavolenymi rabočymi, pracavała ŭ kuźniach i kamieniałomniach Mordaru dziela vajskovaj mašyny Ciomnaha Vaładara. Jaje tryvałaść śviedčyła pra volu da žyćcia." />
+    <string id="taom_cc_taom_parent_mordor_3_text" text="Raby Barad-duru" />
+    <string id="taom_cc_taom_parent_mordor_4_desc" text="Vašaj siamji daručyli nahladać za pracaj i Orkaŭ, i Ludziej, dbajučy, kab zahady Saŭrona vykonvalisia ź biaźlitasnaj efektyŭnaściu." />
+    <string id="taom_cc_taom_parent_mordor_4_text" text="Orčyja Nahladčyki" />
+    <string id="taom_cc_taom_parent_mordor_5_desc" text="Vaša siamja vandravała vulkaničnymi raŭninami Harharotu, palavała i vysočvała zdabyču dziela vojskaŭ Mordaru. Jaje majsterstvu ŭ dzikich ziemlach nie było roŭnych." />
+    <string id="taom_cc_taom_parent_mordor_5_text" text="Palaŭničyja Harharotu" />
+    <string id="taom_cc_taom_parent_mordor_6_desc" text="Vaša siamja słužyła nahladčykami lehijonaŭ Uruk-chajaŭ, nasadžała dyscyplinu i padtrymlivała paradak u šerahach Saŭrona." />
+    <string id="taom_cc_taom_parent_mordor_6_text" text="Urukchajskija Nahladčyki" />
+    <string id="taom_cc_taom_parent_rivendell_1_desc" text="Vaša siamja była šanavanymi Elfami Imładrysu, što prysiahli słužyć Ełrondu. Jana zachoŭvała mudraść epochaŭ i siłu baranić Ryviendeł u čas patreby." />
+    <string id="taom_cc_taom_parent_rivendell_1_text" text="Šlachta Imładrysu" />
+    <string id="taom_cc_taom_parent_rivendell_2_desc" text="Vaša siamja była ŭmiełymi ramieśnikami i znaŭcami padańniaŭ, stvarała cudy Elfijskaha ramiastva i zachoŭvała staražytnyja viedy Mižziemja." />
+    <string id="taom_cc_taom_parent_rivendell_2_text" text="Ramieśniki Ryviendełu" />
+    <string id="taom_cc_taom_parent_rivendell_3_desc" text="Vaša siamja dahladała ŭradlivyja pali Ryviendełu, dbajučy, kab jahonyja žychary i hości byli sytyja ŭ mirnaj havani." />
+    <string id="taom_cc_taom_parent_rivendell_3_text" text="Ziemlaroby Schavanaj Daliny" />
+    <string id="taom_cc_taom_parent_rivendell_4_desc" text="Vaša siamja słužyła vyviednikami i achoŭnikami, patrulavała miežy Imładrysu i dbała, kab dalina zastavałasia prystankam biez zła." />
+    <string id="taom_cc_taom_parent_rivendell_4_text" text="Vartaŭniki Daliny" />
+    <string id="taom_cc_taom_parent_rivendell_5_desc" text="Vaša siamja vyvučała padańni, lekavańnie i mahiju, zachoŭvała staražytnyja viedy Elfaŭ i dapamahała Volnym Narodam Mižziemja." />
+    <string id="taom_cc_taom_parent_rivendell_5_text" text="Elfijskija Navukoŭcy" />
+    <string id="taom_cc_taom_parent_rivendell_6_desc" text="Vaša siamja časta vychodziła za miežy Ryviendełu, dapamahała tym, chto mieŭ patrebu, i paznavała źmienlivy śviet za dalinaj." />
+    <string id="taom_cc_taom_parent_rivendell_6_text" text="Vandroŭniki Dzikich Ziemlaŭ" />
+    <string id="taom_cc_taom_parent_sturgia_1_desc" text="Vaša siamja słužyła niepasredna pałacu Karala Dejłu, kiravała spravami haspadarstva i baraniła jahony narod." />
+    <string id="taom_cc_taom_parent_sturgia_1_text" text="Słuhi Karala Dejłu" />
+    <string id="taom_cc_taom_parent_sturgia_2_desc" text="Vaša siamja była handlarami Dejłu i handlavała vytančanymi vyrabami dy cackami, što prasłavili horad va ŭsioj Poŭnačy." />
+    <string id="taom_cc_taom_parent_sturgia_2_text" text="Haradzkija Handlary" />
+    <string id="taom_cc_taom_parent_sturgia_3_desc" text="Vaša siamja była ziemlarobami vakoł Dejłu i Esharatu, pracavała na palach i łaviła rybu na Doŭhim Voziery." />
+    <string id="taom_cc_taom_parent_sturgia_3_text" text="Volnyja Ziemlaroby" />
+    <string id="taom_cc_taom_parent_sturgia_4_desc" text="Vaša siamja była ramieśnikami Dejłu, słavutymi cackami i mietaličnymi vyrabami, jakija pryvablivali handlaroŭ z dalokich ziemlaŭ." />
+    <string id="taom_cc_taom_parent_sturgia_4_text" text="Haradzkija Ramieśniki" />
+    <string id="taom_cc_taom_parent_sturgia_5_desc" text="Vaša siamja była palaŭničymi i leśnikami vakoł Dejłu, pastaŭlała futry i dzičynu na haradzkija kirmašy." />
+    <string id="taom_cc_taom_parent_sturgia_5_text" text="Lasnyja Palaŭničyja" />
+    <string id="taom_cc_taom_parent_sturgia_6_desc" text="Vaša siamja žyła na ŭskrainie hramadztva Dejłu, vyžyvajučy vypadkovymi zarobkami, a časam i mienš prystojnymi srodkami." />
+    <string id="taom_cc_taom_parent_sturgia_6_text" text="Badziahi" />
+    <string id="taom_cc_taom_parent_umbar_1_desc" text="Vaša siamja była lidarami karsaraŭ Umbaru, kamandavała karablami i rabavała bierahi Hondaru." />
+    <string id="taom_cc_taom_parent_umbar_1_text" text="Karsarskija Kapitany" />
+    <string id="taom_cc_taom_parent_umbar_2_desc" text="Vaša siamja handlavała praz mory i časta vaziła kantrabandu dziela finansavańnia Karsarskich spravaŭ." />
+    <string id="taom_cc_taom_parent_umbar_2_text" text="Handlary Čornaha Prylivu" />
+    <string id="taom_cc_taom_parent_umbar_3_desc" text="Vaša siamja budavała chutkija i nieprykmietnyja karabli, što nieśli karsaraŭ na vajnu." />
+    <string id="taom_cc_taom_parent_umbar_3_text" text="Karabielnyja Majstry Ŭmbaru" />
+    <string id="taom_cc_taom_parent_umbar_4_desc" text="Vaša siamja była karsarami, što rabavali bierahi Hondaru i inšych ziemlaŭ, siejučy strach u sercach vorahaŭ." />
+    <string id="taom_cc_taom_parent_umbar_4_text" text="Piraty Ŭźbiarežžaŭ" />
+    <string id="taom_cc_taom_parent_umbar_5_desc" text="Vaša siamja była ŭmiełymi šturmanami, prakładała šlachi niebiaśpiečnymi morami i viała karsaraŭ da pieramohi." />
+    <string id="taom_cc_taom_parent_umbar_5_text" text="Šturmany Adkrytych Moraŭ" />
+    <string id="taom_cc_taom_parent_umbar_6_desc" text="Vaša siamja dziejničała ŭ cieniach i ŭpotaj vaziła tavary dy źviestki, žyćciova važnyja dla karsaraŭ." />
+    <string id="taom_cc_taom_parent_umbar_6_text" text="Kantrabandysty Ŭmbaru" />
+    <string id="taom_cc_taom_parent_vlandia_1_desc" text="Vaša siamja słužyła maršałam Rydarmarku i jeździła ź imi baranić miežy Rochanu. Vaš baćka byŭ umiełym vieršnikam i vajarom." />
+    <string id="taom_cc_taom_parent_vlandia_1_text" text="Kampańjony Maršała" />
+    <string id="taom_cc_taom_parent_vlandia_2_desc" text="Vaša siamja handlavała ŭ vialikim horadzie Edarasie, pryvoziačy ludziam Rochanu tavary z usiaho Rydarmarku i inšych ziemlaŭ." />
+    <string id="taom_cc_taom_parent_vlandia_2_text" text="Handlary Edarasu" />
+    <string id="taom_cc_taom_parent_vlandia_3_desc" text="Vaša siamja była volnymi ziemlarobami Zachodniaj Marki, hadavała koniej i vyroščvała ŭradžaj na ŭradlivych raŭninach. Na zaklik karala jana słužyła ŭ konnym apałčeńni." />
+    <string id="taom_cc_taom_parent_vlandia_3_text" text="Volnyja Haspadary Zachodniaj Marki" />
+    <string id="taom_cc_taom_parent_vlandia_4_desc" text="Vaša siamja była słavutymi kavalami Aldburhu, kavała klinki i daśpiechi, ź jakimi Rochirym išli ŭ boj." />
+    <string id="taom_cc_taom_parent_vlandia_4_text" text="Kavali Aldburhu" />
+    <string id="taom_cc_taom_parent_vlandia_5_desc" text="Vaša siamja była palaŭničymi i śledapytami Ŭschodniaj Marki, umieła stralała z łuka i viedała zvyčai dzikich ziemlaŭ." />
+    <string id="taom_cc_taom_parent_vlandia_5_text" text="Palaŭničyja Ŭschodniaj Marki" />
+    <string id="taom_cc_taom_parent_vlandia_6_desc" text="Vaša siamja vandravała pa Ŭołdzie, dzikich travianistych ziemlach pamiž Rochanam i Burymi Ziemlami. Jana vyžyvała kiemnaściu i časam słužyła vyviednikami." />
+    <string id="taom_cc_taom_parent_vlandia_6_text" text="Vandroŭniki Ŭołdu" />
+    <string id="taom_cc_taom_youth_aserai_1_desc" text="Vy vučylisia pobač z mahutnymi bajavymi słanami Charadu, asvojvali jazdu i boj na ichnych vysokich śpinach pad raspalenym paŭdniovym soncam." />
+    <string id="taom_cc_taom_youth_aserai_1_text" text="Vučylisia z bajavymi słanami." />
+    <string id="taom_cc_taom_youth_aserai_2_desc" text="Vy słužyli vartaŭnikami na raspalenych ścienach umacavanych haradoŭ Charadu, vučylisia šukać ruch vorahaŭ na mihatlivym dalahladzie i kiravać abstrełam nalotnikaŭ z uskrainaŭ pustelni." />
+    <string id="taom_cc_taom_youth_aserai_2_text" text="Achoŭvali ścieny pustelnych haradoŭ Charadu." />
+    <string id="taom_cc_taom_youth_aserai_3_desc" text="Vy dałučylisia da imklivych pieradavych vieršnikaŭ Charadu, vyviedvali vialikuju pustelniu viarchom i bili pa fłanhach voraha, pierš čym źniknuć u haračym maryvie." />
+    <string id="taom_cc_taom_youth_aserai_3_text" text="Jeździli z pustelnymi pieradavymi vieršnikami." />
+    <string id="taom_cc_taom_youth_aserai_4_desc" text="Vy vučylisia ŭ dyscyplinavanych kapijnickich strojach pad ściaham Čornaha Źmieja, trymali pazycyju ŭ biaźlitasnaj śpiakocie i nastupali ŭ nahu z vajarami, što prysiahli nieści vajnu na poŭnač." />
+    <string id="taom_cc_taom_youth_aserai_4_text" text="Vučylisia ź piachotnikami Čornaha Źmieja." />
+    <string id="taom_cc_taom_youth_aserai_5_desc" text="Vy bilisia ŭ rassypnym Charadzkim šychcie, kidali drotyki, kab asłabić voraha, pierš čym zblizicca ź miačom i bakleram. Śpiakota i piasok byli na vašym baku, i vy navučylisia karystacca imi." />
+    <string id="taom_cc_taom_youth_aserai_5_text" text="Źniasilvali vorahaŭ jak Charadzkija zastrelščyki z drotykami." />
+    <string id="taom_cc_taom_youth_aserai_6_desc" text="Vy vandravali ź ludźmi hłybokaj pustelni, vučylisia čytać prykmiety vady i aryjentavacca ŭ mory vydmaŭ pa zorkach. Kali brakavała manietaŭ, vy znachodzili inšyja sposaby vyžyć, a vialikija pustyja Soniečnyja Ziemli davali miesca ich udaskanalvać." />
+    <string id="taom_cc_taom_youth_aserai_6_text" text="Vandravali z kačavymi plamionami Soniečnych Ziamiel." />
+    <string id="taom_cc_taom_youth_battania_1_desc" text="Vas pryniali ŭ atrad Rejndžaraŭ Dunedajnaŭ, dzie vy vučylisia imkliva jeździć siarod ruinaŭ Arnoru i bicca z dyscyplinavanaj lutaściu Spadkajemcaŭ Isyłdura. Rejndžary jeździli daloka i mała kazali sustrečnym na darozie." />
+    <string id="taom_cc_taom_youth_battania_1_text" text="Jeździli z Rejndžarami Poŭnačy." />
+    <string id="taom_cc_taom_youth_battania_2_desc" text="Vy pilnavali razburanyja vartavyja viežy i staryja skryžavańni Paŭnočnaha Haspadarstva, vučylisia čytać ziamlu i zaŭvažać Orčy ruch da prychodu biady. Rejndžary nia mieli aficyjnych pastoŭ — tolki abaviazak." />
+    <string id="taom_cc_taom_youth_battania_2_text" text="Pilnavali skryžavańni Eryjadoru." />
+    <string id="taom_cc_taom_youth_battania_3_desc" text="Vy chadzili zarosłymi ruinami i vierasovymi pustkami staroha haspadarstva jak rejndžary-vyviedniki, vučylisia žyć darami dzikich ziemlaŭ i vysočvać źviaroŭ dy vorahaŭ tam, dzie kamiani zachoŭvali pamiać. Chutkaść i cišynia byli vašymi adzinymi pryładami." />
+    <string id="taom_cc_taom_youth_battania_3_text" text="Vandravali pa dzikich ziemlach Arnoru jak vyviedniki Dunedajnaŭ." />
+    <string id="taom_cc_taom_youth_battania_4_desc" text="Vy bilisia ŭ blizkich sutyčkach, što zachoŭvali žyćcio paŭnočnych sieliščaŭ, vučylisia vałodać miačom i kapjom sa stojkaściu ludziej, jakija viedali: jany apošniaja miaža pamiž narodam i ciemraj. Na Poŭnačy padmacavańniaŭ nie było." />
+    <string id="taom_cc_taom_youth_battania_4_text" text="Stajali ŭ šychcie rejndžaraŭ suprać Orčych zahonaŭ." />
+    <string id="taom_cc_taom_youth_battania_5_desc" text="Vy padtrymlivali tajemnuju sietku danosčykaŭ Dunedajnaŭ, chadzili pamiž sieliščami pad čužymi imionami i źbirali źviestki pra Orčy ruch, ciomnych čužyncaŭ i pahrozy ludziam. Rejndžary abapiralisia na tych, chto moh vyhladać zvyčajna, i vy mieli hety dar." />
+    <string id="taom_cc_taom_youth_battania_5_text" text="Nieprykmietna chadzili miž vioskami Poŭnačy." />
+    <string id="taom_cc_taom_youth_battania_6_desc" text="Vy vučylisia stavić zasady ŭ starych ruinach i zaraśnikach źniščanaha Arnoru, čytali ślady i karystalisia złamanaj miascovaściu. Udała vypuščanaja sa schovišča strała kaštavała tuzina ludziej na adkrytym miescy, i kožny vaš streł mieŭ vahu." />
+    <string id="taom_cc_taom_youth_battania_6_text" text="Vysočvali vorahaŭ i ładzili zasady ŭ ruinach Paŭnočnaha Haspadarstva." />
+    <string id="taom_cc_taom_youth_bluecraig_1_desc" text="Vy vučylisia ź vieršnikami na Varhach Ered Luinu, asvojvali kiravańnie lutymi źviarami na niebiaśpiečnych pieravałach i ŭdary dzidaj dy kapjom ź ichnych śpinaŭ." />
+    <string id="taom_cc_taom_youth_bluecraig_1_text" text="Jeździli ŭ zhrajach varhaŭ Sinich Horaŭ." />
+    <string id="taom_cc_taom_youth_bluecraig_2_desc" text="Vy słužyli ŭ padziemnych chodach Siniaj Skały, baroniačy kuźni i tuneli ad čužyncaŭ łukam i kapjom." />
+    <string id="taom_cc_taom_youth_bluecraig_2_text" text="Achoŭvali padziemnyja chady Siniaj Skały." />
+    <string id="taom_cc_taom_youth_bluecraig_3_desc" text="Vy byli siarod biersierkaŭ Siniaj Skały, vučylisia bicca ź biezrazvažnaj lutaściu i źniščalnaj siłaj." />
+    <string id="taom_cc_taom_youth_bluecraig_3_text" text="Vučylisia ź biersierkami." />
+    <string id="taom_cc_taom_youth_bluecraig_4_desc" text="Vy chadzili niebiaśpiečnymi hornymi ściežkami vakoł Siniaj Skały, vysočvali vorahaŭ i zabiaśpiečvali biaśpiečny prachod svajmu rodu." />
+    <string id="taom_cc_taom_youth_bluecraig_4_text" text="Vyviedvali hornyja pieravały." />
+    <string id="taom_cc_taom_youth_bluecraig_5_desc" text="Vy vučylisia i maršyravali ź ciažkimi kapijnickimi strojami Ered Luinu, asvojvali supraćstajańnie atacy i ŭtrymańnie pazycyi ŭ žorstkich paŭnočnych umovach da prychodu źmieny." />
+    <string id="taom_cc_taom_youth_bluecraig_5_text" text="Trymali stroj u kapijnickich lehijonach Siniaj Skały." />
+    <string id="taom_cc_taom_youth_bluecraig_6_desc" text="Vy žyli pa-za ładam hornych kłanaŭ i chadzili sa sprytnymi šukalnikami nažyvy, što išli za zahonami i źbirali zdabyču paśla kožnaj sutyčki. Kidalnaja zbroja i chutkija nohi ratavali vas, kali bolš ničoha nie mahło." />
+    <string id="taom_cc_taom_youth_bluecraig_6_text" text="Chadzili z zahonami źbiralnikaŭ zdabyčy na pieravałach." />
+    <string id="taom_cc_taom_youth_dolguldur_1_desc" text="Vy jeździli na słužbie Doł Hułduru, kiravali ciomnymi skakunami i siejali žach u paŭdniovych ziemlach Zmročnaha Lesu." />
+    <string id="taom_cc_taom_youth_dolguldur_1_text" text="Słužyli vieršnikam Niekramanta." />
+    <string id="taom_cc_taom_youth_dolguldur_2_desc" text="Vy baranili ciomnyja zali Doł Hułduru, nieśli vartu va ŭładańniach Niekramanta z łukam i klinkom." />
+    <string id="taom_cc_taom_youth_dolguldur_2_text" text="Achoŭvali cieniavyja zali." />
+    <string id="taom_cc_taom_youth_dolguldur_3_desc" text="Vy ŭdaskanalvali ciomnaje majsterstva vajny, vučylisia bicca chitraściu i padmanam u zacienienych kalidorach Doł Hułduru." />
+    <string id="taom_cc_taom_youth_dolguldur_3_text" text="Vyvučali ciomnaje majsterstva vajny." />
+    <string id="taom_cc_taom_youth_dolguldur_4_desc" text="Vas pasyłali ŭ skažonyja zaraśniki paŭdniovaha Zmročnaha Lesu vysočvać i źniščać tych, chto nabližaŭsia da ŭładańniaŭ Niekramanta. Vy vučylisia biasšumna i biaź śledu iści za zdabyčaj praz apahanieny les." />
+    <string id="taom_cc_taom_youth_dolguldur_4_text" text="Palavali na čužyncaŭ u apahanienym Zialonym Lesie." />
+    <string id="taom_cc_taom_youth_dolguldur_5_desc" text="Vy vučylisia ŭ žalezna dyscyplinavanych šerahach ciomnych lehijonaŭ Doł Hułduru, vałodali ciažkaj zbrojaj u šychcie, a skvierna ćviardyni Niekramanta pranikała ŭ vaš krok i maŭčańnie." />
+    <string id="taom_cc_taom_youth_dolguldur_5_text" text="Maršyravali ŭ cieniavych lehijonach Doł Hułduru." />
+    <string id="taom_cc_taom_youth_dolguldur_6_desc" text="Vy nasili praz apahanieny les paviedamleńni, jakija nichto nie zapisvaŭ, i asabista pieradavali ahientam, što nikoli nie pakazvali tvaraŭ. Praca patrabavała cišyni, ciarpieńnia i zdolnaści bić biez papiaredžańnia, kali cień taho patrabavaŭ." />
+    <string id="taom_cc_taom_youth_dolguldur_6_text" text="Ruchalisia praź ciemru jak kurjery Niekramanta." />
+    <string id="taom_cc_taom_youth_empire_1_desc" text="Na tryvałych hornych poni vy jeździli z Hornymi Vieršnikami Dunłandu i vučylisia bicca na niaroŭnaj miascovaści vysakahorja." />
+    <string id="taom_cc_taom_youth_empire_1_text" text="Jeździli z Hornymi Vieršnikami." />
+    <string id="taom_cc_taom_youth_empire_2_desc" text="U plemiannych doŭhich damach Dunłandu vy vyvučali taktyku i majsterstva kamandavańnia, planavali nabiehi i abaronu svajho kłanu." />
+    <string id="taom_cc_taom_youth_empire_2_text" text="Słužyli ŭ Plemiannym Doŭhim Domie." />
+    <string id="taom_cc_taom_youth_empire_3_desc" text="Vy dałučylisia da Pamiežnaj Varty Dunłandu, kidali drotyki i bilisia miačom dziela abarony ziemlaŭ kłanu." />
+    <string id="taom_cc_taom_youth_empire_3_text" text="Nieśli vartu z Pamiežnaj Vartaj." />
+    <string id="taom_cc_taom_youth_empire_4_desc" text="Vy chadzili pa vysakahorjach i lasach jak vyviedniki, vučylisia čytać ziamlu i stralać z kania." />
+    <string id="taom_cc_taom_youth_empire_4_text" text="Vyviedvali vysakahorji." />
+    <string id="taom_cc_taom_youth_empire_5_desc" text="Vy stali adnymi z Bratoŭ Kapja Dunłandu, vučylisia bicca ŭ ščylnym šychcie ź kapjom i ščytom." />
+    <string id="taom_cc_taom_youth_empire_5_text" text="Dałučylisia da Bratoŭ Kapja." />
+    <string id="taom_cc_taom_youth_empire_6_desc" text="Jak Plemiannyja Zastrelščyki vy vučylisia ładzić zasady na pieradavych vieršnikaŭ Rochiryma ŭ pieravałach, kidać drotyki i źnikać za chrybtom, pierš čym jany daduć adpor. Staraja kryŭda na konnych panoŭ žyła ŭ kožnym kidku." />
+    <string id="taom_cc_taom_youth_empire_6_text" text="Źniasilvali konnych panoŭ jak Plemiannyja Zastrelščyki." />
+    <string id="taom_cc_taom_youth_erebor_1_desc" text="Vy prysiahnuli Karalu pad Haroj, słužyli ŭ elitnaj Karaleŭskaj Varcie i vučylisia vałodać siakieraj dy mołatam dziela abarony haspadarstva." />
+    <string id="taom_cc_taom_youth_erebor_1_text" text="Słužyli ŭ Karaleŭskaj Varcie Ereboru." />
+    <string id="taom_cc_taom_youth_erebor_2_desc" text="U składzie harnizonu Ereboru vy karystalisia arbaletami i ŭtrymlivali bramy suprać usich napadnikaŭ, vyvučajučy majsterstva Hnomskaj abarony ŭ abłozie." />
+    <string id="taom_cc_taom_youth_erebor_2_text" text="Baranili bramy Ereboru." />
+    <string id="taom_cc_taom_youth_erebor_3_desc" text="Vy dałučylisia da Žaleznaj Varty, udarnych vajaroŭ Ereboru, vučylisia kidać siakiery i bicca ŭ ciesnych kalidorach hornych zalaŭ." />
+    <string id="taom_cc_taom_youth_erebor_3_text" text="Vučylisia z Žaleznaj Vartaj." />
+    <string id="taom_cc_taom_youth_erebor_4_desc" text="Vy chadzili ŭ dzikija ziemli vakoł Ereboru, vysočvali Orkaŭ i vaŭkoŭ dy baranili podstupy da hary." />
+    <string id="taom_cc_taom_youth_erebor_4_text" text="Vyviedvali pieradhorji Samotnaj Hary." />
+    <string id="taom_cc_taom_youth_erebor_5_desc" text="Vy vučylisia ŭ avanhardzie Ereboru, asvojvali dvuchručnuju siakieru i tronkavuju zbroju ŭ dyscyplinavanych Hnomskich bajavych strojach." />
+    <string id="taom_cc_taom_youth_erebor_5_text" text="Stajali ŭ avanhardzie." />
+    <string id="taom_cc_taom_youth_erebor_6_desc" text="Vy supravadžali handlovyja karavany pamiž Ereboram i Dejłam, vyvučali handal i majsterstva abarony kaštoŭnych hruzaŭ." />
+    <string id="taom_cc_taom_youth_erebor_6_text" text="Pracavali z achovaj karavanaŭ." />
+    <string id="taom_cc_taom_youth_goblin_1_desc" text="Vy vučylisia ź vieršnikami na Varhach Vysokaha Pieravału, asvojvali kiravańnie lutymi źviarami na niebiaśpiečnych pieravałach i ŭdary dzidaj dy kapjom ź ichnych śpinaŭ." />
+    <string id="taom_cc_taom_youth_goblin_1_text" text="Jeździli ŭ zhrajach varhaŭ Vysokaha Pieravału." />
+    <string id="taom_cc_taom_youth_goblin_2_desc" text="Vy słužyli ŭ padziemnych chodach Hoblin-Horadu, baroniačy kuźni i tuneli ad čužyncaŭ łukam i kapjom." />
+    <string id="taom_cc_taom_youth_goblin_2_text" text="Achoŭvali padziemnyja chady Hoblin-Horadu." />
+    <string id="taom_cc_taom_youth_goblin_3_desc" text="Vy byli siarod biersierkaŭ Hoblin-Horadu, vučylisia bicca ź biezrazvažnaj lutaściu i źniščalnaj siłaj." />
+    <string id="taom_cc_taom_youth_goblin_3_text" text="Vučylisia ź biersierkami." />
+    <string id="taom_cc_taom_youth_goblin_4_desc" text="Vy chadzili niebiaśpiečnymi hornymi ściežkami vakoł Hoblin-Horadu, vysočvali vorahaŭ i zabiaśpiečvali biaśpiečny prachod svajmu rodu." />
+    <string id="taom_cc_taom_youth_goblin_4_text" text="Vyviedvali hornyja pieravały." />
+    <string id="taom_cc_taom_youth_goblin_5_desc" text="Vy vučylisia i maršyravali ź ciažkimi kapijnickimi strojami Vysokaha Pieravału, asvojvali supraćstajańnie atacy i ŭtrymańnie pazycyi ŭ žorstkich paŭnočnych umovach da prychodu źmieny." />
+    <string id="taom_cc_taom_youth_goblin_5_text" text="Trymali stroj u kapijnickich lehijonach Hoblin-Horadu." />
+    <string id="taom_cc_taom_youth_goblin_6_desc" text="Vy žyli pa-za ładam hornych kłanaŭ i chadzili sa sprytnymi šukalnikami nažyvy, što išli za zahonami i źbirali zdabyču paśla kožnaj sutyčki. Kidalnaja zbroja i chutkija nohi ratavali vas, kali bolš ničoha nie mahło." />
+    <string id="taom_cc_taom_youth_goblin_6_text" text="Chadzili z zahonami źbiralnikaŭ zdabyčy na pieravałach." />
+    <string id="taom_cc_taom_youth_gondor_1_desc" text="Vy dałučylisia da Lebiadzinych Rycaraŭ Doł Amratu, vyvučali konny boj i rycarskuju vajnu pad ściahami najlepšych vajaroŭ Hondaru." />
+    <string id="taom_cc_taom_youth_gondor_1_text" text="Vučylisia ź Lebiadzinymi Rycarami." />
+    <string id="taom_cc_taom_youth_gondor_2_desc" text="Vy słužyli ŭ harnizonie Minas Tyrytu, baranili ścieny Biełaha Horadu i vyvučali majsterstva abarony ŭ abłozie ŭ daśviedčanych kamandziraŭ." />
+    <string id="taom_cc_taom_youth_gondor_2_text" text="Nieśli vartu ŭ Minas Tyrycie." />
+    <string id="taom_cc_taom_youth_gondor_3_desc" text="Vy patrulavali dzikija ziemli Itylijenu, bili pa vorahu ź cieniaŭ i ŭdaskanalvali rejndžarskaje majsterstva pavodle tradycyi atradu Faramira." />
+    <string id="taom_cc_taom_youth_gondor_3_text" text="Jeździli z Rejndžarami Itylijenu." />
+    <string id="taom_cc_taom_youth_gondor_4_desc" text="Vy dałučylisia da elitnaj Viežavaj Varty Hondaru, vučylisia dyscyplinavanamu piachotnamu boju dziela abarony Cytadeli i Biełaha Dreva." />
+    <string id="taom_cc_taom_youth_gondor_4_text" text="Vučylisia ź Viežavaj Vartaj." />
+    <string id="taom_cc_taom_youth_gondor_5_desc" text="Vy pierabivalisia ŭ sprečnych ruinach Ashilijatu, vučylisia śmiarotnaj aščadnaści vuličnaha boju i canie trapna kinutaha kamieniu. Vyžyvańnie ŭ napaŭzatoplenym labiryncie raźbitaha kamieniu navučyła vas stvarać što zaŭhodna ź ničoha." />
+    <string id="taom_cc_taom_youth_gondor_5_text" text="Žyli svajoj kiemnaściu ŭ ruinach Ashilijatu." />
+    <string id="taom_cc_taom_youth_gundabad_1_desc" text="Vy vučylisia ź vieršnikami na Varhach hary Hundabad, asvojvali kiravańnie lutymi źviarami na niebiaśpiečnych pieravałach i ŭdary dzidaj dy kapjom ź ichnych śpinaŭ." />
+    <string id="taom_cc_taom_youth_gundabad_1_text" text="Jeździli ź vieršnikami na Varhach Hundabadu." />
+    <string id="taom_cc_taom_youth_gundabad_2_desc" text="Vy słužyli ŭ harnizonie Hundabadu, baroniačy kuźni i tuneli ad čužyncaŭ łukam i kapjom." />
+    <string id="taom_cc_taom_youth_gundabad_2_text" text="Achoŭvali kuźni Hundabadu." />
+    <string id="taom_cc_taom_youth_gundabad_3_desc" text="Vy byli siarod biersierkaŭ Hundabadu, vučylisia bicca ź biezrazvažnaj lutaściu i źniščalnaj siłaj." />
+    <string id="taom_cc_taom_youth_gundabad_3_text" text="Vučylisia ź biersierkami." />
+    <string id="taom_cc_taom_youth_gundabad_4_desc" text="Vy chadzili niebiaśpiečnymi hornymi ściežkami vakoł Hundabadu, vysočvali vorahaŭ i zabiaśpiečvali biaśpiečny prachod svajmu rodu." />
+    <string id="taom_cc_taom_youth_gundabad_4_text" text="Vyviedvali hornyja pieravały." />
+    <string id="taom_cc_taom_youth_gundabad_5_desc" text="Vy vučylisia i maršyravali ź ciažkimi kapijnickimi strojami hary Hundabad, asvojvali supraćstajańnie atacy i ŭtrymańnie pazycyi ŭ žorstkich paŭnočnych umovach da prychodu źmieny." />
+    <string id="taom_cc_taom_youth_gundabad_5_text" text="Trymali stroj u kapijnickich lehijonach Hundabadu." />
+    <string id="taom_cc_taom_youth_gundabad_6_desc" text="Vy žyli pa-za ładam hornych kłanaŭ i chadzili sa sprytnymi šukalnikami nažyvy, što išli za zahonami i źbirali zdabyču paśla kožnaj sutyčki. Kidalnaja zbroja i chutkija nohi ratavali vas, kali bolš ničoha nie mahło." />
+    <string id="taom_cc_taom_youth_gundabad_6_text" text="Chadzili z zahonami źbiralnikaŭ zdabyčy na pieravałach." />
+    <string id="taom_cc_taom_youth_isengard_1_desc" text="Vy vučylisia jak vieršniki vojskaŭ Sarumana, asvojvali kiravańnie Varhami i ŭdary źniščalnaj chutkaści na raŭninach." />
+    <string id="taom_cc_taom_youth_isengard_1_text" text="Dałučylisia da Vieršnikaŭ na Varhach Sarumana." />
+    <string id="taom_cc_taom_youth_isengard_2_desc" text="Vas pastavili ŭ Ortanku, dzie vy karystalisia arbaletami i baranili jamy vyviadzieńnia ad usich, chto supraciŭlaŭsia voli Sarumana." />
+    <string id="taom_cc_taom_youth_isengard_2_text" text="Achoŭvali jamy Ortanku." />
+    <string id="taom_cc_taom_youth_isengard_3_desc" text="Vy vučylisia ź lutymi Uruk-chajami, pierajmali ichny žorstki blizki boj i hartavali tryvałaść na źniasilvajučych vučeńniach." />
+    <string id="taom_cc_taom_youth_isengard_3_text" text="Bilisia siarod piachoty Uruk-chajaŭ." />
+    <string id="taom_cc_taom_youth_isengard_4_desc" text="Vas pasyłali vyviednikami i špiehami vandravać pa ziemlach dziela zboru źviestak dla vajskovaj mašyny Sarumana." />
+    <string id="taom_cc_taom_youth_isengard_4_text" text="Vyviedvali dla špiehaŭ Sarumana." />
+    <string id="taom_cc_taom_youth_isengard_5_desc" text="Vy stali adnymi z hroznych pikinioraŭ Izienhardu, vučylisia bicca ŭ ščylnych strojach, zdolnych raźbić lubuju konnuju ataku." />
+    <string id="taom_cc_taom_youth_isengard_5_text" text="Dałučylisia da šerahaŭ pikinioraŭ Izienhardu." />
+    <string id="taom_cc_taom_youth_isengard_6_desc" text="Vy pakazali siabie ŭ žorstkich zahonach Izienhardu, pierajmali kožny sposab vałodańnia zbrojaj, jaki ratavaŭ žyćcio, i adkidali ŭsio astatniaje. Saruman dbaŭ tolki pra vynik, i zahony biaźlitasna prytrymlivalisia hetaj fiłasofii." />
+    <string id="taom_cc_taom_youth_isengard_6_text" text="Prabivalisia z bojem praz zahony Sarumana." />
+    <string id="taom_cc_taom_youth_khuzait_1_desc" text="Vy daviali svaju vartaść jak vieršniki siarod Vajaroŭ Cheleku, vyvučali konny boj na šyrokich stepach Runu pavodle tradycyi ŭschodnich bajavych vieršnikaŭ." />
+    <string id="taom_cc_taom_youth_khuzait_1_text" text="Jeździli z Vajarami Cheleku." />
+    <string id="taom_cc_taom_youth_khuzait_2_desc" text="Vy patrulavali ścieny sieliščaŭ Runu, vyvučali stralbu z łuka i majsterstva abarony ad nalotnikaŭ ź dzikich uschodnich stepaŭ." />
+    <string id="taom_cc_taom_youth_khuzait_2_text" text="Achoŭvali sieliščy Runu." />
+    <string id="taom_cc_taom_youth_khuzait_3_desc" text="U šerahach Uruk-tar vy vučylisia bicca kidalnaj zbrojaj i miačom pavodle zastrelnickaj tradycyi Ŭschodnikaŭ." />
+    <string id="taom_cc_taom_youth_khuzait_3_text" text="Dałučylisia da šerahaŭ Uruk-tar." />
+    <string id="taom_cc_taom_youth_khuzait_4_desc" text="Vy jechali daloka napieradzie ŭschodnich kałonaŭ uzdoŭž bierahoŭ unutranaha mora, čytali miascovaść dziela pahrozaŭ i mahčymaściaŭ. Step daŭ vam vieršnickaje razumieńnie adlehłaści i łučnickaje ciarpieńnie dla słušnaha momantu." />
+    <string id="taom_cc_taom_youth_khuzait_4_text" text="Vandravali bierahami Runskaha Mora jak konnyja vyviedniki." />
+    <string id="taom_cc_taom_youth_khuzait_5_desc" text="Vy stajali plačo da plača z rodzičami ŭ dyscyplinavanym kapijnickim šychcie Ŭschodnikaŭ, vučylisia supraćstajać końnicy i nastupać uparadkavanymi šerahami pad ściahami čyrvonaha śvitańnia, što ŭžo chadzili na zachad." />
+    <string id="taom_cc_taom_youth_khuzait_5_text" text="Trymali stroj u kapijnickim šychcie Ŭschodnikaŭ." />
+    <string id="taom_cc_taom_youth_khuzait_6_desc" text="Vy žyli pa-za aficyjnym ładam kłanaŭ Uschodnikaŭ i chadzili z zahonami Karašu, što išli za vojskami i nažyvalisia na ichnym ruchu. Chitraść i kidalnaja zbroja karmili vas na ŭskrainach vialikaha ŭschodniaha vojska." />
+    <string id="taom_cc_taom_youth_khuzait_6_text" text="Vandravali z zahonami Karašu." />
+    <string id="taom_cc_taom_youth_lindon_1_desc" text="Vy słužyli pad ściahami Lindanu, vyvučali konny boj i hracyjoznaje Elfijskaje vajarskaje majsterstva dziela abarony Šerych Havaniaŭ." />
+    <string id="taom_cc_taom_youth_lindon_1_text" text="Vučylisia z Vartaj Mitłandu." />
+    <string id="taom_cc_taom_youth_lindon_2_desc" text="Vy słužyli vartaŭnikami ŭ zalach Kirdana, vučylisia čytać ziamlu i pradbačyć pahrozy, pierš čym jany dasiahnuć Šerych Havaniaŭ." />
+    <string id="taom_cc_taom_youth_lindon_2_text" text="Nieśli vartu ŭ zalach Kirdana." />
+    <string id="taom_cc_taom_youth_lindon_3_desc" text="Vy dałučylisia da vartaŭnikoŭ, što patrulavali daloka za miežami Lindanu, u dzikich Viežavych Uzhorkach i vierchnich dalinach Anduinu, vučylisia vysočvać vorahaŭ i čytać prykmiety ciomnaha ruchu ŭ staražytnym lesie." />
+    <string id="taom_cc_taom_youth_lindon_3_text" text="Vandravali Viežavymi Ŭzhorkami z pamiežnymi vartaŭnikami." />
+    <string id="taom_cc_taom_youth_lindon_4_desc" text="Vy stajali ŭ šerahach vajaroŭ Lindanu, asvojvali kapjo i mieč u dakładnym, śmiarotnym styli Vysokich Elfaŭ." />
+    <string id="taom_cc_taom_youth_lindon_4_text" text="Vyvučali majsterstva Elfijskaj piachoty." />
+    <string id="taom_cc_taom_youth_lindon_5_desc" text="Vy supravadžali znaŭcaŭ padańniaŭ Lindanu ŭ vandroŭkach, vyvučali dyplamatyju, pierakanańnie i majsterstva kiraŭnictva siarod Volnych Narodaŭ." />
+    <string id="taom_cc_taom_youth_lindon_5_text" text="Vandravali sa znaŭcami padańniaŭ." />
+    <string id="taom_cc_taom_youth_lothlorien_1_desc" text="Vy dałučylisia da elitnaj końnicy Łatłoryjenu, jeździli na chutkich koniach praz Załaty Les i vučylisia bicca z hracyjaj Haładrymaŭ." />
+    <string id="taom_cc_taom_youth_lothlorien_1_text" text="Vučylisia z końnicaj Haładrymaŭ." />
+    <string id="taom_cc_taom_youth_lothlorien_2_desc" text="Vy doŭha i nieruchoma nieśli vartu na vysokich placoŭkach siarod halinaŭ małarnaŭ, naciahnuŭšy srebny łuk na parozie schavanych miežaŭ. Ništo nie minała vartaŭnikoŭ Haładrymaŭ niezaŭvažanym, i vy źbiralisia heta zachavać." />
+    <string id="taom_cc_taom_youth_lothlorien_2_text" text="Nieśli vartu na placoŭkach Załatoha Lesu." />
+    <string id="taom_cc_taom_youth_lothlorien_3_desc" text="Vy vučylisia sa słavutymi łučnikami Łatłoryjenu, asvojvali śmiarotna dakładnuju stralbu z placovak siarod małarnavych drevaŭ." />
+    <string id="taom_cc_taom_youth_lothlorien_3_text" text="Dałučylisia da łučnikaŭ Karas Haładonu." />
+    <string id="taom_cc_taom_youth_lothlorien_4_desc" text="Vy stali vartaŭnikami drevaŭ i baranili serca Łatłoryjenu kapjom i miačom pavodle staražytnaj Elfijskaj tradycyi." />
+    <string id="taom_cc_taom_youth_lothlorien_4_text" text="Dałučylisia da vartaŭnikoŭ drevaŭ." />
+    <string id="taom_cc_taom_youth_lothlorien_5_desc" text="Vy vyvučali hłybiejšaje majsterstva Załatoha Lesu ŭ najbližejšych daradcaŭ Haładryel, asvojvali pieśni siły i cichaje pierakanańnie, zdolnaje źmianić volu łordaŭ biez ahaleńnia klinka. Vy vyjšli z darami, jakim ciažka dać imia." />
+    <string id="taom_cc_taom_youth_lothlorien_5_text" text="Chadzili lustranymi ściežkami jak vučni Vaładarki." />
+    <string id="taom_cc_taom_youth_mirkwood_1_desc" text="Vy jeździli praź ciomnyja lasy na chutkich Elfijskich skakunach i vučylisia konnamu boju siarod staražytnych drevaŭ panstva Tranduiła." />
+    <string id="taom_cc_taom_youth_mirkwood_1_text" text="Vučylisia ź Lasnymi Vieršnikami." />
+    <string id="taom_cc_taom_youth_mirkwood_2_desc" text="Vy dałučylisia da vartaŭnikoŭ, što patrulavali palany Zmročnaha Lesu, pilnavali pavukoŭ, Orkaŭ i paŭzučy cień Doł Hułduru." />
+    <string id="taom_cc_taom_youth_mirkwood_2_text" text="Patrulavali ciomnyja palany." />
+    <string id="taom_cc_taom_youth_mirkwood_3_desc" text="Vy zaniali miesca siarod Kapijnickaj Varty Lasnoha Panstva, vučylisia bicca ŭ dyscyplinavanym šychcie pad lasnymi šatami." />
+    <string id="taom_cc_taom_youth_mirkwood_3_text" text="Stajali z Elfijskaj Kapijnickaj Vartaj." />
+    <string id="taom_cc_taom_youth_mirkwood_4_desc" text="Vy byli siarod palaŭničych, jakim daručyli nie puskać vialikich pavukoŭ u serca Lasnoha Panstva. Vy vučylisia stavić siłki i zasady ŭ ciomnych zaraśnikach dy bić nažom i kidalnym klinkom, pierš čym istoty nabliziacca." />
+    <string id="taom_cc_taom_youth_mirkwood_4_text" text="Stavili pastki na pavukoŭ Zmročnaha Lesu." />
+    <string id="taom_cc_taom_youth_mirkwood_5_desc" text="Vas pryniali da pałacu Tranduiła, dzie vy vyvučali dyplamatyju i pieśni Lasnych Elfaŭ u tych, chto śpiavaŭ ad pieršaj epochi zorak. Zala Elfijskaha Karala patrabavała ad jazyka nia mienš, čym ad ruki ź miačom." />
+    <string id="taom_cc_taom_youth_mirkwood_5_text" text="Słužyli ŭ zalach Lasnoha Karala." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_1_desc" text="Vy vučylisia ź vieršnikami na Varhach Imhlistych Horaŭ, asvojvali kiravańnie lutymi źviarami na niebiaśpiečnych pieravałach i ŭdary dzidaj dy kapjom ź ichnych śpinaŭ." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_1_text" text="Jeździli ź vieršnikami na Varhach Imhlistych Horaŭ." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_2_desc" text="Vy słužyli ŭ harnizonie Moryi, baroniačy kuźni i tuneli ad čužyncaŭ łukam i kapjom." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_2_text" text="Achoŭvali hłybinnyja kuźni Moryi." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_3_desc" text="Vy byli siarod biersierkaŭ Imhlistych Horaŭ, vučylisia bicca ź biezrazvažnaj lutaściu i źniščalnaj siłaj." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_3_text" text="Vučylisia ź biersierkami." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_4_desc" text="Vy chadzili niebiaśpiečnymi hornymi ściežkami vakoł Imhlistych Horaŭ, vysočvali vorahaŭ i zabiaśpiečvali biaśpiečny prachod svajmu rodu." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_4_text" text="Vyviedvali hornyja pieravały." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_5_desc" text="Vy vučylisia i maršyravali ź ciažkimi kapijnickimi strojami Imhlistych Horaŭ, asvojvali supraćstajańnie atacy i ŭtrymańnie pazycyi ŭ žorstkich paŭnočnych umovach da prychodu źmieny." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_5_text" text="Trymali stroj u kapijnickich lehijonach Imhlistych Horaŭ." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_6_desc" text="Vy žyli pa-za ładam hornych kłanaŭ i chadzili sa sprytnymi šukalnikami nažyvy, što išli za zahonami i źbirali zdabyču paśla kožnaj sutyčki. Kidalnaja zbroja i chutkija nohi ratavali vas, kali bolš ničoha nie mahło." />
+    <string id="taom_cc_taom_youth_mistymountainorcs_6_text" text="Chadzili z zahonami źbiralnikaŭ zdabyčy na pieravałach." />
+    <string id="taom_cc_taom_youth_mordor_1_desc" text="Vas abrali dla navučańnia z elitnymi Vieršnikami na Varhach Mordaru, dzie vy asvojvali kiravańnie žachlivymi źviarami i siejali strach u sercach vorahaŭ." />
+    <string id="taom_cc_taom_youth_mordor_1_text" text="Vučylisia ź Vieršnikami na Varhach." />
+    <string id="taom_cc_taom_youth_mordor_2_desc" text="Vas pastavili na vartavych viežach i ścienach čornych ćviardyniaŭ Mordaru, dzie vy sačyli za rucham na dalahladzie i kiravali abstrełam usich, chto nabližaŭsia. Post pasavaŭ tym, chto ŭmieŭ i dumać, i stralać." />
+    <string id="taom_cc_taom_youth_mordor_2_text" text="Słužyli na viežach ćviardyniaŭ Mordaru." />
+    <string id="taom_cc_taom_youth_mordor_3_desc" text="Vy dałučylisia da Čornych Vyviednikaŭ, imkliva jeździli praz pustki dziela zboru źviestak i źniasilvali varožyja fłanhi." />
+    <string id="taom_cc_taom_youth_mordor_3_text" text="Jeździli z Čornymi Vyviednikami." />
+    <string id="taom_cc_taom_youth_mordor_4_desc" text="Vy vučylisia ŭ niaŭmolnych strojach piachoty Saŭrona, asvojvali ŭdary plačom, klinkom i siakieraj u šerahach, što ruchalisia, jak adziny braniavany kułak. Słabaść karali, a siłu ŭznaharodžvali žalezam." />
+    <string id="taom_cc_taom_youth_mordor_4_text" text="Maršyravali ŭ Orčych lehijonach Ciomnaha Vaładara." />
+    <string id="taom_cc_taom_youth_mordor_5_desc" text="Vy stali Cieniavymi Zastrelščykami, źniasilvali voraha kidalnaj zbrojaj i chutkimi ŭdarami, pierš čym znoŭ rastać u ciemry." />
+    <string id="taom_cc_taom_youth_mordor_5_text" text="Dałučylisia da Cieniavych Zastrelščykaŭ." />
+    <string id="taom_cc_taom_youth_mordor_6_desc" text="Vy nie byli ni sałdatami, ni rabami i ruchalisia pa zacienienych uskrainach vialikaha vojska Mordaru: krali ŭsio mahčymaje, handlavali źviestkami i vyvučali, jakich aficeraŭ možna padkupić, a jakich lepš abminać. Kiemnaść była adzinaj valutaj, jakoj vy daviarali." />
+    <string id="taom_cc_taom_youth_mordor_6_text" text="Žyli na ŭskrainach Saŭronavaha vojska." />
+    <string id="taom_cc_taom_youth_rivendell_1_desc" text="Vy słužyli pad ściahami Ryviendełu, vyvučali konny boj i hracyjoznaje Elfijskaje vajarskaje majsterstva dziela abarony Apošniaha Ŭtulnaha Domu." />
+    <string id="taom_cc_taom_youth_rivendell_1_text" text="Vučylisia z Vartaj Imładrysu." />
+    <string id="taom_cc_taom_youth_rivendell_2_desc" text="Vy słužyli vartaŭnikami ŭ zalach Ełronda, vučylisia čytać ziamlu i pradbačyć pahrozy, pierš čym jany dasiahnuć schavanaj daliny." />
+    <string id="taom_cc_taom_youth_rivendell_2_text" text="Nieśli vartu ŭ zalach Ełronda." />
+    <string id="taom_cc_taom_youth_rivendell_3_desc" text="Vy dałučylisia da vartaŭnikoŭ, što patrulavali daloka za miežami Ryviendełu, u dzikich Trolskich Hajach i vierchnich dalinach Anduinu, vučylisia vysočvać vorahaŭ i čytać prykmiety ciomnaha ruchu ŭ staražytnym lesie." />
+    <string id="taom_cc_taom_youth_rivendell_3_text" text="Vandravali Trolskimi Hajami z pamiežnymi vartaŭnikami." />
+    <string id="taom_cc_taom_youth_rivendell_4_desc" text="Vy stajali ŭ šerahach vajaroŭ Ryviendełu, asvojvali kapjo i mieč u dakładnym, śmiarotnym styli Vysokich Elfaŭ." />
+    <string id="taom_cc_taom_youth_rivendell_4_text" text="Vyvučali majsterstva Elfijskaj piachoty." />
+    <string id="taom_cc_taom_youth_rivendell_5_desc" text="Vy supravadžali znaŭcaŭ padańniaŭ Ryviendełu ŭ vandroŭkach, vyvučali dyplamatyju, pierakanańnie i majsterstva kiraŭnictva siarod Volnych Narodaŭ." />
+    <string id="taom_cc_taom_youth_rivendell_5_text" text="Vandravali sa znaŭcami padańniaŭ." />
+    <string id="taom_cc_taom_youth_sturgia_1_desc" text="Vy prysiahnuli Karalu Dejłu, słužyli ŭ Karaleŭskaj Varcie i vyvučali vajarskija tradycyi Ludziej Poŭnačy." />
+    <string id="taom_cc_taom_youth_sturgia_1_text" text="Słužyli ŭ Karaleŭskaj Varcie Dejłu." />
+    <string id="taom_cc_taom_youth_sturgia_2_desc" text="U składzie harnizonu vy baranili adbudavanyja bramy Dejłu, vyvučali majsterstva abarony ŭ abłozie ŭ vieteranaŭ, jakija bačyli padzieńnie i adradžeńnie horadu." />
+    <string id="taom_cc_taom_youth_sturgia_2_text" text="Baranili bramy Dejłu." />
+    <string id="taom_cc_taom_youth_sturgia_3_desc" text="Vy vučylisia z pryaziornym apałčeńniem, asvojvali kidalnuju zbroju i mieč dziela abarony sieliščaŭ na handlovym šlachu pamiž Dejłam i poŭdniem. Handal i boj byli adnolkava zvykłymi častkami žyćcia." />
+    <string id="taom_cc_taom_youth_sturgia_3_text" text="Bilisia ŭ apałčeńni bierahoŭ Doŭhaha Voziera." />
+    <string id="taom_cc_taom_youth_sturgia_4_desc" text="Vy chadzili pa ciomnych lasach na ŭschod ad Doŭhaha Voziera, palavali na dzičynu dla kirmašu i pilnavali Orčyja ściežki z horaŭ. Les navučyŭ čytać ziamlu i zaŭsiody trymać ciecivu naciahnutaj." />
+    <string id="taom_cc_taom_youth_sturgia_4_text" text="Vysočvali dzičynu i Orkaŭ u lesie na ŭschod ad Dejłu." />
+    <string id="taom_cc_taom_youth_sturgia_5_desc" text="Vy zaniali miesca ŭ ścianie ščytoŭ Dejłu, vučylisia tryvała stajać ź kapjom i ščytom suprać kožnaha voraha, što pahražaŭ horadu." />
+    <string id="taom_cc_taom_youth_sturgia_5_text" text="Dałučylisia da ściany ščytoŭ." />
+    <string id="taom_cc_taom_youth_sturgia_6_desc" text="Vy chadzili z karavanami pamiž Dejłam, Ereboram i paŭdniovymi haspadarstvami, vyvučali handal, vyžyvańnie ŭ darozie i ŭmieńnie karystacca vypadkam, što rabiła adnych handlaroŭ vielmi paśpiachovymi, a inšych vielmi niaščasnymi." />
+    <string id="taom_cc_taom_youth_sturgia_6_text" text="Vandravali z handlarskimi karavanami Poŭnačy." />
+    <string id="taom_cc_taom_youth_umbar_1_desc" text="Vy dałučylisia da Karsarskaha Fłotu Ŭmbaru, vučylisia bicca na karablach i vieści abardažnyja atrady suprać prybiarežnaj abarony Hondaru." />
+    <string id="taom_cc_taom_youth_umbar_1_text" text="Słužyli ŭ Karsarskim Flocie." />
+    <string id="taom_cc_taom_youth_umbar_2_desc" text="Vy słužyli ŭ partovych harnizonach Umbaru, baranili doki i vyvučali majsterstva bierahavoj abarony." />
+    <string id="taom_cc_taom_youth_umbar_2_text" text="Achoŭvali havani Ŭmbaru." />
+    <string id="taom_cc_taom_youth_umbar_3_desc" text="Vy ŭznačalvali ataku na varožyja prystani, kidali drotyki i prasiakali šlach praz abaroncaŭ, pierš čym adstupić na Čornyja Karabli sa zdabyčaj. Nabiehi byli chutkija i žorstkija, i vy spaznali, što vahańnie kaštuje žyćciaŭ." />
+    <string id="taom_cc_taom_youth_umbar_3_text" text="Rabavali bierahi Hondaru z karsarami." />
+    <string id="taom_cc_taom_youth_umbar_4_desc" text="Vy słužyli na vierchavinie mačty i vyviednych łodkach Karsarskaha fłotu, čytali prylivy i zaŭvažali zdabyču ŭ adkrytym mory, adnačasova vučačysia stralać z chistkaj pałuby. Vašy nazirańni vyznačali, ci adbudziecca nabieh, ci ad jaho admoviacca." />
+    <string id="taom_cc_taom_youth_umbar_4_text" text="Prakładali šlachi pa Zatocy Bełfałas jak Karsarskija vyviedniki." />
+    <string id="taom_cc_taom_youth_umbar_5_desc" text="Vy vučylisia ŭ dyscyplinavanych suchaputnych strojach piachoty Ŭmbaru, utrymlivali bierahavy placdarm ź kapjom i ščytom, pakul zzadu razhružalisia karabli. Aficery Čornych Numienorcaŭ čakali dakładnaści i atrymlivali jaje." />
+    <string id="taom_cc_taom_youth_umbar_5_text" text="Stajali ŭ kapijnickim šychcie Čornych Numienorcaŭ." />
+    <string id="taom_cc_taom_youth_umbar_6_desc" text="Vy vyžyvali na surovych uskrainach partovaha horadu, pieravozili tavary, jakich nielha było deklaravać, i nabyvali ŭmieńni, jakim nie vučyła nivodnaja škoła. U Karsarskim śviecie było miesca dla tych, chto bačyŭ mahčymaści, nie zaŭvažanyja inšymi." />
+    <string id="taom_cc_taom_youth_umbar_6_text" text="Chadzili z razbojnikami Ŭmbarskaha ŭźbiarežža." />
+    <string id="taom_cc_taom_youth_vlandia_1_desc" text="Vy daviali svajo vieršnickaje majsterstva siarod Rochiryma, vučylisia atakavać dzidaj i bicca z kania pavodle tradycyjaŭ Earła Maładoha." />
+    <string id="taom_cc_taom_youth_vlandia_1_text" text="Vučylisia ź Vieršnikami Marki." />
+    <string id="taom_cc_taom_youth_vlandia_2_desc" text="Vy nieśli vartu na bramach i ścienach Edarasu, vyvučali taktyku i dyscyplinu na słužbie Załatoj Zali." />
+    <string id="taom_cc_taom_youth_vlandia_2_text" text="Słužyli ŭ haradzkoj varcie Edarasu." />
+    <string id="taom_cc_taom_youth_vlandia_3_desc" text="Vy dałučylisia da zastrelščykaŭ Zachodniaj Marki, vučylisia bicca kidalnaj zbrojaj i miačom na adkrytych raŭninach." />
+    <string id="taom_cc_taom_youth_vlandia_3_text" text="Dałučylisia da zastrelščykaŭ Zachodniaj Marki." />
+    <string id="taom_cc_taom_youth_vlandia_4_desc" text="Vy jeździli z vyviednikami Ŭołdu, daloka pierasiakali raŭniny, nazirajučy za pahrozami z Uschodu." />
+    <string id="taom_cc_taom_youth_vlandia_4_text" text="Jeździli z vyviednikami Ŭołdu." />
+    <string id="taom_cc_taom_youth_vlandia_5_desc" text="Jak kapijniki Ŭschodniaj Marki vy vučylisia ŭtrymlivać ścianu ščytoŭ suprać varožaj ataki." />
+    <string id="taom_cc_taom_youth_vlandia_5_text" text="Stajali siarod kapijnikaŭ Uschodniaj Marki." />
+    <string id="taom_cc_taom_youth_vlandia_6_desc" text="Vy padarožničali z aboznymi ludźmi zamiest taho, kab adrazu ŭziacca za zbroju, vučylisia vyžyvać u pachodzie i nažyvalisia na chaosie vajny." />
+    <string id="taom_cc_taom_youth_vlandia_6_text" text="Vandravali z aboznymi ludźmi Rochanu." />
+  </strings>
+</base>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--taom_lotr_issue_strings.xml-->
+    <string id="taom_lotr_issue_combat_expl" text="Daj rady našym voraham, i atrymaj ŭznaharodu." />
+    <string id="taom_lotr_issue_combat_soln" text="Ja raźbiarusia ź imi." />
+    <string id="taom_lotr_issue_combat_task_capture" text="Zachapić varožych šlachcičaŭ ({COUNT})" />
+    <string id="taom_lotr_issue_combat_task_defeat" text="Pieramahčy nalotnikaŭ ({COUNT})" />
+    <string id="taom_lotr_issue_combat_task_tourney" text="Pieramahčy na turnirach ({COUNT})" />
+    <string id="taom_lotr_issue_combat_timeout" text="Vy nie paśpieli zładzić z pahrozaj u čas." />
+    <string id="taom_lotr_issue_common_accepted" text="Dastaŭcie {COUNT} {ITEM} u {QUEST_SETTLEMENT}." />
+    <string id="taom_lotr_issue_common_await" text="My čakajem tvajho viartańnia." />
+    <string id="taom_lotr_issue_common_cancel" text="Pahadnieńnie skasavanaje." />
+    <string id="taom_lotr_issue_common_have_you" text="Ty {?PLAYER.GENDER}pryniesła{?}prynios{\?} patrebnaje?" />
+    <string id="taom_lotr_issue_common_not_enough" text="Vam pakul nie chapaje tavaraŭ hetaha." />
+    <string id="taom_lotr_issue_common_offer_accept" text="Dziakuj. Ja nie zabudu hetaj dabryni." />
+    <string id="taom_lotr_issue_common_ready" text="Vy majecie dosyć tavaraŭ, kab vykanać zadańnie. Viarniciesia ŭ {QUEST_SETTLEMENT} i pieradajcie ich." />
+    <string id="taom_lotr_issue_common_task" text="Zbor Tavaraŭ" />
+    <string id="taom_lotr_issue_common_thanks" text="{?PLAYER.GENDER}Dabrasłaŭlonaj budź, padarožnica{?}Dabrasłaŭlonym budź, padarožnik{\?}. Ty nas {?PLAYER.GENDER}uratavała{?}uratavaŭ{\?}." />
+    <string id="taom_lotr_issue_common_timeout" text="Vy nie paśpieli ŭ čas dastavić tavary." />
+    <string id="taom_lotr_issue_common_turnin" text="Tak. Voś jany." />
+    <string id="taom_lotr_issue_common_working" text="Jašče nie — ja pracuju nad hetym." />
+    <string id="taom_lotr_issue_fallback_accept" text="Jak ja mahu dapamahčy?" />
+    <string id="taom_lotr_issue_fallback_brief" text="My cierpim niastaču, {?PLAYER.GENDER}vandroŭnica{?}vandroŭnik{\?}." />
+    <string id="taom_lotr_issue_fallback_desc" text="Miascovamu žycharu patrebnaja dastaŭka tavaraŭ." />
+    <string id="taom_lotr_issue_fallback_expl" text="Dastaŭ  nam {COUNT} {ITEM} i my budziem uratavanyja." />
+    <string id="taom_lotr_issue_fallback_soln" text="Ja pryviazu patrebnaje." />
+    <string id="taom_lotr_issue_fallback_title" text="Prośba ab Dapamozie" />
+    <string id="taom_lotr_issue_pers_accepted" text="Dastaŭcie {COUNT} pałonnych u {QUEST_SETTLEMENT}." />
+    <string id="taom_lotr_issue_pers_expl" text="Pryviadzi mnie {COUNT} pałonnych, i ja dobra zapłaču." />
+    <string id="taom_lotr_issue_pers_have" text="Ty {?PLAYER.GENDER}pryviała{?}pryvioŭ{\?} pałonnych?" />
+    <string id="taom_lotr_issue_pers_not_enough" text="Vam pakul nie chapaje pałonnych." />
+    <string id="taom_lotr_issue_pers_ready" text="Vy majecie dosyć pałonnych. Viartajciesia ŭ {QUEST_SETTLEMENT} i pieradajcie ich." />
+    <string id="taom_lotr_issue_pers_soln" text="Ja pryviadu tabie pałonnych." />
+    <string id="taom_lotr_issue_pers_task" text="Zachop Pałonnych" />
+    <string id="taom_lotr_issue_pers_thanks" text="Jany całkam padyduć. Dziakuj." />
+    <string id="taom_lotr_issue_pers_timeout" text="Vy nie paśpieli dastavić pałonnych u čas." />
+    <string id="taom_lotr_issue_pers_turnin" text="Tak. Voś jany." />
+  </strings>
+</base>

@@ -1,0 +1,1250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <string id="0cZmKO76" text="Horad, viadomy ciapier jak Čaras, pavodle padańnia byŭ pieršaj Kalradyjskaj kalonijaj na bierahach novaha kantynentu. U časy roskvitu Imperyi stalicu pieranieśli na poŭnač, u Paravinaŭs, ale Čarasieja zastałasia važnym centram marapłaŭstva j handlu. Imperskija arystakraty budavali letnija rezydencyi na ciopłych bierahach bližejšaj zatoki j katalisia na špacyrnych łodkach pamiž jaje vyspami. Z prychodam Vlandyjcaŭ Čaras trapiŭ u ruki biaźlitasnaha Domu dej Kortajn. Ciapier jahonyja bahaćci słužać ambitnym planam hetaha rodu." />
+    <string id="1ImuW3My" text="Kujaz niekali byŭ handlovaj respublikaj, jakaja kantralavała handal pamiž zachodnim akijanam i Pierasičnym Moram. Tut havaryli na Kanijskaj movie, rodnasnaj Nachasavijskaj; ciapier jana amal źnikła. Imperskaje panavańnie pastupova pryviało miascovy handal da zaniapadu, a ŭładu zachapili najmity z Nachasy. Čas ad času horad padparadkoŭvaŭsia Imperyi. Siońnia heta kaštoŭnaje ŭładańnie Banu Chulan, adnaho z najmacniejšych kłanaŭ Aserajskaha Sułtanatu." />
+    <string id="4ENGzVaC" text="Padańnie pra Sarpiju z Oniry — adna z epičnych paemaŭ uschodniaha pamiežža. Jak i mnohija inšyja, jano, vidać, mieła apraŭdać Imperskija zavajovy. Sarpiju, dačku senatara, vykraŭ Pałajski pravadyr i pryvioz u svaju tutejšuju cytadel. Kali praz hady Imperskija vojski pryjšli jaje vyzvalać, jana prasiła ich adstupić dziela svajho małoha syna. Jaje hrozny muž pahražaŭ skinuć chłopčyka z muroŭ, kab toj nia trapiŭ u pałon i nia byŭ vychavany narodam svajoj maci. Pavodle padańnia, lehijony adstupili. Ale chłopčyk vyras, staŭ vajarom, dałučyŭsia da Imperyi j zabiŭ baćku. Ciapier Onira — centar hadoŭli koniej na ŭschodnich raŭninach." />
+    <string id="4UNOQQRa" text="Horad, jaki Chuzaity nazyvajuć Akkałatam, abo Biełaj Ćviardyniaj, zbudavaŭ hrozny padyšach Choštar padčas adnoj sa svaich sprobaŭ zavajavać Deŭsah. Dziesiacihodździami na viaršyni cytadeli hareła śviatoje połymia — znak jahonaj ułady nad tutejšymi plamionami. Ale haspadarstva padyšacha, jak i Imperyja, musiła pierajści da abarony j adstupić na ŭschod. Ciapier zamiest połymia nad cytadellu łunajuć chanskija ściahi z konskimi chvastami." />
+    <string id="66Mzk0NZ" text="Zaraśnik" />
+    <string id="79R6gi4l" text="Halend uzvyšajecca nad Biskanskim uźbiarežžam, jakoje niaspynna bjuć chvali. Siudy zvoziać ułoŭ advažnych Biskanskich rybakoŭ, što vychodziać daloka ŭ zachodni akijan, i aviečuju voŭnu ź zialonych, achutanych tumanam uzhorkaŭ. Ciapierašniaja dynastyja Vlandyjskich karaloŭ pachodzić ad kłanaŭ, jakija pasialilisia tut padčas uvarvańnia Osryka Žaleznaj Ruki." />
+    <string id="8dDNWHR4" text="Prystanak" />
+    <string id="=Settlements.Settlement.text.town_EW1" text="Minas Tyryt, abo Vieža Varty, — stalica Hondara j jahony najmahutniejšy horad-ćviardynia. Jahonyja siem jarusaŭ kołami ŭzdymajucca pa Ŭzhorku Varty la ŭschodniaha kraju Biełych Horaŭ. Za horadam vysicca hara Mindaluin. U Biełym Horadzie znachodziacca Cytadel ź Viežaj Ektelijona j Dvor Fantana ź Biełym Drevam. Tut mieścicca rezydencyja namieśnikaŭ Hondara, a paźniej — karala Elesara. Horad atačajuć uradlivyja Pielenorskija Pali, abniesienyja vialikim abarončym muram Ramas Echar." />
+    <string id="=Settlements.Settlement.text.town_EW2" text="Zachodniaja častka ruinaŭ staražytnaj stalicy Hondara, na bierazie Anduinu z boku Anaryjenu. Paśla Vialikaj Pošaści horad amal całkam apuścieŭ, ale Hondarskija vojski j dalej utrymlivajuć jaho jak pieradavy rubiež abarony. Ad zachodniaha kraju razburanaha mosta nasypnaja daroha viadzie da Minas Tyrytu. Siarod ruinaŭ staić harnizon rejndžaraŭ, jaki nie daje Mordaru skarystacca pierapravaj. Usio tut nahadvaje pra byłuju vielič horadu, jaki bolš za tysiaču hadoŭ byŭ najbujniejšym u Hondary." />
+    <string id="=Settlements.Settlement.text.town_EW3" text="Uschodniaja častka ruinaŭ staražytnaj stalicy Hondara, na procilehłym ad Zachodniaha Ashilijatu bierazie Anduinu. Ciapier heta złaviesnaje pole boju, za jakoje zmahajucca Hondarskija rejndžary j vojski Mordara. Ad razburanaj uschodniaj pałovy vialikaha mosta šlach viadzie da abvalenych budynkaŭ i zatoplenych vulic. Siarod pavalenych viežaŭ chavajucca Orki. Pieraprava maje vialikaje stratehičnaje značeńnie: ad jaje zaležyć dostup da Itylijenu j darohi na Minas Morhuł." />
+    <string id="=Settlements.Settlement.text.town_EW4" text="Piełarhir staić la vuścia raki Siryt u Vialikuju Raku Anduin, u sercy Lebieninu. Horad zajmaje abodva bierahi Sirytu dzie jon upadaje ŭ Anduin, prykładna za 100 milaŭ uvierch pa race ad Vuściaŭ Anduinu (Etyr Anduin), dzie Vialikaja Raka ŭpadaje ŭ zatoku Bełfałas, i pryblizna za 126 milaŭ uniz pa race ad ruinaŭ Ashilijatu i podstupaŭ da Minas Tyrytu. Takoje raźmiaščeńnie robić Piełarhir nadzvyčaj važnym dla abarony j handlu. Anduin tut šyroki, hłyboki j spakojny. Heta dazvalaje prymać vialikija karabli j budavać vialiki port. Horad złučaje ŭnutranyja ziemli Hondara z moram: tut pierahružajuć tavary ź Minas Tyrytu, Łasarnachu j paŭnočnych pravincyjaŭ, a taksama z prybiarežnych ziemlaŭ i dalokich partoŭ. Piełarhir taksama achoŭvaje vodny šlach u serca Hondara. Varožy fłot, jaki ruchajecca ŭvierch pa Anduinie da Minas Tyrytu, musić abo prabicca praź Piełarhirskija vody, abo šukać abychod. Kali Piełarhir zasnavali ŭ Druhuju Epochu, jon stajaŭ usiaho za niekalki milaŭ ad bierahu zatoki Bełfałas. Adnak paśla katastrafičnaj Zahibieli Numienoru, jakaja źmianiła abrysy śvietu, uźbiarežža daloka adsunułasia na zachad i poŭdzień. Piełarhir apynuŭsia ŭ hłybini macieryka, la pačatku šyrokaj delty Anduinu. Heta navat zrabiła horad biaśpiečniejšym. Karsary ŭžo nie mahli napaści prosta z mora: im davodziłasia prabiracca niebiaśpiečnymi pratokami Etyr Anduinu ci płyści daloka ŭvierch pa race. Abaroncy atrymlivali čas padrychtavacca j sustreć napad." />
+    <string id="=Settlements.Settlement.text.town_EW5" text="Doł Amrat — horad-ćviardynia na vysokim mysie, jaki vystupaje na zachad u zatoku Bełfałas i panuje nad paŭdniovym uźbiarežžam Hondara. Horad staić z paŭdniovaha boku nievialikaj zatoki, viadomaj jak Havań Kobas, dzie raka Rynhło ŭpadaje ŭ mora. Raźmiaščeńnie na paŭvyśpie daje Doł Amratu naturalnyja abarončyja pieravahi: vysokija skały baroniać podstupy z mora, a mahutnyja mury — z sušy. Z vysokaj Marskoj Viežy dazorcy mohuć ahladać šyrokija marskija abšary i zaŭvažać karabli, što nabližajucca, — jak mirnyja handlovyja sudny, tak i varožyja Karsarskija karabli. Nazva zachoŭvaje pamiać pra trahičnaje kachańnie ź dalokaha minułaha. U 1981 hodzie Treciaj Epochi Amrat, apošni karol Łoryjenu, pryjšoŭ u Edełand, Elfijskuju havań za piaćdziasiat milaŭ na poŭnač, kab znajści karabiel i adpłyć u Aman razam z kachanaj Nimradel. Jana ŭciakła z Łoryjenu, achoplenaha ciemraj paśla abudžeńnia Bałraha ŭ Moryi, a Amrat abiacaŭ pajści za joju na Zachad. Ale Nimradel zabłukała ŭ Biełych Horach i nie dajšła da ŭźbiarežža. Amrat čakaŭ na apošnim karabli z Edełandu. Kali vialiki vosieński štorm vynies sudna ŭ mora, jon kinuŭsia za bort, adčajna sprabujučy dapłyści da bierahu j znajści jaje. Jon patanuŭ u chałodnych vodach zatoki, a Nimradel tak i nie znajšli. Paśla hetaha ŭzhorak z kniaskaj ćviardyniaj nazvali Doł Amratam — u pamiać pra apošnija imhnieńni zahinułaha Elfijskaha karala. Hetkaja nazva nahadvaje: navat nieśmiarotnych mohuć zahubić hora j biaźlitasnaja moc mora. Samo kniastva maje niekalki nazvaŭ. Aficyjna vołaść zaviecca Bełfałasam, abo Dor-en-Erniłam. Jana maje admysłovy status spadčynnaha kniastva ŭ składzie Hondara. Na Ahulnaj Movie hety kraj časam zavuć Doŭhim Bieraham, choć dakładniej hetaja nazva aznačaje Anfałas na zachadzie." />
+    <string id="=Settlements.Settlement.text.town_EW6" text="Łond Kiryjon staić u vuści mahutnaj raki Łaharduin, dzie jana ŭpadaje ŭ zatoku Bełfałas, i panuje nad centralnym uźbiarežžam Anfałasu — Doŭhaha Ŭźbiarežža, jakoje na Ahulnaj Movie taksama zavuć Doŭhim Bieraham. Heta najstarejšaje Numienorskaje sielišča va ŭsim Hondary. Jano paŭstała raniej navat za Piełarhir i Minas Anar. Jaho zasnavali pieršyja Numienorskija marapłaŭcy, jakija adkryli zatoku Bełfałas u Druhuju Epochu. Staražytnyja maraki nazvali sielišča Kirjałonde; heta było pieršaje stałaje sielišča Numienoru ŭ hetym krai macierykovaha Mižziemja. Za tysiačahodździ kveńja vyjšła sa štodzionnaha ŭžytku, a sindaryn staŭ hałoŭnaj Elfijskaj movaj Hondara. Staraja nazva zabyłasia, i horad pačali nazyvać Łond Kiryjonam. Ciapierašniaja nazva ŭšanoŭvaje Kiryjona, dvanaccataha namieśnika, jaki kiravaŭ Hondaram (2489–2567 hady Treciaj Epochi), jaki zaklučyŭ lehiendarny chaŭrus z Eateadam. Dziakujučy hetamu chaŭrusu byŭ zasnavany Rochan. Zrešty, histaryčnyja zapisy nie dajuć peŭnaha adkazu, ci pierajmienavali horad jašče pry jahonym žyćci, ci paśmiertna, kab ušanavać jahonyja ŭčynki. Ad havani horad uzdymajecca terasami pa skalistych schiłach, charakternych dla hetaha ŭźbiarežža. Mahutnyja padpornyja mury j kamiennyja padmurki vierchnich jarusaŭ śviedčać pra majsterstva Numienorskich budaŭnikoŭ, jakija pracavali tut bolš za čatyry tysiačy hadoŭ tamu. Zabudova ŭ niekalki jarusaŭ dapamahaje baranić horad i zachoŭvać dostup da havani ŭnizie, ad jakoj zaležyć jahonaje žyćcio. Umieła ŭładkavanyja padjomnyja mechanizmy złučajuć vierchnija, siarednija i nižnija kvartały." />
+    <string id="=Settlements.Settlement.text.town_EW7" text="Arnach zdaŭna słužyć rezydencyjaj i ćviardyniaj pana Forłanha. Zrešty, hetaha poŭnaha ciełam pana jašče ciaśniej źviazvaje ź Imłat Melui šlub z pani Vańjałas. Heta centar kiravańnia j abarony Łasarnachu, dzie źbirajuć padatki, čyniać sud i sklikajuć vojska vołaści. Sielišča atrymała nazvu ad staražytnaha haspadarstva Arnach, jakoje panavała ŭ hetych dalinach jašče da prychodu Numienorcaŭ. Nazva zachoŭvaje pamiać pra narody, što žyli tut za tysiačahodździ da zasnavańnia Hondara. Ślady daŭniny vidać i ŭ zabudovie: kryvyja vulicy paŭtarajuć staražytnyja ściežki, a nie padparadkoŭvajucca strohamu planu, jak u Numienorskich haradach. U padmurkach zachavałasia staraja kamiennaja muroŭka, pra pachodžańnie jakoj užo nichto nie pamiataje." />
+    <string id="=Settlements.Settlement.text.town_EW8" text="Ost Arndyr — hałoŭnaja ćviardynia j rezydencyja ŭładara Pinat Hielinu, uradlivaha kraju zialonych uzhorkaŭ na poŭdni Hondara. Horad słužyć stalicaj hetaha važnaha ziemlarobčaha kraju, jaki zabiaśpiečvaje haspadarstva zbožžam." />
+    <string id="=Settlements.Settlement.text.town_EW9" text="Kalembeł — hałoŭny horad Łamedonu. Jon staić na nievialikim, ale dobra prykmietnym uzhorku nad brodami raki Kirył u paŭnočnym Hondary. Praz horad prachodzić staražytnaja daroha z Erechu ŭ dalinie Mortandu da vialikaha portu Piełarhiru. Kalembeł baronić račnuju pierapravu j złučaje hornyja ŭnutranyja ziemli z uradlivymi nizinami paŭdniovaha Hondara. Brody Kiryłu — adny ź niamnohich nadziejnych pierapravaŭ u krai. Tamu toj, chto vałodaŭ Kalembełam, zdaŭna kantralavaŭ i šlachi praz zachodni Łamedon. Horad uzdymajecca terasami pa schile, a na viaršyni vysicca vialiki zamak Anhbara, vaładara Łamedonu. Adsiul dazorcy bačać na mili ŭ abodva baki darohu j račnyja daliny, pa jakich ź Biełych Horaŭ na poŭnačy ściakajuć prytoki. Vysokaje raźmiaščeńnie dapamahaje baranić horad. Ale Kalembeł zdaŭna byŭ najpierš centram kiravańnia krajem: jahonaja moc trymajecca na viernaści ludziej Łamedonu, a nie na nieprystupnaści muroŭ." />
+    <string id="Dxnj5JQE" text="Artanhard staić u zasušlivym centry płato Deŭsah, jakoje bolšuju častku hodu suchoje, ale ŭviesnu daje bahatyja pašy. Zasnavany Daršyjskamoŭnymi handlarami, jon razbahacieŭ na kupli koniej, aviečak i bujnoj rahataj žyvioły ŭ navakolnych pastuchoŭskich vioskach. Vialikija statki hnali na zachad, na Imperskija rynki, pad achovaj ad stepavych nalotnikaŭ. Adnak ni mury, ni vojski najmitaŭ nia zdoleli strymać chana Urchuna. Za advahu jon pieradaŭ horad Chierhickamu kłanu." />
+    <string id="E3rYg96K" text="Heta miesca dla sychodu na spakoj." />
+    <string id="EJZLzhJk" text="Sanieopa staić na nievysokim pieravale, što viadzie z daliny Nevisu na poŭnačy da voziera Aftys. Staražytnyja Pałajskija narody hetaha kraju, jak i Batanijcy, ličyli aziory śviatymi miaścinami, a Aftys asabliva słaviŭsia jak brama ŭ inšy śviet. Šum i mituśnia Sanieopy, adnaho z hałoŭnych handlovych centraŭ unutranaj Kalradyi, rezka kantrastujuć ź ciomnymi cichimi vodami ŭnizie." />
+    <string id="F5HlQdgf" text="Ciał staić u zachodnich pieradhorjach Iltanu, na ŭschodnich miežach Sturhijskich ziemlaŭ. Kraj zdaŭna zastavaŭsia ŭbaku ad baraćby za ŭładu ŭ inšych Sturhijskich kniastvach. Jahonyja ludzi viadomyja jak vandroŭniki, handlary, koniehadoŭcy i łoŭčyja pušnych źviaroŭ. Miascovaja arystakratyja časam abmieńvałasia kniazioŭnami sa stepavymi plamionami na ŭschodzie, kab zamacavać pieramirje ci handlovuju damovu, i z honaram uklučaje ŭ śpis prodkaŭ imiony niekalkich vialikich chanaŭ." />
+    <string id="GChIoZdd" text="Askar panuje nad siarednim ciačeńniem Damaru, jaki vichlaje pamiž abryvami ŭstupu Džardžara. Kraj husta zasieleny ŭžo tysiačy hadoŭ, ale raka niespakojnaja: kožnyja niekalki stahodździaŭ jana vychodzić ź bierahoŭ i źmiataje ŭsio na svaim šlachu. Ciapierašni centar kraju paŭstaŭ z Imperskaha lahieru, zakładzienaha niekalki stahodździaŭ tamu, kali lehijony zajšli ŭ Nachasu dalej, čym kali-niebudź. Paśla ichnaha adychodu lahier zaniali Aserajskija plamiony." />
+    <string id="IIMWPVhU" text="Kažuć, horad Chubiar u hłybini macieryka paŭstaŭ na ruinach raskošnaj palaŭničaj rezydencyi raspusnaha j žorstkaha karala Turana. Patryjarch Asera zabiŭ jaho, pomściačy za zaniavoleńnie svajoj siamji. Mahčyma, pamiać pra heta tłumačyć surovyja noravy vajaŭničaha kłanu Banu Kiłd, jaki ciapier vałodaje zamkam i nie tryvaje nijakaj lehkadumnaści. Adnak vodar jaźminu ŭ načnym vietry ŭsio ž abudžaje spakusu. Mienavita tut zahinuŭ hieroj Nimr: jaho zaśpieli ŭ pakoi dziaŭčyny z Banu Kiłd i paviesili ŭ kletcy na kirmašy, dzie jon zastavaŭsia da samaj śmierci." />
+    <string id="J4bgNT0r" text="Kažuć, lehiendarnaja karaleva Ešora pakarała džynaŭ, što turbavali jaje narod: zamknuła ich u adnoj ź piačoraŭ nad Kasiraj i vysiekła ŭ skale mistyčnuju vaśmikancovuju zorku, kab zapiačatać viaźnicu. Jana prysudziła im ciahać vadu ź ziamnych hłybiniaŭ, siłkujučy krynicy, što bjuć sa skałaŭ i stahodździami arašajuć finikavyja sady Kasiry i navakolnych viosak." />
+    <string id="LWHIVshb" text="Vysieka" />
+    <string id="NFIYqaab" text="Ijakis staić u ciaśninie ŭstupu Džardžara. Tut možna źbirać vadu mocnych, ale karotkich pustelnych daždžoŭ i palivać joju pali. Niekalki pakaleńniaŭ tamu heta byŭ samakiravany farpost Imperyi pad nazvaj Jašyjos, dzie panavaŭ kłan Karasijos. Adnak piaćdziasiat hadoŭ tamu hety rod zrazumieŭ, što Imperskamu panavańniu na poŭdni prychodzić kaniec, i pačaŭ radnicca praz šluby z plamionami Nachasy. Ciapier jaho viedajuć jak Karaz, i jon zajmaje miesca ŭ radach sułtanatu naroŭni ź inšymi Aserajskimi rodami." />
+    <string id="Nx0qK2g6" text="Paravinaŭs byŭ druhoj bujnoj kalonijaj, zasnavanaj Kalradyjosam Vialikim, i nieŭzabavie staŭ stalicaj Kalradyjcaŭ zamiest Čarasiei. Z časam centar ułady Imperyi pieramiaściŭsia na ŭschod, ale Paravinaŭs zastaŭsia hałoŭnym ekanamičnym centram Zachadu. Padčas uvarvańnia Vlandyjec Osryk Žaleznaja Ruka zrazumieŭ, što značna vyhadniej kiravać adsiul, čym prosta razrabavać horad, i damoviŭsia ź miascovymi senatarami pra jahonuju zdaču. Horad pierajšoŭ da małodšaj haliny Osrykavaha rodu, kłanu dej Cyhr, i ciapier viadomy jak Praviend." />
+    <string id="R6YJsK89" text="Džakułan staić u ciopłaj paŭdniovaj častcy Biskanskaha ŭźbiarežža, siarod pakatych uzhorkaŭ, viadomych aliŭkavymi drevami. Niekali tut lubili adpačyvać Imperskija arystakraty, jakija palavali na dzikoŭ u dubovych lasach. Niezaležnyja ziemlaroby hetaha kraju słaviacca valnadumstvam. Braterstva Lesu — tolki apošni z šerahu paŭstanckich ruchaŭ, što ŭźnikali tut. Časam ich padtrymlivajuć arystakraty, jakija spadziajucca z dapamohaj paŭstancaŭ asłabić varožyja Vlandyjskija damy." />
+    <string id="RL2vacqv" text="Fikaon staić la pačatku daliny Secisu, adnaho z hałoŭnych zbožžavych krajoŭ centralnaj Imperyi. Niekali heta byŭ najbujniejšy z Pałajskich haradoŭ. Jahonyja vaładary ŭznačalvali chaŭrus plamionaŭ, što zmahaŭsia z Imperskim nastupam, ale, kali pieramoha Imperyi stała niepaźbiežnaj, zaklučyli mir. Ciapier miascovyja žychary całkam pieraniali Kalradyjskuju kulturu. Ich ličać surjoznymi, pavažnymi j dziełavitymi ludźmi — nadziejnymi, choć i krychu pazbaŭlenymi pačućcia humaru." />
+    <string id="Rr1cy5Sk" text="Nabiarežnaja" />
+    <string id="Settlements.Settlement.name.castle_A1" text="Nahachedy" />
+    <string id="Settlements.Settlement.name.castle_A11" text="Dan Šatahan" />
+    <string id="Settlements.Settlement.name.castle_A12" text="Chacała" />
+    <string id="Settlements.Settlement.name.castle_A13" text="Badrasah" />
+    <string id="Settlements.Settlement.name.castle_A14" text="Kana" />
+    <string id="Settlements.Settlement.name.castle_A15" text="Ładžor" />
+    <string id="Settlements.Settlement.name.castle_A16" text="Hatur" />
+    <string id="Settlements.Settlement.name.castle_A17" text="Sachazaj" />
+    <string id="Settlements.Settlement.name.castle_A18" text="Kałmachiła" />
+    <string id="Settlements.Settlement.name.castle_A19" text="Chab Kitaks" />
+    <string id="Settlements.Settlement.name.castle_A2" text="Kes Šaduł" />
+    <string id="Settlements.Settlement.name.castle_A3" text="Kadar Karaba" />
+    <string id="Settlements.Settlement.name.castle_A4" text="Janu" />
+    <string id="Settlements.Settlement.name.castle_A5" text="Pazachera" />
+    <string id="Settlements.Settlement.name.castle_A6" text="Suł Madaš" />
+    <string id="Settlements.Settlement.name.castle_A7" text="Charmaka" />
+    <string id="Settlements.Settlement.name.castle_A8" text="Sar Marsah" />
+    <string id="Settlements.Settlement.name.castle_A9" text="Chab Antaks" />
+    <string id="Settlements.Settlement.name.castle_DG1" text="Amon Anhiened" />
+    <string id="Settlements.Settlement.name.castle_DG2" text="Maŭfułuh" />
+    <string id="Settlements.Settlement.name.castle_DG3" text="Burzkała" />
+    <string id="Settlements.Settlement.name.castle_DG4" text="Danenhłor" />
+    <string id="Settlements.Settlement.name.castle_DG5" text="Ašurz" />
+    <string id="Settlements.Settlement.name.castle_E1" text="Žaleznaja Ciaśnina" />
+    <string id="Settlements.Settlement.name.castle_E2" text="Fłohalit" />
+    <string id="Settlements.Settlement.name.castle_E3" text="Anatrad" />
+    <string id="Settlements.Settlement.name.castle_E4" text="Buzra-Sałan" />
+    <string id="Settlements.Settlement.name.castle_E5" text="Mesem-Harak" />
+    <string id="Settlements.Settlement.name.castle_E6" text="Hrymkłud" />
+    <string id="Settlements.Settlement.name.castle_E7" text="Zuł-Mazał" />
+    <string id="Settlements.Settlement.name.castle_E8" text="Frostcheł" />
+    <string id="Settlements.Settlement.name.castle_E9" text="Berhfast" />
+    <string id="Settlements.Settlement.name.castle_EN3" text="Tur Morva" />
+    <string id="Settlements.Settlement.name.castle_EN4" text="Łanuch" />
+    <string id="Settlements.Settlement.name.castle_EN5" text="Mietedras" />
+    <string id="Settlements.Settlement.name.castle_EN6" text="Barnavan" />
+    <string id="Settlements.Settlement.name.castle_EN7" text="Trorava Łahčyna" />
+    <string id="Settlements.Settlement.name.castle_EN8" text="Duvadajad" />
+    <string id="Settlements.Settlement.name.castle_ES1" text="Moranan" />
+    <string id="Settlements.Settlement.name.castle_ES2" text="Karach Anhren" />
+    <string id="Settlements.Settlement.name.castle_ES3" text="Kiryt Unhał" />
+    <string id="Settlements.Settlement.name.castle_ES4" text="Mornaŭr" />
+    <string id="Settlements.Settlement.name.castle_ES5" text="Barad Nurn" />
+    <string id="Settlements.Settlement.name.castle_ES6" text="Kiryt Narhił" />
+    <string id="Settlements.Settlement.name.castle_ES7" text="Barad Hvat" />
+    <string id="Settlements.Settlement.name.castle_ES8" text="Łuhłurah" />
+    <string id="Settlements.Settlement.name.castle_EW1" text="Charłand" />
+    <string id="Settlements.Settlement.name.castle_EW10" text="Mietrast" />
+    <string id="Settlements.Settlement.name.castle_EW11" text="Barad Charn" />
+    <string id="Settlements.Settlement.name.castle_EW12" text="Linchir" />
+    <string id="Settlements.Settlement.name.castle_EW13" text="Mierecharn" />
+    <string id="Settlements.Settlement.name.castle_EW14" text="Tumładen" />
+    <string id="Settlements.Settlement.name.castle_EW15" text="Amanost" />
+    <string id="Settlements.Settlement.name.castle_EW16" text="Eretyr" />
+    <string id="Settlements.Settlement.name.castle_EW2" text="Hłanchir" />
+    <string id="Settlements.Settlement.name.castle_EW3" text="Edełand" />
+    <string id="Settlements.Settlement.name.castle_EW4" text="Kair Andras" />
+    <string id="Settlements.Settlement.name.castle_EW5" text="Min-Ryman" />
+    <string id="Settlements.Settlement.name.castle_EW6" text="Morład" />
+    <string id="Settlements.Settlement.name.castle_EW7" text="Bar-en-Sirył" />
+    <string id="Settlements.Settlement.name.castle_EW8" text="Chjarpende" />
+    <string id="Settlements.Settlement.name.castle_EW9" text="Karas Tołfałas" />
+    <string id="Settlements.Settlement.name.castle_FH1" text="Archadazar" />
+    <string id="Settlements.Settlement.name.castle_FH2" text="Erakundo" />
+    <string id="Settlements.Settlement.name.castle_FH3" text="Hebarakor" />
+    <string id="Settlements.Settlement.name.castle_FH4" text="Šałachin" />
+    <string id="Settlements.Settlement.name.castle_FH5" text="Kot Raŭ" />
+    <string id="Settlements.Settlement.name.castle_FH6" text="Anabocha" />
+    <string id="Settlements.Settlement.name.castle_FH7" text="Tarydym" />
+    <string id="Settlements.Settlement.name.castle_FH8" text="Urutuš" />
+    <string id="Settlements.Settlement.name.castle_FH9" text="Zachur" />
+    <string id="Settlements.Settlement.name.castle_G1" text="Bahburz" />
+    <string id="Settlements.Settlement.name.castle_G2" text="Duhłaršun" />
+    <string id="Settlements.Settlement.name.castle_G3" text="Mazahłod" />
+    <string id="Settlements.Settlement.name.castle_G4" text="Framsburh" />
+    <string id="Settlements.Settlement.name.castle_G5" text="Šurdmuł" />
+    <string id="Settlements.Settlement.name.castle_GBC1" text="Kratoł" />
+    <string id="Settlements.Settlement.name.castle_GBC2" text="Horhrym" />
+    <string id="Settlements.Settlement.name.castle_GBC3" text="Skarnak" />
+    <string id="Settlements.Settlement.name.castle_GBC4" text="Bołhkrah" />
+    <string id="Settlements.Settlement.name.castle_I1" text="Nan Anhranost" />
+    <string id="Settlements.Settlement.name.castle_I2" text="Fortbrond" />
+    <string id="Settlements.Settlement.name.castle_K1" text="Siransira" />
+    <string id="Settlements.Settlement.name.castle_K2" text="Varnach" />
+    <string id="Settlements.Settlement.name.castle_K3" text="Ovatykor" />
+    <string id="Settlements.Settlement.name.castle_K4" text="Kruk Ažana" />
+    <string id="Settlements.Settlement.name.castle_K5" text="Dahmatar" />
+    <string id="Settlements.Settlement.name.castle_K6" text="Chondur" />
+    <string id="Settlements.Settlement.name.castle_K7" text="Kłahuł" />
+    <string id="Settlements.Settlement.name.castle_L1" text="Kieryn Amrat" />
+    <string id="Settlements.Settlement.name.castle_L2" text="Tałas Duiran" />
+    <string id="Settlements.Settlement.name.castle_L3" text="Toł Kałan" />
+    <string id="Settlements.Settlement.name.castle_M1" text="Hład Taŭ" />
+    <string id="Settlements.Settlement.name.castle_M2" text="Hvihar" />
+    <string id="Settlements.Settlement.name.castle_M3" text="Torech Emel" />
+    <string id="Settlements.Settlement.name.castle_M4" text="Łashałor" />
+    <string id="Settlements.Settlement.name.castle_M5" text="Imnahat" />
+    <string id="Settlements.Settlement.name.castle_MM1" text="Karadras" />
+    <string id="Settlements.Settlement.name.castle_MM2" text="Kielebdył" />
+    <string id="Settlements.Settlement.name.castle_MM3" text="Fanuidał" />
+    <string id="Settlements.Settlement.name.castle_MM4" text="Brama Čyrvonaha Rohu" />
+    <string id="Settlements.Settlement.name.castle_MM5" text="Mietedras" />
+    <string id="Settlements.Settlement.name.castle_MM6" text="Brama Cholinu" />
+    <string id="Settlements.Settlement.name.castle_MM7" text="Siranan" />
+    <string id="Settlements.Settlement.name.castle_R2" text="Chitaehryst" />
+    <string id="Settlements.Settlement.name.castle_R3" text="Nan Tornaet" />
+    <string id="Settlements.Settlement.name.castle_R4" text="Baracharn" />
+    <string id="Settlements.Settlement.name.castle_R5" text="Fenas Drunin" />
+    <string id="Settlements.Settlement.name.castle_RU1" text="Mardun" />
+    <string id="Settlements.Settlement.name.castle_RU10" text="Nirach" />
+    <string id="Settlements.Settlement.name.castle_RU11" text="Ułbarat" />
+    <string id="Settlements.Settlement.name.castle_RU12" text="Čeja" />
+    <string id="Settlements.Settlement.name.castle_RU2" text="Tarłat Arłan" />
+    <string id="Settlements.Settlement.name.castle_RU3" text="Chusar" />
+    <string id="Settlements.Settlement.name.castle_RU4" text="Samarnuł" />
+    <string id="Settlements.Settlement.name.castle_RU5" text="Ułatar" />
+    <string id="Settlements.Settlement.name.castle_RU6" text="Ruartar" />
+    <string id="Settlements.Settlement.name.castle_RU7" text="Torkain" />
+    <string id="Settlements.Settlement.name.castle_RU8" text="Karašun" />
+    <string id="Settlements.Settlement.name.castle_RU9" text="Karndur" />
+    <string id="Settlements.Settlement.name.castle_S1" text="Ŭestoft" />
+    <string id="Settlements.Settlement.name.castle_S2" text="Hartnes" />
+    <string id="Settlements.Settlement.name.castle_S3" text="Brydžtorp" />
+    <string id="Settlements.Settlement.name.castle_S4" text="Tam Aełdyr" />
+    <string id="Settlements.Settlement.name.castle_S5" text="Torndał" />
+    <string id="Settlements.Settlement.name.castle_S6" text="Taihbarn" />
+    <string id="Settlements.Settlement.name.castle_S7" text="Jołdbryn" />
+    <string id="Settlements.Settlement.name.castle_U1" text="Bedž Maha" />
+    <string id="Settlements.Settlement.name.castle_U2" text="Azrufar" />
+    <string id="Settlements.Settlement.name.castle_U3" text="Bełuzir" />
+    <string id="Settlements.Settlement.name.castle_U4" text="Zimrator" />
+    <string id="Settlements.Settlement.name.castle_U5" text="Zamarzir" />
+    <string id="Settlements.Settlement.name.castle_U6" text="Chatab" />
+    <string id="Settlements.Settlement.name.castle_U7" text="Chutra" />
+    <string id="Settlements.Settlement.name.castle_U8" text="Rachaks" />
+    <string id="Settlements.Settlement.name.castle_V1" text="Marton" />
+    <string id="Settlements.Settlement.name.castle_V2" text="Kliŭjinh" />
+    <string id="Settlements.Settlement.name.castle_V3" text="Fenmarč" />
+    <string id="Settlements.Settlement.name.castle_V4" text="Starkmor" />
+    <string id="Settlements.Settlement.name.castle_V5" text="Chiłtbołt" />
+    <string id="Settlements.Settlement.name.castle_V6" text="Zamak Kaleŭs" />
+    <string id="Settlements.Settlement.name.castle_V7" text="Hramburh" />
+    <string id="Settlements.Settlement.name.castle_orthanc_gate" text="Brama Ortanku" />
+    <string id="Settlements.Settlement.name.castle_village_A11_1" text="Šatah-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_A11_2" text="Šatah-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_A12_1" text="Chac-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_A12_2" text="Chac-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_A13_1" text="Bodras-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_A13_2" text="Bodras-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_A14_1" text="Kona-Much" />
+    <string id="Settlements.Settlement.name.castle_village_A14_2" text="Kona-Char" />
+    <string id="Settlements.Settlement.name.castle_village_A15_1" text="Ładžor-Bachr" />
+    <string id="Settlements.Settlement.name.castle_village_A15_2" text="Ładžor-Arhun" />
+    <string id="Settlements.Settlement.name.castle_village_A16_1" text="Hator-Lin" />
+    <string id="Settlements.Settlement.name.castle_village_A16_2" text="Hator-Ser" />
+    <string id="Settlements.Settlement.name.castle_village_A17_1" text="Sochaz-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_A17_2" text="Sochaz-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_A18_1" text="Kałmoch-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_A18_2" text="Kałmoch-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_A19_1" text="Kitoks-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_A19_2" text="Kitoks-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_A1_1" text="Tubilis" />
+    <string id="Settlements.Settlement.name.castle_village_A1_2" text="Fanab" />
+    <string id="Settlements.Settlement.name.castle_village_A2_1" text="Sachiel" />
+    <string id="Settlements.Settlement.name.castle_village_A2_2" text="Asmait" />
+    <string id="Settlements.Settlement.name.castle_village_A3_1" text="Ain Balik" />
+    <string id="Settlements.Settlement.name.castle_village_A3_2" text="Deir Chava" />
+    <string id="Settlements.Settlement.name.castle_village_A4_1" text="Miedeni" />
+    <string id="Settlements.Settlement.name.castle_village_A4_2" text="Kidnar" />
+    <string id="Settlements.Settlement.name.castle_village_A5_1" text="Džamaje" />
+    <string id="Settlements.Settlement.name.castle_village_A5_2" text="Chunab" />
+    <string id="Settlements.Settlement.name.castle_village_A6_1" text="Šybał Zumr" />
+    <string id="Settlements.Settlement.name.castle_village_A6_2" text="Łamiesa" />
+    <string id="Settlements.Settlement.name.castle_village_A7_1" text="Ukba" />
+    <string id="Settlements.Settlement.name.castle_village_A7_2" text="Bunkaz" />
+    <string id="Settlements.Settlement.name.castle_village_A8_1" text="Tamnu" />
+    <string id="Settlements.Settlement.name.castle_village_A8_2" text="Kuka" />
+    <string id="Settlements.Settlement.name.castle_village_A9_1" text="Barychał" />
+    <string id="Settlements.Settlement.name.castle_village_A9_2" text="Vadar" />
+    <string id="Settlements.Settlement.name.castle_village_DG1_1" text="Hašnak" />
+    <string id="Settlements.Settlement.name.castle_village_DG1_2" text="Krympdur" />
+    <string id="Settlements.Settlement.name.castle_village_DG1_3" text="Narhuł" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_1" text="Maŭzburz" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_2" text="Maŭdaš" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_3" text="Maŭkryš" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_4" text="Maŭłuh" />
+    <string id="Settlements.Settlement.name.castle_village_DG3_1" text="Burznar" />
+    <string id="Settlements.Settlement.name.castle_village_DG3_2" text="Burztrak" />
+    <string id="Settlements.Settlement.name.castle_village_DG3_3" text="Burzhoš" />
+    <string id="Settlements.Settlement.name.castle_village_DG4_1" text="Skarnmuzh" />
+    <string id="Settlements.Settlement.name.castle_village_DG4_2" text="Trakhryš" />
+    <string id="Settlements.Settlement.name.castle_village_DG5_1" text="Ašarnak" />
+    <string id="Settlements.Settlement.name.castle_village_DG5_2" text="Aškrymp" />
+    <string id="Settlements.Settlement.name.castle_village_E1_1" text="Małatova" />
+    <string id="Settlements.Settlement.name.castle_village_E1_2" text="Hlinnaja Ćviardynia" />
+    <string id="Settlements.Settlement.name.castle_village_E1_3" text="Salanaja Siadziba" />
+    <string id="Settlements.Settlement.name.castle_village_E2_1" text="Skohfołd" />
+    <string id="Settlements.Settlement.name.castle_village_E2_2" text="Dzikova Zała" />
+    <string id="Settlements.Settlement.name.castle_village_E3_1" text="Bieorhsnar" />
+    <string id="Settlements.Settlement.name.castle_village_E3_2" text="Korncholt" />
+    <string id="Settlements.Settlement.name.castle_village_E4_1" text="Bizar-Mund" />
+    <string id="Settlements.Settlement.name.castle_village_E4_2" text="An-Baruk" />
+    <string id="Settlements.Settlement.name.castle_village_E4_3" text="Zaram-Hun" />
+    <string id="Settlements.Settlement.name.castle_village_E5_1" text="Kibiłuł" />
+    <string id="Settlements.Settlement.name.castle_village_E5_2" text="Mazałbund" />
+    <string id="Settlements.Settlement.name.castle_village_E5_3" text="Chelednar" />
+    <string id="Settlements.Settlement.name.castle_village_E6_1" text="Hrymstad" />
+    <string id="Settlements.Settlement.name.castle_village_E6_2" text="Hrytchała" />
+    <string id="Settlements.Settlement.name.castle_village_E7_1" text="Zuł-Hatoł" />
+    <string id="Settlements.Settlement.name.castle_village_E7_2" text="Zuł-Zihił" />
+    <string id="Settlements.Settlement.name.castle_village_E7_3" text="Zuł-Bund" />
+    <string id="Settlements.Settlement.name.castle_village_E8_1" text="Frostkorn" />
+    <string id="Settlements.Settlement.name.castle_village_E8_2" text="Chelmava Siadziba" />
+    <string id="Settlements.Settlement.name.castle_village_E9_1" text="Vancholt" />
+    <string id="Settlements.Settlement.name.castle_village_E9_2" text="Hronar" />
+    <string id="Settlements.Settlement.name.castle_village_E9_3" text="Saevarn" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_1" text="Brynbuart" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_2" text="Majsven" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_3" text="Kaer Dunvir" />
+    <string id="Settlements.Settlement.name.castle_village_EN4_1" text="Brynmaŭr" />
+    <string id="Settlements.Settlement.name.castle_village_EN4_2" text="Vaŭnfaŭr" />
+    <string id="Settlements.Settlement.name.castle_village_EN5_1" text="Nanthłas" />
+    <string id="Settlements.Settlement.name.castle_village_EN5_2" text="Brynkoch" />
+    <string id="Settlements.Settlement.name.castle_village_EN6_1" text="Nantchalen" />
+    <string id="Settlements.Settlement.name.castle_village_EN6_2" text="Brynkelin" />
+    <string id="Settlements.Settlement.name.castle_village_EN7_1" text="Bryndu" />
+    <string id="Settlements.Settlement.name.castle_village_EN7_2" text="Kojdmaŭr" />
+    <string id="Settlements.Settlement.name.castle_village_EN8_1" text="Majshvin" />
+    <string id="Settlements.Settlement.name.castle_village_EN8_2" text="Hlinchajarn" />
+    <string id="Settlements.Settlement.name.castle_village_ES1_1" text="Durtrak" />
+    <string id="Settlements.Settlement.name.castle_village_ES1_2" text="Nurn-chaj" />
+    <string id="Settlements.Settlement.name.castle_village_ES2_1" text="Hortum" />
+    <string id="Settlements.Settlement.name.castle_village_ES2_2" text="Anh-Maŭz" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_1" text="Burzum" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_2" text="Dur-Maŭz" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_3" text="Łuhsen" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_1" text="Łuhnen" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_2" text="Nurn-Mad" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_3" text="Huł-Maŭz" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_1" text="Burz-Hłob" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_2" text="Huł-Sałt" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_3" text="Naŭr-chaj" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_4" text="Nurn-Kałan" />
+    <string id="Settlements.Settlement.name.castle_village_ES6_1" text="Krymp-Burz" />
+    <string id="Settlements.Settlement.name.castle_village_ES6_2" text="Naerhur" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_1" text="Taŭr-Burz" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_2" text="Huł-Nurn" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_3" text="Hvat-Burz" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_1" text="Siereh-Nurn" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_2" text="Naer-Maŭz" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_3" text="Łuh-Sałt" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_4" text="Łuhtrak" />
+    <string id="Settlements.Settlement.name.castle_village_EW10_1" text="Anduinmir" />
+    <string id="Settlements.Settlement.name.castle_village_EW10_2" text="Kielebnir" />
+    <string id="Settlements.Settlement.name.castle_village_EW11_1" text="Lin-Charn" />
+    <string id="Settlements.Settlement.name.castle_village_EW11_2" text="Idren-Charn" />
+    <string id="Settlements.Settlement.name.castle_village_EW12_1" text="Linost" />
+    <string id="Settlements.Settlement.name.castle_village_EW12_2" text="Aearnir" />
+    <string id="Settlements.Settlement.name.castle_village_EW13_1" text="Tavarchirn" />
+    <string id="Settlements.Settlement.name.castle_village_EW13_2" text="Beor-Charn" />
+    <string id="Settlements.Settlement.name.castle_village_EW14_1" text="Tumłon" />
+    <string id="Settlements.Settlement.name.castle_village_EW15_1" text="Amonbain" />
+    <string id="Settlements.Settlement.name.castle_village_EW15_2" text="Roch-Amon" />
+    <string id="Settlements.Settlement.name.castle_village_EW15_3" text="Anhost" />
+    <string id="Settlements.Settlement.name.castle_village_EW16_1" text="Ejteltyr" />
+    <string id="Settlements.Settlement.name.castle_village_EW16_2" text="Kielebierein" />
+    <string id="Settlements.Settlement.name.castle_village_EW16_3" text="Erenhvat" />
+    <string id="Settlements.Settlement.name.castle_village_EW1_1" text="Nan Charłand" />
+    <string id="Settlements.Settlement.name.castle_village_EW1_2" text="Bar Charłand" />
+    <string id="Settlements.Settlement.name.castle_village_EW2_1" text="Vierchniaje Rynhło" />
+    <string id="Settlements.Settlement.name.castle_village_EW2_2" text="Vioska ŭ Dalinie" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_1" text="Vioska Mortandu" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_2" text="Havań Kobas" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_3" text="Havań Vioski Čorny Korań" />
+    <string id="Settlements.Settlement.name.castle_village_EW4_1" text="Uschodni Bierah" />
+    <string id="Settlements.Settlement.name.castle_village_EW5_1" text="Ost Rymon" />
+    <string id="Settlements.Settlement.name.castle_village_EW5_2" text="Majakovaja Vioska" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_1" text="Ałahrant" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_2" text="Sardoł" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_3" text="Tynhobieł" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_4" text="Daronład" />
+    <string id="Settlements.Settlement.name.castle_village_EW7_1" text="Vierchni Kełhalen" />
+    <string id="Settlements.Settlement.name.castle_village_EW7_4" text="Amon Helin" />
+    <string id="Settlements.Settlement.name.castle_village_EW8_1" text="Jant Jaŭr" />
+    <string id="Settlements.Settlement.name.castle_village_EW8_2" text="Sant-i-Dyrnen" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_1" text="Fasłond" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_2" text="Amrunbar" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_3" text="Anharod" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_4" text="Erynbar" />
+    <string id="Settlements.Settlement.name.castle_village_FH1_1" text="Archad-Chot" />
+    <string id="Settlements.Settlement.name.castle_village_FH1_2" text="Archad-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_FH1_3" text="Dyzar-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_FH2_1" text="Erak-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_FH2_2" text="Erak-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_FH2_3" text="Kond-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_FH3_1" text="Bara-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_FH3_2" text="Bara-Much" />
+    <string id="Settlements.Settlement.name.castle_village_FH3_3" text="Bara-Poš" />
+    <string id="Settlements.Settlement.name.castle_village_FH4_1" text="Šoła-Krym" />
+    <string id="Settlements.Settlement.name.castle_village_FH4_2" text="Šoła-Bachr" />
+    <string id="Settlements.Settlement.name.castle_village_FH4_3" text="Šoła-Arhun" />
+    <string id="Settlements.Settlement.name.castle_village_FH5_1" text="Kot-Lin" />
+    <string id="Settlements.Settlement.name.castle_village_FH5_2" text="Raŭ-Kryš" />
+    <string id="Settlements.Settlement.name.castle_village_FH5_3" text="Raŭ-Hłob" />
+    <string id="Settlements.Settlement.name.castle_village_FH6_1" text="Onab-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_FH6_2" text="Onab-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_FH6_3" text="Onab-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_FH7_1" text="Taryd-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_FH7_2" text="Taryd-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_FH7_3" text="Taryd-Much" />
+    <string id="Settlements.Settlement.name.castle_village_FH8_1" text="Urut-Krym" />
+    <string id="Settlements.Settlement.name.castle_village_FH8_2" text="Urut-Bachr" />
+    <string id="Settlements.Settlement.name.castle_village_FH8_3" text="Urut-Arhun" />
+    <string id="Settlements.Settlement.name.castle_village_FH9_1" text="Zach-Lin" />
+    <string id="Settlements.Settlement.name.castle_village_FH9_2" text="Zach-Kryš" />
+    <string id="Settlements.Settlement.name.castle_village_FH9_3" text="Zach-Hłob" />
+    <string id="Settlements.Settlement.name.castle_village_G1_1" text="Bahmoš" />
+    <string id="Settlements.Settlement.name.castle_village_G1_2" text="Skarn-Uruk" />
+    <string id="Settlements.Settlement.name.castle_village_G2_1" text="Diuhłar-Tanh" />
+    <string id="Settlements.Settlement.name.castle_village_G2_2" text="Diuhłar-Maŭz" />
+    <string id="Settlements.Settlement.name.castle_village_G2_3" text="Krymp-Dziuh" />
+    <string id="Settlements.Settlement.name.castle_village_G3_1" text="Mazuh-Zar" />
+    <string id="Settlements.Settlement.name.castle_village_G3_2" text="Mazuh-Mir" />
+    <string id="Settlements.Settlement.name.castle_village_G3_4" text="Mazuh-Baš" />
+    <string id="Settlements.Settlement.name.castle_village_G4_1" text="Fram-Burz" />
+    <string id="Settlements.Settlement.name.castle_village_G4_2" text="Fram-Boš" />
+    <string id="Settlements.Settlement.name.castle_village_G5_1" text="Šord-Kryš" />
+    <string id="Settlements.Settlement.name.castle_village_G5_2" text="Šord-Hłob" />
+    <string id="Settlements.Settlement.name.castle_village_G5_3" text="Šord-Sałt" />
+    <string id="Settlements.Settlement.name.castle_village_G5_4" text="Šord-Trak" />
+    <string id="Settlements.Settlement.name.castle_village_GBC1_1" text="Hryšmor" />
+    <string id="Settlements.Settlement.name.castle_village_GBC1_2" text="Nazduš" />
+    <string id="Settlements.Settlement.name.castle_village_GBC2_1" text="Mokra" />
+    <string id="Settlements.Settlement.name.castle_village_GBC2_2" text="Vorbah" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_1" text="Łuhboł" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_2" text="Snahry" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_3" text="Durhoł" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_4" text="Mazhar" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_1" text="Uftak" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_2" text="Radbuh" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_3" text="Horbah" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_4" text="Łahduf" />
+    <string id="Settlements.Settlement.name.castle_village_I1_1" text="Nan Mieted" />
+    <string id="Settlements.Settlement.name.castle_village_I1_2" text="Anhat" />
+    <string id="Settlements.Settlement.name.castle_village_I1_3" text="Sarn-Orod" />
+    <string id="Settlements.Settlement.name.castle_village_I2_1" text="Haładbost" />
+    <string id="Settlements.Settlement.name.castle_village_I2_2" text="Sornchirost" />
+    <string id="Settlements.Settlement.name.castle_village_I2_3" text="Bar-Nos" />
+    <string id="Settlements.Settlement.name.castle_village_I2_4" text="Anhrot" />
+    <string id="Settlements.Settlement.name.castle_village_K1_1" text="Usiek" />
+    <string id="Settlements.Settlement.name.castle_village_K1_2" text="Eśmie" />
+    <string id="Settlements.Settlement.name.castle_village_K1_3" text="Surah-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_K2_1" text="Akiser" />
+    <string id="Settlements.Settlement.name.castle_village_K2_2" text="Kamšar" />
+    <string id="Settlements.Settlement.name.castle_village_K2_3" text="Varnoch-Doł" />
+    <string id="Settlements.Settlement.name.castle_village_K3_1" text="Chakun" />
+    <string id="Settlements.Settlement.name.castle_village_K3_2" text="Kiraz" />
+    <string id="Settlements.Settlement.name.castle_village_K3_3" text="Ovat-Chur" />
+    <string id="Settlements.Settlement.name.castle_village_K4_1" text="Tepies" />
+    <string id="Settlements.Settlement.name.castle_village_K4_2" text="Kurułuk" />
+    <string id="Settlements.Settlement.name.castle_village_K4_3" text="Krok-Vašt" />
+    <string id="Settlements.Settlement.name.castle_village_K5_1" text="Chimli" />
+    <string id="Settlements.Settlement.name.castle_village_K5_2" text="Amratok" />
+    <string id="Settlements.Settlement.name.castle_village_K5_3" text="Matar-Dziuz" />
+    <string id="Settlements.Settlement.name.castle_village_K6_1" text="Dzinar" />
+    <string id="Settlements.Settlement.name.castle_village_K6_2" text="Karachalli" />
+    <string id="Settlements.Settlement.name.castle_village_K6_3" text="Chond-Voł" />
+    <string id="Settlements.Settlement.name.castle_village_K7_1" text="Simira" />
+    <string id="Settlements.Settlement.name.castle_village_K7_2" text="Kochi Adžyk" />
+    <string id="Settlements.Settlement.name.castle_village_K7_3" text="Kłah-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_L1_1" text="Hłorynant" />
+    <string id="Settlements.Settlement.name.castle_village_L1_2" text="Małorłas" />
+    <string id="Settlements.Settlement.name.castle_village_L1_3" text="Anhłchad" />
+    <string id="Settlements.Settlement.name.castle_village_L2_1" text="Nimfrot" />
+    <string id="Settlements.Settlement.name.castle_village_L2_2" text="Kielebłot" />
+    <string id="Settlements.Settlement.name.castle_village_L2_3" text="Hłanlin" />
+    <string id="Settlements.Settlement.name.castle_village_L3_1" text="Idrałas" />
+    <string id="Settlements.Settlement.name.castle_village_L3_2" text="Łotbar" />
+    <string id="Settlements.Settlement.name.castle_village_L3_3" text="Łasrond" />
+    <string id="Settlements.Settlement.name.castle_village_M1_1" text="Anan Siryt" />
+    <string id="Settlements.Settlement.name.castle_village_M1_2" text="Kielebost" />
+    <string id="Settlements.Settlement.name.castle_village_M2_1" text="Hlin-Edeł" />
+    <string id="Settlements.Settlement.name.castle_village_M2_2" text="Tynułas" />
+    <string id="Settlements.Settlement.name.castle_village_M3_1" text="Piełan Erui" />
+    <string id="Settlements.Settlement.name.castle_village_M3_2" text="Ejtel Hlin" />
+    <string id="Settlements.Settlement.name.castle_village_M4_1" text="Haładbain" />
+    <string id="Settlements.Settlement.name.castle_village_M4_2" text="Tavar Beleh" />
+    <string id="Settlements.Settlement.name.castle_village_M5_1" text="Tavar-Hłos" />
+    <string id="Settlements.Settlement.name.castle_village_M5_2" text="Pełaryvryn" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_1" text="Rad-Snar" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_2" text="Trok-Huł" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_3" text="Hor-Mir" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_4" text="Chrak-Dum" />
+    <string id="Settlements.Settlement.name.castle_village_MM2_1" text="Mok-Nach" />
+    <string id="Settlements.Settlement.name.castle_village_MM2_2" text="Zoh-Baš" />
+    <string id="Settlements.Settlement.name.castle_village_MM2_3" text="Brak-Haš" />
+    <string id="Settlements.Settlement.name.castle_village_MM3_1" text="Hund-Hot" />
+    <string id="Settlements.Settlement.name.castle_village_MM4_1" text="Skar-Hoš" />
+    <string id="Settlements.Settlement.name.castle_village_MM5_1" text="Dziuhłar-Rod" />
+    <string id="Settlements.Settlement.name.castle_village_MM5_2" text="Mazuh-Bur" />
+    <string id="Settlements.Settlement.name.castle_village_MM6_1" text="Hryš-Hłob" />
+    <string id="Settlements.Settlement.name.castle_village_MM7_1" text="Skar-Haš" />
+    <string id="Settlements.Settlement.name.castle_village_MM7_2" text="Maŭ-Tanh" />
+    <string id="Settlements.Settlement.name.castle_village_MM7_3" text="Duš-Sałt" />
+    <string id="Settlements.Settlement.name.castle_village_R2_1" text="Chitaehlin" />
+    <string id="Settlements.Settlement.name.castle_village_R2_2" text="Chittavar" />
+    <string id="Settlements.Settlement.name.castle_village_R2_3" text="Bruinmer" />
+    <string id="Settlements.Settlement.name.castle_village_R3_1" text="Tornaetrym" />
+    <string id="Settlements.Settlement.name.castle_village_R3_2" text="Jaŭfen-Tor" />
+    <string id="Settlements.Settlement.name.castle_village_R3_3" text="Rochtyr" />
+    <string id="Settlements.Settlement.name.castle_village_R4_1" text="Anhłos" />
+    <string id="Settlements.Settlement.name.castle_village_R4_2" text="Bruinost" />
+    <string id="Settlements.Settlement.name.castle_village_R4_3" text="Kielebcharn" />
+    <string id="Settlements.Settlement.name.castle_village_R5_1" text="Linfenas" />
+    <string id="Settlements.Settlement.name.castle_village_R5_2" text="Drunasił" />
+    <string id="Settlements.Settlement.name.castle_village_R5_3" text="Pełan-Fenas" />
+    <string id="Settlements.Settlement.name.castle_village_RU10_1" text="Norach-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_RU10_2" text="Norach-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_RU10_3" text="Norach-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_RU11_1" text="Ułbarat-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_RU11_2" text="Ułbarat-Much" />
+    <string id="Settlements.Settlement.name.castle_village_RU11_3" text="Ułbarat-Char" />
+    <string id="Settlements.Settlement.name.castle_village_RU12_1" text="Čoja-Bachr" />
+    <string id="Settlements.Settlement.name.castle_village_RU12_2" text="Čoja-Arhun" />
+    <string id="Settlements.Settlement.name.castle_village_RU12_3" text="Čoja-Lin" />
+    <string id="Settlements.Settlement.name.castle_village_RU1_1" text="Murdun-Kryš" />
+    <string id="Settlements.Settlement.name.castle_village_RU1_2" text="Murdun-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_RU1_3" text="Murdun-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_RU2_1" text="Tarłat-Kryš" />
+    <string id="Settlements.Settlement.name.castle_village_RU2_2" text="Tarłat-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_RU2_3" text="Arłan-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_RU3_1" text="Chosar-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_RU3_2" text="Chosar-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_RU3_3" text="Chosar-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_RU4_1" text="Samorn-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_RU4_2" text="Samorn-Much" />
+    <string id="Settlements.Settlement.name.castle_village_RU4_3" text="Samorn-Char" />
+    <string id="Settlements.Settlement.name.castle_village_RU5_1" text="Ułatar-Bachr" />
+    <string id="Settlements.Settlement.name.castle_village_RU5_2" text="Ułatar-Arhun" />
+    <string id="Settlements.Settlement.name.castle_village_RU5_3" text="Ułatar-Lin" />
+    <string id="Settlements.Settlement.name.castle_village_RU6_1" text="Roartar-Kryš" />
+    <string id="Settlements.Settlement.name.castle_village_RU6_2" text="Roartar-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_RU6_3" text="Roartar-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_RU7_1" text="Torkoin-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_RU7_2" text="Torkoin-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_RU7_3" text="Torkoin-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_RU8_1" text="Koraš-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_RU8_2" text="Koraš-Much" />
+    <string id="Settlements.Settlement.name.castle_village_RU8_3" text="Koraš-Char" />
+    <string id="Settlements.Settlement.name.castle_village_RU9_1" text="Poštyrn" />
+    <string id="Settlements.Settlement.name.castle_village_RU9_2" text="Arhunbar" />
+    <string id="Settlements.Settlement.name.castle_village_RU9_3" text="Linberd" />
+    <string id="Settlements.Settlement.name.castle_village_S1_1" text="Naŭtbi" />
+    <string id="Settlements.Settlement.name.castle_village_S1_2" text="Chrosdał" />
+    <string id="Settlements.Settlement.name.castle_village_S2_1" text="Linbi" />
+    <string id="Settlements.Settlement.name.castle_village_S2_2" text="Chestbi" />
+    <string id="Settlements.Settlement.name.castle_village_S3_1" text="Kornbi" />
+    <string id="Settlements.Settlement.name.castle_village_S3_2" text="Stodbi" />
+    <string id="Settlements.Settlement.name.castle_village_S4_1" text="Skinbi" />
+    <string id="Settlements.Settlement.name.castle_village_S4_2" text="Naŭtdał" />
+    <string id="Settlements.Settlement.name.castle_village_S5_1" text="Jarnbi" />
+    <string id="Settlements.Settlement.name.castle_village_S5_2" text="Vejdbi" />
+    <string id="Settlements.Settlement.name.castle_village_S6_1" text="Naŭtfel" />
+    <string id="Settlements.Settlement.name.castle_village_S6_2" text="Fiskdał" />
+    <string id="Settlements.Settlement.name.castle_village_S7_1" text="Vikbi" />
+    <string id="Settlements.Settlement.name.castle_village_S7_2" text="Akrdał" />
+    <string id="Settlements.Settlement.name.castle_village_U1_1" text="Bedž-Fazan" />
+    <string id="Settlements.Settlement.name.castle_village_U1_2" text="Maha-Mir" />
+    <string id="Settlements.Settlement.name.castle_village_U1_3" text="Maha-Char" />
+    <string id="Settlements.Settlement.name.castle_village_U2_1" text="Azrubar" />
+    <string id="Settlements.Settlement.name.castle_village_U2_2" text="Azar-Mir" />
+    <string id="Settlements.Settlement.name.castle_village_U3_1" text="Bołuz-Lin" />
+    <string id="Settlements.Settlement.name.castle_village_U3_2" text="Bołuz-Ser" />
+    <string id="Settlements.Settlement.name.castle_village_U4_1" text="Zimrat-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_U4_2" text="Zimrat-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_U4_3" text="Zimrat-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_U5_1" text="Zamarz-Buš" />
+    <string id="Settlements.Settlement.name.castle_village_U5_2" text="Zamarz-Varh" />
+    <string id="Settlements.Settlement.name.castle_village_U5_3" text="Zamarz-Ciun" />
+    <string id="Settlements.Settlement.name.castle_village_U6_1" text="Chotab-Much" />
+    <string id="Settlements.Settlement.name.castle_village_U6_2" text="Chotab-Char" />
+    <string id="Settlements.Settlement.name.castle_village_U6_3" text="Chotab-Bachr" />
+    <string id="Settlements.Settlement.name.castle_village_U7_1" text="Chotra-Mir" />
+    <string id="Settlements.Settlement.name.castle_village_U7_2" text="Chotra-Lin" />
+    <string id="Settlements.Settlement.name.castle_village_U7_3" text="Chotra-Ser" />
+    <string id="Settlements.Settlement.name.castle_village_U8_1" text="Rachoks-Łub" />
+    <string id="Settlements.Settlement.name.castle_village_U8_2" text="Rachoks-Sir" />
+    <string id="Settlements.Settlement.name.castle_village_U8_3" text="Rachoks-Vand" />
+    <string id="Settlements.Settlement.name.castle_village_V1_1" text="Meartun" />
+    <string id="Settlements.Settlement.name.castle_village_V1_2" text="Seołfarcham" />
+    <string id="Settlements.Settlement.name.castle_village_V2_1" text="Kornstede" />
+    <string id="Settlements.Settlement.name.castle_village_V2_2" text="Chenhestun" />
+    <string id="Settlements.Settlement.name.castle_village_V3_1" text="Fischam" />
+    <string id="Settlements.Settlement.name.castle_village_V3_2" text="Stodcham" />
+    <string id="Settlements.Settlement.name.castle_village_V4_1" text="Chorscham" />
+    <string id="Settlements.Settlement.name.castle_village_V4_2" text="Lincham" />
+    <string id="Settlements.Settlement.name.castle_village_V4_3" text="Sidvik" />
+    <string id="Settlements.Settlement.name.castle_village_V5_1" text="Fłeakscham" />
+    <string id="Settlements.Settlement.name.castle_village_V5_2" text="Eofield" />
+    <string id="Settlements.Settlement.name.castle_village_V6_1" text="Kaleŭs" />
+    <string id="Settlements.Settlement.name.castle_village_V6_2" text="Chuntcham" />
+    <string id="Settlements.Settlement.name.castle_village_V7_1" text="Feldcham" />
+    <string id="Settlements.Settlement.name.castle_village_V7_2" text="Hraftan" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_a" text="Nan Anhren" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_b" text="Part Anhren" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_c" text="Tavarład" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_d" text="Eryn Meted" />
+    <string id="Settlements.Settlement.name.hideout_desert_1" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_10" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_11" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_12" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_13" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_14" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_15" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_16" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_17" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_18" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_19" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_2" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_20" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_3" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_30" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_31" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_32" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_33" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_35" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_36" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_37" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_38" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_39" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_4" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_40" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_41" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_42" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_43" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_5" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_6" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_7" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_8" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_desert_9" text="Łahier Charadzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_erebor_1" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_10" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_2" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_3" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_4" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_5" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_6" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_7" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_8" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_erebor_9" text="Łahier Čarnakudrych" />
+    <string id="Settlements.Settlement.name.hideout_forest_1" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_10" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_11" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_12" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_13" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_14" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_15" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_16" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_17" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_18" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_19" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_2" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_3" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_4" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_5" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_6" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_7" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_8" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_forest_9" text="Łahier Dunłandzkich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_1" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_10" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_2" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_3" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_4" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_5" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_6" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_7" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_8" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_gondor_9" text="Łahier Hondarskich Sałdataŭ" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_1" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_10" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_2" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_3" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_4" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_5" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_6" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_7" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_8" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_9" text="Łahier Pieraślednikaŭ Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.hideout_mountain_1" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_10" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_11" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_12" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_13" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_14" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_15" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_16" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_17" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_18" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_19" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_2" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_20" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_3" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_4" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_5" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_6" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_7" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_8" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_9" text="Łahier Hundabadzkich Orčych Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_1" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_10" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_11" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_12" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_13" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_14" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_15" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_16" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_17" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_18" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_19" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_2" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_20" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_3" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_30" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_31" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_32" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_33" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_34" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_35" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_36" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_37" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_38" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_39" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_4" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_40" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_41" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_42" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_43" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_44" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_45" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_5" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_6" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_7" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_8" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_seaside_9" text="Karsarskaja Buchta" />
+    <string id="Settlements.Settlement.name.hideout_steppe_1" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_10" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_11" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_12" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_13" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_14" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_15" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_16" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_17" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_18" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_19" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_2" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_20" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_3" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_4" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_5" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_6" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_7" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_8" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_9" text="Łahier Runskich Nalotnikaŭ" />
+    <string id="Settlements.Settlement.name.town_A1" text="Korb Taskrał" />
+    <string id="Settlements.Settlement.name.town_A10" text="Chanah Hur" />
+    <string id="Settlements.Settlement.name.town_A11" text="Meneš" />
+    <string id="Settlements.Settlement.name.town_A12" text="Džyret" />
+    <string id="Settlements.Settlement.name.town_A13" text="Naksar Dał" />
+    <string id="Settlements.Settlement.name.town_A14" text="Damudur" />
+    <string id="Settlements.Settlement.name.town_A2" text="Kes Marzuk" />
+    <string id="Settlements.Settlement.name.town_A3" text="Churum Kana" />
+    <string id="Settlements.Settlement.name.town_A4" text="Čełkara" />
+    <string id="Settlements.Settlement.name.town_A5" text="Parzi" />
+    <string id="Settlements.Settlement.name.town_A6" text="Zadžana" />
+    <string id="Settlements.Settlement.name.town_A7" text="Čatak" />
+    <string id="Settlements.Settlement.name.town_A8" text="Sormedan" />
+    <string id="Settlements.Settlement.name.town_A9" text="Čarhanpata" />
+    <string id="Settlements.Settlement.name.town_DG1" text="Doł Hułdur" />
+    <string id="Settlements.Settlement.name.town_E1" text="Erebor" />
+    <string id="Settlements.Settlement.name.town_E2" text="Jarnfast" />
+    <string id="Settlements.Settlement.name.town_E3" text="Skarchałd" />
+    <string id="Settlements.Settlement.name.town_E4" text="Azanulibar-Dum" />
+    <string id="Settlements.Settlement.name.town_EN1" text="Hałtreŭ" />
+    <string id="Settlements.Settlement.name.town_EN2" text="Karehlin" />
+    <string id="Settlements.Settlement.name.town_EN3" text="Łan Taren" />
+    <string id="Settlements.Settlement.name.town_ES1" text="Barad-dur" />
+    <string id="Settlements.Settlement.name.town_ES2" text="Minas Morhuł" />
+    <string id="Settlements.Settlement.name.town_ES3" text="Durtanh" />
+    <string id="Settlements.Settlement.name.town_ES4" text="Sierehost" />
+    <string id="Settlements.Settlement.name.town_ES5" text="Taŭrband" />
+    <string id="Settlements.Settlement.name.town_ES6" text="Naerband" />
+    <string id="Settlements.Settlement.name.town_EW1" text="Minas Tyryt" />
+    <string id="Settlements.Settlement.name.town_EW10" text="Sierełond" />
+    <string id="Settlements.Settlement.name.town_EW11" text="Metyr" />
+    <string id="Settlements.Settlement.name.town_EW2" text="Zachodni Ashilijat" />
+    <string id="Settlements.Settlement.name.town_EW3" text="Uschodni Ashilijat" />
+    <string id="Settlements.Settlement.name.town_EW4" text="Piełarhir" />
+    <string id="Settlements.Settlement.name.town_EW5" text="Doł Amrat" />
+    <string id="Settlements.Settlement.name.town_EW6" text="Łond Kiryjon" />
+    <string id="Settlements.Settlement.name.town_EW7" text="Bar Mełui" />
+    <string id="Settlements.Settlement.name.town_EW8" text="Ost Arndyr" />
+    <string id="Settlements.Settlement.name.town_EW9" text="Kalembeł" />
+    <string id="Settlements.Settlement.name.town_G1" text="Hara Hundabad" />
+    <string id="Settlements.Settlement.name.town_G2" text="Hara Hram" />
+    <string id="Settlements.Settlement.name.town_GBC1" text="Siniaja Skała" />
+    <string id="Settlements.Settlement.name.town_GT1" text="Hoblin-Horad" />
+    <string id="Settlements.Settlement.name.town_K1" text="Sturłurca Chand" />
+    <string id="Settlements.Settlement.name.town_K2" text="Łurmsakun" />
+    <string id="Settlements.Settlement.name.town_K3" text="Arduvar" />
+    <string id="Settlements.Settlement.name.town_K4" text="Januk Anłe" />
+    <string id="Settlements.Settlement.name.town_L1" text="Karas Haładon" />
+    <string id="Settlements.Settlement.name.town_LN1" text="Mitłand" />
+    <string id="Settlements.Settlement.name.town_M1" text="Fielehot" />
+    <string id="Settlements.Settlement.name.town_M2" text="Karas Łaerolin" />
+    <string id="Settlements.Settlement.name.town_MM1" text="Uschodniaja Moryja" />
+    <string id="Settlements.Settlement.name.town_MM2" text="Zachodniaja Moryja" />
+    <string id="Settlements.Settlement.name.town_MM3" text="Nanduchiryjon" />
+    <string id="Settlements.Settlement.name.town_R1" text="Ryviendeł" />
+    <string id="Settlements.Settlement.name.town_RU1" text="Mistrand" />
+    <string id="Settlements.Settlement.name.town_RU2" text="Łest" />
+    <string id="Settlements.Settlement.name.town_RU3" text="Vorhavułd" />
+    <string id="Settlements.Settlement.name.town_RU4" text="Urušban" />
+    <string id="Settlements.Settlement.name.town_RU5" text="Sart" />
+    <string id="Settlements.Settlement.name.town_RU6" text="Kielepar" />
+    <string id="Settlements.Settlement.name.town_RU7" text="Chundoł" />
+    <string id="Settlements.Settlement.name.town_RU8" text="Ioryh" />
+    <string id="Settlements.Settlement.name.town_S1" text="Dejł" />
+    <string id="Settlements.Settlement.name.town_S2" text="Strandynh" />
+    <string id="Settlements.Settlement.name.town_S3" text="Ełdbi" />
+    <string id="Settlements.Settlement.name.town_S4" text="Lutburh" />
+    <string id="Settlements.Settlement.name.town_S5" text="Varhfel" />
+    <string id="Settlements.Settlement.name.town_U1" text="Umbar" />
+    <string id="Settlements.Settlement.name.town_U2" text="Džaks Fanał" />
+    <string id="Settlements.Settlement.name.town_V1" text="Edaras" />
+    <string id="Settlements.Settlement.name.town_V2" text="Chelmava Padź" />
+    <string id="Settlements.Settlement.name.town_V3" text="Aldburh" />
+    <string id="Settlements.Settlement.name.town_V4" text="Eaŭort" />
+    <string id="Settlements.Settlement.name.town_V5" text="Aldenburh" />
+    <string id="Settlements.Settlement.name.town_V6" text="Łanhchold" />
+    <string id="Settlements.Settlement.name.town_V7" text="Hrymsłejd" />
+    <string id="Settlements.Settlement.name.town_isengard" text="Ortank" />
+    <string id="Settlements.Settlement.name.village_A10_1" text="Chanoh-Much" />
+    <string id="Settlements.Settlement.name.village_A10_2" text="Chanoh-Char" />
+    <string id="Settlements.Settlement.name.village_A10_3" text="Chanoh-Ciun" />
+    <string id="Settlements.Settlement.name.village_A10_4" text="Hor-Much" />
+    <string id="Settlements.Settlement.name.village_A11_1" text="Menoš-Bachr" />
+    <string id="Settlements.Settlement.name.village_A11_2" text="Menoš-Arhun" />
+    <string id="Settlements.Settlement.name.village_A11_3" text="Menoš-Char" />
+    <string id="Settlements.Settlement.name.village_A12_1" text="Džoret-Bachr" />
+    <string id="Settlements.Settlement.name.village_A12_2" text="Džoret-Ser" />
+    <string id="Settlements.Settlement.name.village_A12_3" text="Džoret-Łub" />
+    <string id="Settlements.Settlement.name.village_A13_1" text="Naksar-Sir" />
+    <string id="Settlements.Settlement.name.village_A13_2" text="Naksar-Arhun" />
+    <string id="Settlements.Settlement.name.village_A13_3" text="Doł-Vand" />
+    <string id="Settlements.Settlement.name.village_A14_1" text="Damud-Buš" />
+    <string id="Settlements.Settlement.name.village_A14_2" text="Damud-Varh" />
+    <string id="Settlements.Settlement.name.village_A14_3" text="Damud-Lin" />
+    <string id="Settlements.Settlement.name.village_A1_1" text="Tašeba" />
+    <string id="Settlements.Settlement.name.village_A1_2" text="Bak" />
+    <string id="Settlements.Settlement.name.village_A1_4" text="Chiblet" />
+    <string id="Settlements.Settlement.name.village_A2_2" text="Abu Chich" />
+    <string id="Settlements.Settlement.name.village_A2_3" text="Choka" />
+    <string id="Settlements.Settlement.name.village_A3_1" text="Aba" />
+    <string id="Settlements.Settlement.name.village_A3_3" text="Bir Seif" />
+    <string id="Settlements.Settlement.name.village_A4_1" text="Kabłab" />
+    <string id="Settlements.Settlement.name.village_A4_2" text="Musum" />
+    <string id="Settlements.Settlement.name.village_A4_4" text="Doka" />
+    <string id="Settlements.Settlement.name.village_A5_1" text="Machłoŭł" />
+    <string id="Settlements.Settlement.name.village_A5_3" text="Vałtas" />
+    <string id="Settlements.Settlement.name.village_A6_1" text="Midžait" />
+    <string id="Settlements.Settlement.name.village_A6_2" text="Chamošavat" />
+    <string id="Settlements.Settlement.name.village_A6_3" text="Džachasim" />
+    <string id="Settlements.Settlement.name.village_A6_4" text="Nachłan" />
+    <string id="Settlements.Settlement.name.village_A7_2" text="Bait Chacif" />
+    <string id="Settlements.Settlement.name.village_A7_3" text="Mabvaz" />
+    <string id="Settlements.Settlement.name.village_A7_4" text="Załm" />
+    <string id="Settlements.Settlement.name.village_A8_1" text="Eźbet Nachuł" />
+    <string id="Settlements.Settlement.name.village_A8_2" text="Abhan" />
+    <string id="Settlements.Settlement.name.village_A9_1" text="Čarh-Ciun" />
+    <string id="Settlements.Settlement.name.village_A9_2" text="Čarh-Much" />
+    <string id="Settlements.Settlement.name.village_A9_3" text="Čarh-Char" />
+    <string id="Settlements.Settlement.name.village_A9_4" text="Pota-Bachr" />
+    <string id="Settlements.Settlement.name.village_DG1_1" text="Snahaduf" />
+    <string id="Settlements.Settlement.name.village_DG1_2" text="Bryžak" />
+    <string id="Settlements.Settlement.name.village_DG1_3" text="Pušłuh" />
+    <string id="Settlements.Settlement.name.village_E1_1" text="Salanaja Dalina" />
+    <string id="Settlements.Settlement.name.village_E1_2" text="Pryaziorje" />
+    <string id="Settlements.Settlement.name.village_E1_3" text="Mircholt" />
+    <string id="Settlements.Settlement.name.village_E1_4" text="Kibiłbund" />
+    <string id="Settlements.Settlement.name.village_E2_1" text="Ilnianaja Ćviardynia" />
+    <string id="Settlements.Settlement.name.village_E2_2" text="Sidvanh" />
+    <string id="Settlements.Settlement.name.village_E2_3" text="Łerłund" />
+    <string id="Settlements.Settlement.name.village_E2_4" text="Chałsałt" />
+    <string id="Settlements.Settlement.name.village_E3_1" text="Skorcholt" />
+    <string id="Settlements.Settlement.name.village_E3_2" text="Hrymsvald" />
+    <string id="Settlements.Settlement.name.village_E3_3" text="Varholm" />
+    <string id="Settlements.Settlement.name.village_E3_4" text="Korndejł" />
+    <string id="Settlements.Settlement.name.village_E4_1" text="Azanrandoł" />
+    <string id="Settlements.Settlement.name.village_E4_2" text="Baruk-Dum" />
+    <string id="Settlements.Settlement.name.village_E4_3" text="Ułzaram" />
+    <string id="Settlements.Settlement.name.village_E4_4" text="Kibił-Bizar" />
+    <string id="Settlements.Settlement.name.village_EN1_1" text="Kumchajarn" />
+    <string id="Settlements.Settlement.name.village_EN1_2" text="Dołven" />
+    <string id="Settlements.Settlement.name.village_EN1_3" text="Aberlin" />
+    <string id="Settlements.Settlement.name.village_EN2_1" text="Aberhłas" />
+    <string id="Settlements.Settlement.name.village_EN2_2" text="Nant Aryjan" />
+    <string id="Settlements.Settlement.name.village_EN2_3" text="Łan Penras" />
+    <string id="Settlements.Settlement.name.village_EN3_1" text="Dałhoch" />
+    <string id="Settlements.Settlement.name.village_EN3_2" text="Kaer Chajarn" />
+    <string id="Settlements.Settlement.name.village_ES1_1" text="Boržai" />
+    <string id="Settlements.Settlement.name.village_ES1_2" text="Burz-Sałt" />
+    <string id="Settlements.Settlement.name.village_ES1_3" text="Snahador" />
+    <string id="Settlements.Settlement.name.village_ES1_4" text="Anhburz" />
+    <string id="Settlements.Settlement.name.village_ES2_1" text="Morhuł-chaj" />
+    <string id="Settlements.Settlement.name.village_ES2_2" text="Nurn-Chot" />
+    <string id="Settlements.Settlement.name.village_ES2_3" text="Sereh-Chad" />
+    <string id="Settlements.Settlement.name.village_ES3_1" text="Roch-Burz" />
+    <string id="Settlements.Settlement.name.village_ES3_2" text="Naerchad" />
+    <string id="Settlements.Settlement.name.village_ES4_1" text="Burznar" />
+    <string id="Settlements.Settlement.name.village_ES4_2" text="Serehfain" />
+    <string id="Settlements.Settlement.name.village_ES4_3" text="Morach" />
+    <string id="Settlements.Settlement.name.village_ES5_1" text="Hortnar" />
+    <string id="Settlements.Settlement.name.village_ES5_2" text="Dur-Sałt" />
+    <string id="Settlements.Settlement.name.village_ES5_3" text="Anhnaŭr" />
+    <string id="Settlements.Settlement.name.village_ES6_1" text="Huł-Hłob" />
+    <string id="Settlements.Settlement.name.village_ES6_2" text="Hort-Nurn" />
+    <string id="Settlements.Settlement.name.village_ES6_3" text="Naerłuh" />
+    <string id="Settlements.Settlement.name.village_ES6_4" text="Naerkrymp" />
+    <string id="Settlements.Settlement.name.village_EW10_1" text="Haspadarka la Zachodniaha Mosta" />
+    <string id="Settlements.Settlement.name.village_EW10_2" text="Vuście Kełhalenu" />
+    <string id="Settlements.Settlement.name.village_EW10_3" text="Aerłond" />
+    <string id="Settlements.Settlement.name.village_EW11_1" text="Part Malen" />
+    <string id="Settlements.Settlement.name.village_EW11_2" text="Nan Łaeh" />
+    <string id="Settlements.Settlement.name.village_EW11_3" text="Emyn Karan" />
+    <string id="Settlements.Settlement.name.village_EW1_1" text="Paŭnočnyja Pielenorskija Pali" />
+    <string id="Settlements.Settlement.name.village_EW1_2" text="Anaryjenskaja Vioska" />
+    <string id="Settlements.Settlement.name.village_EW1_3" text="Paŭdniovyja Pielenorskija Pali" />
+    <string id="Settlements.Settlement.name.village_EW2_2" text="Paŭnočny Pielenor" />
+    <string id="Settlements.Settlement.name.village_EW2_3" text="Pielenorskaja Vioska" />
+    <string id="Settlements.Settlement.name.village_EW2_4" text="Paŭdniovy Pielenor" />
+    <string id="Settlements.Settlement.name.village_EW3_2" text="Chenet Anun" />
+    <string id="Settlements.Settlement.name.village_EW3_3" text="Anduinbretył" />
+    <string id="Settlements.Settlement.name.village_EW3_4" text="Vioska Paŭnočnaha Itylijenu" />
+    <string id="Settlements.Settlement.name.village_EW4_1" text="Ost Anhlebed" />
+    <string id="Settlements.Settlement.name.village_EW4_3" text="Tumładen" />
+    <string id="Settlements.Settlement.name.village_EW4_4" text="Linchir" />
+    <string id="Settlements.Settlement.name.village_EW5_1" text="Mełhobas" />
+    <string id="Settlements.Settlement.name.village_EW5_2" text="Ost Łontyr" />
+    <string id="Settlements.Settlement.name.village_EW5_3" text="Tadrent" />
+    <string id="Settlements.Settlement.name.village_EW6_1" text="Fałasbar" />
+    <string id="Settlements.Settlement.name.village_EW6_3" text="Sadrech" />
+    <string id="Settlements.Settlement.name.village_EW6_4" text="Barad Faen" />
+    <string id="Settlements.Settlement.name.village_EW7_1" text="Ost Norchir" />
+    <string id="Settlements.Settlement.name.village_EW7_2" text="Ryterstad" />
+    <string id="Settlements.Settlement.name.village_EW7_3" text="Bierhraŭ" />
+    <string id="Settlements.Settlement.name.village_EW8_1" text="Jafel" />
+    <string id="Settlements.Settlement.name.village_EW8_2" text="Partłan" />
+    <string id="Settlements.Settlement.name.village_EW8_3" text="Jaŭład" />
+    <string id="Settlements.Settlement.name.village_EW9_1" text="Bar Elir" />
+    <string id="Settlements.Settlement.name.village_EW9_2" text="Łathobeł" />
+    <string id="Settlements.Settlement.name.village_EW9_3" text="Dynadab" />
+    <string id="Settlements.Settlement.name.village_G1_1" text="Hundboš" />
+    <string id="Settlements.Settlement.name.village_G1_2" text="Hund-Snar" />
+    <string id="Settlements.Settlement.name.village_G1_3" text="Hund-Tanh" />
+    <string id="Settlements.Settlement.name.village_G1_4" text="Hund-Maŭz" />
+    <string id="Settlements.Settlement.name.village_G2_1" text="Hram-Krymp" />
+    <string id="Settlements.Settlement.name.village_G2_2" text="Hram-Zar" />
+    <string id="Settlements.Settlement.name.village_G2_3" text="Hram-Mir" />
+    <string id="Settlements.Settlement.name.village_G2_4" text="Hram-Baš" />
+    <string id="Settlements.Settlement.name.village_GBC1_1" text="Krymp-Morn" />
+    <string id="Settlements.Settlement.name.village_GBC1_2" text="Nar-Maŭz" />
+    <string id="Settlements.Settlement.name.village_GBC1_3" text="Var-Trak" />
+    <string id="Settlements.Settlement.name.village_GT1_1" text="Uš-Zar" />
+    <string id="Settlements.Settlement.name.village_GT1_2" text="Hak-Snar" />
+    <string id="Settlements.Settlement.name.village_GT1_3" text="Bah-Huł" />
+    <string id="Settlements.Settlement.name.village_GT1_5" text="Snah-Mir" />
+    <string id="Settlements.Settlement.name.village_GT1_6" text="Łuh-Dum" />
+    <string id="Settlements.Settlement.name.village_GT1_7" text="Rad-Nach" />
+    <string id="Settlements.Settlement.name.village_K1_1" text="Fisnar" />
+    <string id="Settlements.Settlement.name.village_K1_2" text="Ułan" />
+    <string id="Settlements.Settlement.name.village_K1_3" text="Sturłuš" />
+    <string id="Settlements.Settlement.name.village_K1_4" text="Asalih" />
+    <string id="Settlements.Settlement.name.village_K2_1" text="Karakałat" />
+    <string id="Settlements.Settlement.name.village_K2_2" text="Ciśmił" />
+    <string id="Settlements.Settlement.name.village_K2_3" text="Łorm-Arhan" />
+    <string id="Settlements.Settlement.name.village_K2_4" text="Sakun-Łoi" />
+    <string id="Settlements.Settlement.name.village_K3_1" text="Šapiešte" />
+    <string id="Settlements.Settlement.name.village_K3_2" text="Chanechi" />
+    <string id="Settlements.Settlement.name.village_K3_3" text="Mazen" />
+    <string id="Settlements.Settlement.name.village_K3_4" text="Ardamiun" />
+    <string id="Settlements.Settlement.name.village_K4_1" text="Anło-Dab" />
+    <string id="Settlements.Settlement.name.village_K4_2" text="Ransam" />
+    <string id="Settlements.Settlement.name.village_K4_3" text="Mivandžan" />
+    <string id="Settlements.Settlement.name.village_K4_4" text="Urundžan" />
+    <string id="Settlements.Settlement.name.village_L1_1" text="Tavarmir" />
+    <string id="Settlements.Settlement.name.village_L1_2" text="Imłat" />
+    <string id="Settlements.Settlement.name.village_L1_3" text="Sirhaład" />
+    <string id="Settlements.Settlement.name.village_L1_4" text="Jaŭfen" />
+    <string id="Settlements.Settlement.name.village_L1_5" text="Naerandoł" />
+    <string id="Settlements.Settlement.name.village_L1_6" text="Anhłond" />
+    <string id="Settlements.Settlement.name.village_LN1_1" text="Farłond" />
+    <string id="Settlements.Settlement.name.village_LN1_2" text="Charlindon" />
+    <string id="Settlements.Settlement.name.village_LN1_3" text="Edełand" />
+    <string id="Settlements.Settlement.name.village_LN1_4" text="Łunbar" />
+    <string id="Settlements.Settlement.name.village_M1_1" text="Mietedłot" />
+    <string id="Settlements.Settlement.name.village_M1_2" text="Anh-Fenas" />
+    <string id="Settlements.Settlement.name.village_M1_3" text="Linenduin" />
+    <string id="Settlements.Settlement.name.village_M1_4" text="Mitłas" />
+    <string id="Settlements.Settlement.name.village_M2_1" text="Łaer Łot" />
+    <string id="Settlements.Settlement.name.village_M2_2" text="Ityłas" />
+    <string id="Settlements.Settlement.name.village_M2_3" text="Dorhłan" />
+    <string id="Settlements.Settlement.name.village_MM1_1" text="Zoh-Rod" />
+    <string id="Settlements.Settlement.name.village_MM1_2" text="Brak-Bur" />
+    <string id="Settlements.Settlement.name.village_MM1_3" text="Hund-Hłob" />
+    <string id="Settlements.Settlement.name.village_MM2_1" text="Šord-Haš" />
+    <string id="Settlements.Settlement.name.village_MM2_2" text="Duš-Krymp" />
+    <string id="Settlements.Settlement.name.village_MM3_1" text="Mazuh-Sałt" />
+    <string id="Settlements.Settlement.name.village_MM3_2" text="Hryš-Morn" />
+    <string id="Settlements.Settlement.name.village_MM3_3" text="Skar-Maŭz" />
+    <string id="Settlements.Settlement.name.village_R1_1" text="Bruinaeł" />
+    <string id="Settlements.Settlement.name.village_R1_2" text="Imładtavar" />
+    <string id="Settlements.Settlement.name.village_R1_3" text="Imładrochrym" />
+    <string id="Settlements.Settlement.name.village_R1_4" text="Hłanduin-Chost" />
+    <string id="Settlements.Settlement.name.village_RU1_1" text="Mistrand-Kryš" />
+    <string id="Settlements.Settlement.name.village_RU1_2" text="Mistrand-Łub" />
+    <string id="Settlements.Settlement.name.village_RU1_3" text="Mistrand-Sir" />
+    <string id="Settlements.Settlement.name.village_RU1_4" text="Mistrand-Vand" />
+    <string id="Settlements.Settlement.name.village_RU2_1" text="Łest-Buš" />
+    <string id="Settlements.Settlement.name.village_RU2_2" text="Łest-Varh" />
+    <string id="Settlements.Settlement.name.village_RU2_3" text="Łest-Ciun" />
+    <string id="Settlements.Settlement.name.village_RU2_4" text="Łest-Much" />
+    <string id="Settlements.Settlement.name.village_RU3_1" text="Vorhav-Char" />
+    <string id="Settlements.Settlement.name.village_RU3_2" text="Vorhav-Bachr" />
+    <string id="Settlements.Settlement.name.village_RU3_3" text="Vorhav-Arhun" />
+    <string id="Settlements.Settlement.name.village_RU3_4" text="Vorhav-Lin" />
+    <string id="Settlements.Settlement.name.village_RU4_1" text="Oruš-Kryš" />
+    <string id="Settlements.Settlement.name.village_RU4_2" text="Oruš-Łub" />
+    <string id="Settlements.Settlement.name.village_RU4_3" text="Oruš-Sir" />
+    <string id="Settlements.Settlement.name.village_RU4_4" text="Oruš-Vand" />
+    <string id="Settlements.Settlement.name.village_RU5_1" text="Sort-Buš" />
+    <string id="Settlements.Settlement.name.village_RU5_2" text="Sort-Varh" />
+    <string id="Settlements.Settlement.name.village_RU5_3" text="Sort-Ciun" />
+    <string id="Settlements.Settlement.name.village_RU5_4" text="Sort-Much" />
+    <string id="Settlements.Settlement.name.village_RU6_1" text="Kielep-Char" />
+    <string id="Settlements.Settlement.name.village_RU6_2" text="Kielep-Bachr" />
+    <string id="Settlements.Settlement.name.village_RU6_3" text="Kielep-Arhun" />
+    <string id="Settlements.Settlement.name.village_RU6_4" text="Kielep-Lin" />
+    <string id="Settlements.Settlement.name.village_RU7_1" text="Chondał-Kryš" />
+    <string id="Settlements.Settlement.name.village_RU7_2" text="Chondał-Łub" />
+    <string id="Settlements.Settlement.name.village_RU7_3" text="Chondał-Sir" />
+    <string id="Settlements.Settlement.name.village_RU7_4" text="Chondał-Vand" />
+    <string id="Settlements.Settlement.name.village_RU8_1" text="Ioryh-Buš" />
+    <string id="Settlements.Settlement.name.village_RU8_2" text="Ioryh-Varh" />
+    <string id="Settlements.Settlement.name.village_RU8_3" text="Ioryh-Tiun" />
+    <string id="Settlements.Settlement.name.village_RU8_4" text="Ioryh-Much" />
+    <string id="Settlements.Settlement.name.village_S1_1" text="Vejdcholt" />
+    <string id="Settlements.Settlement.name.village_S1_3" text="Fiskvik" />
+    <string id="Settlements.Settlement.name.village_S2_1" text="Akrbi" />
+    <string id="Settlements.Settlement.name.village_S2_2" text="Jarnfel" />
+    <string id="Settlements.Settlement.name.village_S3_1" text="Enhbi" />
+    <string id="Settlements.Settlement.name.village_S3_2" text="Fiskbi" />
+    <string id="Settlements.Settlement.name.village_S4_1" text="Vatnbi" />
+    <string id="Settlements.Settlement.name.village_S4_3" text="Jarndał" />
+    <string id="Settlements.Settlement.name.village_S4_4" text="Skohdał" />
+    <string id="Settlements.Settlement.name.village_S5_1" text="Saŭdbi" />
+    <string id="Settlements.Settlement.name.village_S5_2" text="Fedał" />
+    <string id="Settlements.Settlement.name.village_U1_1" text="Umbar-Buš" />
+    <string id="Settlements.Settlement.name.village_U1_2" text="Umbar-Varh" />
+    <string id="Settlements.Settlement.name.village_U1_3" text="Umbar-Ciun" />
+    <string id="Settlements.Settlement.name.village_U1_4" text="Umbar-Much" />
+    <string id="Settlements.Settlement.name.village_U2_1" text="Džaks-Char" />
+    <string id="Settlements.Settlement.name.village_U2_2" text="Džaks-Bachr" />
+    <string id="Settlements.Settlement.name.village_U2_3" text="Fanał-Char" />
+    <string id="Settlements.Settlement.name.village_U2_4" text="Fanał-Lin" />
+    <string id="Settlements.Settlement.name.village_V1_1" text="Eoŭart" />
+    <string id="Settlements.Settlement.name.village_V1_2" text="Ecifurd" />
+    <string id="Settlements.Settlement.name.village_V1_3" text="Łamfard" />
+    <string id="Settlements.Settlement.name.village_V2_1" text="Ueałdcham" />
+    <string id="Settlements.Settlement.name.village_V2_2" text="Ekiertun" />
+    <string id="Settlements.Settlement.name.village_V3_1" text="Seałtburh" />
+    <string id="Settlements.Settlement.name.village_V3_2" text="Śvintun" />
+    <string id="Settlements.Settlement.name.village_V3_3" text="Biereŭjik" />
+    <string id="Settlements.Settlement.name.village_V4_1" text="Eldcholt" />
+    <string id="Settlements.Settlement.name.village_V4_2" text="Śvinmor" />
+    <string id="Settlements.Settlement.name.village_V4_3" text="Vulfcham" />
+    <string id="Settlements.Settlement.name.village_V5_1" text="Orecham" />
+    <string id="Settlements.Settlement.name.village_V5_2" text="Mercham" />
+    <string id="Settlements.Settlement.name.village_V6_1" text="Ryhiecham" />
+    <string id="Settlements.Settlement.name.village_V6_2" text="Neatcham" />
+    <string id="Settlements.Settlement.name.village_V6_3" text="Ŭjikcham" />
+    <string id="Settlements.Settlement.name.village_V7_1" text="Eołeja" />
+    <string id="Settlements.Settlement.name.village_V7_2" text="Vudetun" />
+    <string id="Settlements.Settlement.name.village_V7_3" text="Chvetłand" />
+    <string id="Settlements.Settlement.name.village_isengard_a" text="Kurunład" />
+    <string id="Settlements.Settlement.name.village_isengard_b" text="Tałat Kurunir" />
+    <string id="Settlements.Settlement.name.village_isengard_c" text="Atrad Anhren" />
+    <string id="Settlements.Settlement.name.village_isengard_d" text="Amon Ton" />
+    <string id="Settlements.Settlement.name.village_isengard_e" text="Nan Hvat" />
+    <string id="Settlements.Settlement.name.village_isengard_f" text="Hrot Morn" />
+    <string id="Settlements.Settlement.text.castle_village_A1_1" text="Tubilis lažyć na bierazie zatoki Čaras, jakuju Aserai kličuć Šeryz. Žychary vioski rybačać tut siarod uźbiarežnych vyspaŭ u pošukach tunca, sardzinaŭ i akułaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_A2_1" text="Sachiel staić na dalokaj uskrainie ziemlaŭ Aserajaŭ, u nievysokich harach Džabal Ašabi. Hety chrybiet zatrymlivaje daždžavyja chmary z mora Bachr Al-Jašym. Siudy dachodziać i musony z paŭdniovaha ŭschodu. Dziakujučy hetamu žychary źbirajuć vadu ŭ cysterny j palivajuć joju pali prosa j pšanicy." />
+    <string id="Settlements.Settlement.text.castle_village_A2_2" text="Asmait lažyć u zacišnym kutku horaŭ Džabal Ašabi, na poŭdzień ad jakich pačynajecca biaźmiežnaja pustelnia. Padčas redkich zalevaŭ žychary vioski źbirajuć vadu, što ściakaje z uzhorkaŭ, i palivajuć joju finikavyja palmy dy inšyja kultury." />
+    <string id="Settlements.Settlement.text.castle_village_A3_1" text="Chaty Ain Baliku hurtujucca vakoł studni ŭ šyrokaj dalinie, jakaja adździalaje ŭstup Džardžara ad horaŭ Džabal Tamar na zachadzie. Navakolnyja ziemli suchija, ale ŭviesnu tut vyrastaje dosyć travy dla hadoŭli koniej." />
+    <string id="Settlements.Settlement.text.castle_village_A3_2" text="Deir Chava staić na adkrytym viatram paŭdniovym uźbiarežžy mora, jakoje Aserai nazyvajuć Bachr Al-Jašymam. Vioska žyvie sa zdabyčy srebra ŭ kapalniach na suchich navakolnych uzhorkach. Za stahodździ raspracoŭki najbahaciejšyja žyły daŭno vyčarpalisia. Ale viaskoŭcy viedajuć sposaby zdabyvać kaštoŭny metał i ź biednaj rudy dy pilna zachoŭvajuć svaje sakrety." />
+    <string id="Settlements.Settlement.text.castle_village_A4_1" text="Miedeni lažyć u nizinie pamiž moram Bachr Al-Jašym i ŭstupam Džardžara. U prybiarežnych sadach viaskoŭcy vyroščvajuć finiki. Dla palivu biaruć vadu sa studniaŭ, a taksama staviać nievialikija płaciny ŭ vadzi — suchich račnych dalinach. Padčas karotkaha sezonu daždžoŭ hetyja płaciny zatrymlivajuć vadu, što ściakaje sa skałaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_A4_2" text="Kidnar lažyć u pojmie Damaru, tam, dzie raka prarazaje ŭstup Džardžara. Heta najbolš hustanasielenaja častka ziemlaŭ Aserajaŭ. Štohadovyja raźlivy pakidajuć tut uradlivy hlej, na jakim ziemlaroby vyroščvajuć finikavyja palmy." />
+    <string id="Settlements.Settlement.text.castle_village_A5_1" text="Džamaje staić na paŭdniovym bierazie mora, jakoje Aserai nazyvajuć Bachr Al-Jašymam, abo Niefrytavym Moram. Tutejšy klimat spryjaje aliŭkavym drevam: jany dobra rastuć navat pry karotkim sezonie daždžoŭ." />
+    <string id="Settlements.Settlement.text.castle_village_A6_1" text="Šybał Zumr staić na Nachr Al-Kalsie — Vapnavaj Race. Tut vada čystaja, hleba ŭradlivaja, i dobra raście zbožža. Ale krychu dalej na poŭdzień ziamla robicca biaspłodnaj i ščołačnaj. Tam vyžyvajuć tolki samyja tryvałyja kultury." />
+    <string id="Settlements.Settlement.text.castle_village_A7_1" text="Ukba lažyć na bierazie Pierasičnaha Mora. Žychary vioski źbirajuć daždžavuju vadu i ścioki z uzhorkaŭ, kab palivać pali i sady finikavych palmaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_A7_2" text="Bunkaz staić la vychadu ź vialikaj vadzi — suchoj račnoj daliny, jakaja adździalaje ŭstup Džardžara ad uzhorkaŭ Džabal Tamar. Viaskoŭcy kapajuć tut studni j palivajuć svaje aliŭkavyja hai hruntovaj vadoj." />
+    <string id="Settlements.Settlement.text.castle_village_A8_1" text="Tamnu staić kala vialikaj łahuny, adździelenaj ad Pierasičnaha Mora piasčanaj kasoj. Viaskoŭcy zdabyvajuć hlinu na płytkavodździ j pradajuć jaje tutejšym hančaram." />
+    <string id="Settlements.Settlement.text.castle_village_A9_1" text="Vioska-aazis Barychał lažyć u suchoj račnoj dalinie siarod plaskatych uzvyššaŭ ustupu Džardžara. Hety kraj najbolš słavicca końmi: ich paśviać na sakavitych viasnovych travach, jakija nienadoŭha pakryvajuć pustelniu." />
+    <string id="Settlements.Settlement.text.castle_village_EN3_1" text="Brynbuart staić na płato ŭ Drajatyčnych Horach. Na vysakahornych pašach dobra hadujecca žyvioła miascovych hornych parodaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_EN4_1" text="Brynmaŭr staić u šyrokaj dalinie Majzejadu, uzhorystaha kraju na ŭschodzie Imperyi. Niekali tut žyli kačeŭniki-pastuchi, i nazva vioski pachodzić ad ichnaha słova, jakoje aznačaje bujnuju rahatuju žyviołu." />
+    <string id="Settlements.Settlement.text.castle_village_EN5_1" text="Nanthłas lažyć u dalinie Nevisu, chałodnaj raki z pavolnaj płyńniu, što ŭpadaje ŭ voziera Łakonis. Tutejšaja ziamla prydatnaja dla vyroščvańnia šaŭkoŭnicy, jakuju vykarystoŭvajuć u vytvorčaści šoŭku." />
+    <string id="Settlements.Settlement.text.castle_village_EN6_1" text="Nantchalen staić na płato ŭ pieradhorjach Drajatyčnych Horaŭ. Ručai, što źbiahajuć z horaŭ, ahalili na schiłach pakłady soli, jakuju zdabyvajuć miascovyja žychary." />
+    <string id="Settlements.Settlement.text.castle_village_EN7_1" text="Bryndu lažyć na krajniaj poŭnačy Imperyi, adrazu na poŭdzień ad ledavikovych azioraŭ, viadomych jak Iltanskija Vołaki, dzie karabli pieraciahvajuć pamiž aziorami Łakonis i Tanizis. Kraj davoli redka zasieleny, ale na zialonych uzhorkach paśviacca vialikija statki bujnoj rahataj žyvioły." />
+    <string id="Settlements.Settlement.text.castle_village_EN7_2" text="Kojdmaŭr — adno z samych paŭnočnych sieliščaŭ Imperyi. Jahonaja nazva pachodzić ad «pierapravy» na Iltanskich Vołakach — sietki ledavikovych azioraŭ, dzie karabli pieraciahvajuć pa sušy pamiž aziorami Łakonis i Tanizis. Miascovyja žychary zdabyvajuć sol na bližejšych uzhorkach." />
+    <string id="Settlements.Settlement.text.castle_village_EN8_1" text="Majshvin staić la padnožža ŭstupu, krychu na poŭnač ad voziera Tanizis. Na chałodnym vilhotnym dnie daliny dobra raście lon." />
+    <string id="Settlements.Settlement.text.castle_village_EN8_2" text="Hlinchajarn lažyć u husta parosłaj lesam uzhorystaj miascovaści la paŭnočnaha kraju voziera Tanizis. Mnohija viaskoŭcy zajmajucca lesanarychtoŭkami: siakuć dub, buk i chvoju dla prodažu aziornym haradam." />
+    <string id="Settlements.Settlement.text.castle_village_ES1_1" text="Durtrak lažyć na dalokim uschodnim pamiežžy Imperyi. Pa druhi bok raki Ciahis pačynajucca ziemli, jakija ciapier naležać Chuzaickamu Chanstvu. Kraj zasušlivy, ale ŭ račnych ciaśninach i zacišnych łahčynach rastuć duby dy inšyja drevy. Ich chapaje dla nievialikaha lesanarychtoŭčaha promysłu." />
+    <string id="Settlements.Settlement.text.castle_village_ES2_1" text="Hortum — adna z samych addalenych viosak Imperyi, dzie havorać pa-kalradyjsku. Jana staić na raŭninach na paŭdniovy ŭschod ad voziera Tanizis, u cieni Akkanskich Uzhorkaŭ, za jakimi havorać tolki na Daršyjskaj i stepavych movach. Viaskoŭcy vyroščvajuć zbožža j pilnujuć, ci nie nabližajucca nalotniki z-za miažy." />
+    <string id="Settlements.Settlement.text.castle_village_ES2_2" text="Anh-Maŭz lažyć na paŭdniovych bierahach voziera Tanizis, u pamiežnych ziemlach za rakoj Ciahis. Hetaja Imperskaja kalonija, zasnavanaja ŭ bolš mirnyja časy, — centar vyroščvańnia šaŭkoŭnicy dla vytvorčaści šoŭku." />
+    <string id="Settlements.Settlement.text.castle_village_ES3_1" text="Burzum lažyć u vuzkaj dalinie pablizu siaredziny Majzejadu, pierasiečanaha płato na ŭschodzie Imperyi. Viaskoŭcy vyroščvajuć šaŭkoŭnicu j kormiać jaje liściem šaŭkapradaŭ. Atrymany šoŭk vysoka ceniać i vytančanyja Imperskija šlachcičy, i zahartavanyja kačeŭniki dy pamiežniki. Pieršyja šyjuć ź jaho pałacavyja ŭbory, a druhija nosiać pad pancyram jak dadatkovuju abaronu ad strełaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_ES3_2" text="Dur-Maŭz staić u nižniaj častcy vuzkaj daliny ŭ Majzejadzie, pierasiečanym płato na ŭschodzie Kalradyi. Na bližejšych uzhorkach zdabyvajuć srebra. Mienavita dziela jaho Imperyja ŭ minułyja stahodździ traciła stolki siłaŭ i srodkaŭ na zavajavańnie j abaronu hetych ziemlaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_ES4_1" text="Łuhnen — rybackaja vioska na paŭnočna-ŭschodnim uźbiarežžy Pierasičnaha Mora. Bližejšy zamak achoŭvaje adzin z hałoŭnych šlachoŭ praź sietku azioraŭ i salonych łahunaŭ, viadomuju jak Kalsi, — adzin z uvachodaŭ u ziemli Aserajaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_ES4_2" text="Nurn-Mad staić na race, jakuju Aserai nazyvajuć Nachr Al-Kalsam, Horkaj Rakoj, a žychary Imperyi — Kalsaj. Tut raka tolki što spuściłasia z prybiarežnych uzhorkaŭ i jašče nie dasiahnuła ščołačnych raŭninaŭ na paŭdniovym uschodzie. Navakolnyja ziemli dajuć dobryja ŭradžai zbožža." />
+    <string id="Settlements.Settlement.text.castle_village_ES5_1" text="Burz-Hłob staić nad rakoj Secis, na nievysokim pieravale, što viadzie praz uzhorki ŭ dalinu Łajkaryi. Viaskoŭcy źbirajuć hlinu na račnych bierahach dla hančarnych piečaŭ paŭdniovaj Imperyi." />
+    <string id="Settlements.Settlement.text.castle_village_ES6_1" text="Krymp-Burz staić z zachodniaha boku vialikaj Arnijanskaj Skały, što ŭzvyšajecca ŭ centry daliny Łajkaryi. Kažuć, hryfy, u honar jakich nazvali skału, niekali źlatalisia siudy pajadać cieły ludziej, jakija zahinuli na pracy ŭ tutejšych salanych kapalniach." />
+    <string id="Settlements.Settlement.text.castle_village_ES7_1" text="Taŭr-Burz lažyć na roŭnych zachodnich bierahach voziera Tanizis. Niekali tut žyli kačavyja plamiony, a ziamlu pačali apracoŭvać tolki niadaŭna. Imperskija kalanisty prykłali šmat namahańniaŭ, kab vyraścić šaŭkoŭnicu j naładzić hadoŭlu šaŭkapradaŭ. U hetym krai jana prynosić dobry prybytak." />
+    <string id="Settlements.Settlement.text.castle_village_ES8_1" text="Siereh-Nurn staić la viarchoŭjaŭ raki Secis, na płato, viadomym jak Majzejad. Na nahretych soncam raŭninach dobra raście pšanica." />
+    <string id="Settlements.Settlement.text.castle_village_K1_1" text="Usiek staić la padnožža Akkanskich Uzhorkaŭ, na ŭschodnich bierahach voziera Tanizis, jakoje Chuzaity nazyvajuć moram Tanaz. Viaskoŭcy, što jašče niadaŭna byli kačeŭnikami, hadujuć aviečak, viadomych svajoj doŭhaj tonkaj voŭnaj." />
+    <string id="Settlements.Settlement.text.castle_village_K1_2" text="Vioska Eśmie j navakolnyja viosački lažać za Akkanskimi Ŭzhorkami, uhłyb płato Deŭsah. Tut vydatnyja pašy dla statkaŭ Chuzaitaŭ i ichnych chaŭruśnikaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_K2_1" text="Akiser staić u paŭdniovaj častcy Akkanskich Uzhorkaŭ. Ziamla tut mocna razmytaja j parezanaja jarami dy łahčynami, na schiłach jakich ahalajucca žaleznyja žyły." />
+    <string id="Settlements.Settlement.text.castle_village_K3_1" text="Vioska Chakun mieścicca na viaršyni ŭstupu Akkanskich Uzhorkaŭ. Tutejšyja ludzi zdaŭna zdabyvali ŭ harach srebra, i Chuzaickija chany achvotna padtrymali hety promysieł, kali zavajavali kraj." />
+    <string id="Settlements.Settlement.text.castle_village_K4_1" text="Tepies staić nad prytokam Karakazu, raki, što ciače z poŭnačy ŭ voziera Tanaz, jakoje ŭ Imperyi zavuć Tanizisam. Kraj śpiecyjalizujecca na narychtoŭcy draŭniny: jaje spłaŭlajuć pa race i pradajuć aziornym haradam." />
+    <string id="Settlements.Settlement.text.castle_village_K5_1" text="Chimli staić u katłavinie płato Deŭsah. Choć bolšuju častku hodu kraj suchi, uzimku tut vypadaje śnieh, a ŭviesnu panuje biezdaraž. U łužynach, što zastajucca paśla rastavańnia śniehu i daždžoŭ, źbirajuć dobruju hlinu." />
+    <string id="Settlements.Settlement.text.castle_village_K6_1" text="Dzinar lažyć na krajniaj poŭnačy Chuzaickaha chaŭrusu, uzdoŭž raki Karakaz. Tutejšyja aviečki majuć niezvyčajna hustuju voŭnu: drevaŭ i ŭzhorkaŭ mała, i amal ništo nie baronić ich ad ledzianych zimovych viatroŭ, što dźmuć uzdoŭž zamierzłaj raki z paŭnočna-ŭschodniaha stepu." />
+    <string id="Settlements.Settlement.text.castle_village_K6_2" text="Karachalli lažyć na krajniaj poŭnačy Chuzaickaha chaŭrusu, u pamiežnych ziemlach, za jakija zmahajucca Sturhijcy. Choć zimy chałodnyja, viasnovyja travy — dobraja paša dla tutejšych aviečak, čyja hustaja voŭna baronić ich ad praniźlivych viatroŭ kraju." />
+    <string id="Settlements.Settlement.text.castle_village_K7_1" text="Simira lažyć na ŭschodzie płato Deŭsah, tam, dzie jano pačynaje spuskacca da biaźmiežnych uschodnich stepaŭ. Viaskoŭcy hadujuć karoŭ, zdolnych vytrymlivać i chałodnyja zimy, i haračaje leta." />
+    <string id="Settlements.Settlement.text.castle_village_S1_1" text="Naŭtbi staić na adkrytaj viatram paŭvyśpie Kačjar, pamiž zatokaj Varčah i Bjaliskim moram. Tryvałyja paŭnočnyja parody bujnoj rahataj žyvioły vyviedzienyja tak, kab charčavacca nizkimi travami siarod skałaŭ; u ciažkija časy ich padkormlivajuć marskimi vodaraściami." />
+    <string id="Settlements.Settlement.text.castle_village_S2_1" text="Linbi staić la vytoku raki Halcha, krychu na zachad ad voziera Łakonis. U hetym chałodnym daždžlivym krai viaskoŭcy vyroščvajuć lon u hrazkich dalinach pamiž uzhorkami." />
+    <string id="Settlements.Settlement.text.castle_village_S3_1" text="Kornbi staić na roŭnym ustupie nad zatokaj Varčah. Kraj chałodny, ale vada z uzhorkaŭ prynosić uradlivuju hlebu, i viaskoŭcy vyroščvajuć tryvałyja kultury, jak žyta i jačmień." />
+    <string id="Settlements.Settlement.text.castle_village_S3_2" text="Stodbi staić na pašach nad najvuziejšaj častkaj zatoki Varčah. Na ŭzvyššach paśviacca koni, časam pazirajučy ŭniz na handlovyja doŭhija karabli i rybackija łodki, što prapłyvajuć pad imi." />
+    <string id="Settlements.Settlement.text.castle_village_S4_1" text="Skinbi staić u šyrokaj lasistaj dalinie nad rakoj Halcha. Tutejšyja viaskoŭcy — umiełyja łoŭčyja: palujuć na kunic, lisic i trusoŭ dziela kaštoŭnaha futra, na jakoje jość vialiki popyt na poŭdni." />
+    <string id="Settlements.Settlement.text.castle_village_S4_2" text="Naŭtdał staić na travianistych uzhorkach pamiž Halchaj i Vastraj, dvuma małymi prytokami Mironu. Tutejšyja žychary pieravažna paśviać žyviołu j zhaniajuć čužyja statki. Jany zdaŭna robiać nabiehi na Imperskija pamiežnyja vioski na ŭschodzie j na Batanijcaŭ na zachadzie, a tyja adkazvajuć tym samym." />
+    <string id="Settlements.Settlement.text.castle_village_S5_1" text="Jarnbi — niadaŭniaja Sturhijskaja kalonija ŭ dzikim Irkarskim lesie na paŭnočny zachad ad voziera Łakonis. Viaskoŭcy pasialilisia tut dziela pušniny, ale źviarynu ŭžo pieravažna zahnali hłybiej u les, i ciapier jany vyroščvajuć lon u zabałočanaj lasnoj miascovaści." />
+    <string id="Settlements.Settlement.text.castle_village_S5_2" text="Vejdbi lažyć na paŭnočnaj uskrainie dzikaha Irkarskaha lesu, na paŭnočny zachad ad voziera Łakonis. Adsiul handlary vypraŭlajucca ŭ lasnuju hłuš dziela pušniny — hałoŭnaha bahaćcia poŭnačy. Im davodzicca tryvać choład, baranicca ad vaŭkoŭ i mieć spravu ź lasnymi narodami, to varožymi, to pryjaznymi." />
+    <string id="Settlements.Settlement.text.castle_village_S6_1" text="Naŭtfel — vioska žyviołavodaŭ na pieravale, jaki Batanijcy nazyvajuć Majnad Rafelem, abo Haroj Vajny, a ichnyja Imperskija j Sturhijskija susiedzi — Minadaram. Praź jaho prachodzić adzin z hałoŭnych šlachoŭ pamiž dzikaj poŭnačču j bolš zasielenymi ziemlami Imperyi. Hetym šlacham iduć i handlary, i nalotniki." />
+    <string id="Settlements.Settlement.text.castle_village_S7_1" text="Vikbi staić na Iltanskich Vołakach — sietcy ledavikovych azioraŭ pamiž aziorami Łakonis i Tanizis. Pa aziorach płavajuć doŭhija karabli, a pamiž imi sudny pieraciahvajuć pa sušy. Na płytkavodździ viaskoŭcy łoviać sietkami drobnych kalučych akunioŭ i rakaŭ, sušać ich i pradajuć padarožnikam." />
+    <string id="Settlements.Settlement.text.castle_village_V1_1" text="Meartun staić la nievialikaj zatoki, jakaja złučajecca ź vialikaj zatokaj Čaras. Hetaja ciopłaja paŭdniovaja ziamla prydatnaja dla vyroščvańnia aliŭkavych drevaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_V2_1" text="Kornstede staić u ciopłych lasistych ziemlach la źvilistaj raki Trand. Hety kraj, bahaty pšanicaj i niekali serca Imperyi, ciapier staŭ centram Vlandyjskaha haspadarstva." />
+    <string id="Settlements.Settlement.text.castle_village_V2_2" text="Chenhestun staić la vyhibu źvilistaj raki Trand, niedaloka ad pieravału praź Biskanskija Ŭzhorki da mora. Viaskoŭcy vyroščvajuć aliŭki na ciopłych suchich schiłach uzhorkaŭ, źviernutych uhłyb sušy." />
+    <string id="Settlements.Settlement.text.castle_village_V3_1" text="Fischam staić la ŭskrajku mysa Fał, krychu na poŭdzień ad vuścia raki Trand. Viaskoŭcy vychodziać daloka ŭ mora da bahatych treskaj vodmielaŭ, jakija abmyvaje chałodnaja płyń z poŭnačy." />
+    <string id="Settlements.Settlement.text.castle_village_V4_1" text="Chorscham staić la nievialikaj chutkaj raki, što ściakaje z horaŭ Rennaŭd i napaŭniaje voziera Akspuł. Na schiłach zroblenyja terasy dla vinahradu. Jon daje hustoje nasyčanaje vino, jakoje zamožnyja ludzi pjuć ź miodam i hvaździkaj, a prosty lud — z vadoj." />
+    <string id="Settlements.Settlement.text.castle_village_V5_1" text="Fłeakscham staić la chałodnych imhlistych vodaŭ kala paŭvyspy Ebor. Nizinnyja ziemli z paŭnočnaha boku Eboru prydatnyja dla vyroščvańnia lonu." />
+    <string id="Settlements.Settlement.text.castle_village_V5_2" text="Eofield lažyć pad vysokimi chrybtami paŭvyspy Ebor, krychu ŭkryty ad praniźlivych paŭnočna-zachodnich viatroŭ. Viaskoŭcy zdabyvajuć u hornych ručajach tonkuju śvietłuju hlinu, bahatuju łuščakom i palavym špatam." />
+    <string id="Settlements.Settlement.text.castle_village_V6_1" text="Kaleŭs lažyć na imhlistaj prybiarežnaj raŭninie na poŭdzień ad zatoki Varčah. Viaskoŭcy havorać na sumiesi Vlandyjskaj, Sturhijskaj i Batanijskaj movaŭ. U tutejšych nizinach jany vyroščvajuć lon." />
+    <string id="Settlements.Settlement.text.castle_village_V6_2" text="Chuntcham staić pamiž zatokaj Varčah i chrybtami paŭvyspy Ebor. Viaskoŭcy łoviać u pastki babroŭ i norak na ŭzhorkach, a časam palujuć na ciuleniaŭ u vodach zatoki." />
+    <string id="Settlements.Settlement.text.castle_village_V7_1" text="Feldcham staić pasiarod daliny Trandu, u sercy Kalradyi. Viaskoŭcy sadziać aliŭkavyja drevy na schiłach uzhorkaŭ." />
+    <string id="Settlements.Settlement.text.castle_village_isengard_a" text="Vioska kala zamka Izienhard." />
+    <string id="Settlements.Settlement.text.town_isengard" text="Ćviardynia Izienhard, uładańnie Sarumana Biełaha." />
+    <string id="Settlements.Settlement.text.village_A1_1" text="Tašeba lažyć na zachodnim uźbiarežžy mora Bachr Al-Jašym. Tutejšyja vody bolšuju častku hodu zacišnyja j spakojnyja. Rybaki vychodziać siudy pa tunca j sardzinaŭ." />
+    <string id="Settlements.Settlement.text.village_A1_2" text="Bak lažyć krychu ŭhłyb macieryka ad mora Bachr Al-Jašym, pad vialikaj hranitnaj skałoj Džabal Tamar. Marskija viatry prynosiać na tutejšyja ŭzvyššy akurat stolki daždžoŭ, kab možna było vyroščvać aliŭkavyja drevy." />
+    <string id="Settlements.Settlement.text.village_A1_3" text="Fanab staić na nizkim mysie pamiž zatokaj, jakuju Aserai nazyvajuć Šeryzam, i ŭnutranym moram Bachr Al-Jašym. Marskija viatry prynosiać akurat stolki daždžoŭ, kab tut mahli raści aliŭkavyja drevy." />
+    <string id="Settlements.Settlement.text.village_A1_4" text="Chiblet staić la padnožža hranitnaj skały Džabal Tamar. Daždžavuju vadu, jakaja źbirajecca ŭ raskolinach, advodziać u viaskovyja sady finikavych palmaŭ." />
+    <string id="Settlements.Settlement.text.village_A2_1" text="Łamiesa lažyć siarod adkrytych raŭninaŭ i nievialikich suchich akacyjevych lasoŭ na ŭschodnim uźbiarežžy mora Bachr Al-Jašym. Na tutejšych pašach hadujuć adnych z najkaštoŭniejšych koniej Aserajaŭ." />
+    <string id="Settlements.Settlement.text.village_A2_2" text="Abu Chich staić na race Nachr Al-Kals, niepadalok ad jaje biaspłodnych paŭdniovych nizoŭjaŭ. Navakolnyja ziemli — kolišniaje aziornaje dno. Hleba tut užo robicca ščołačnaj i nieŭradlivaj, ale finikavyja palmy jašče dobra rastuć." />
+    <string id="Settlements.Settlement.text.village_A2_3" text="Choka lažyć na krajnim uschodzie ziemlaŭ Aserajaŭ, na race Cyjahis. Vakoł raskinuŭsia pustelny step. Bolšuju častku hodu tut amal ničoha nia raście, aproč chmyźniaku, ale ŭviesnu ziamla pakryvajecca travoj i kvietkami j robicca vydatnaj pašaj dla koniej." />
+    <string id="Settlements.Settlement.text.village_A3_1" text="Aba staić na ŭskrainie hłybokaj pustelni, la padnožža ŭnutranaha boku ŭstupu Džardžara. Vada z uzhorkaŭ zatrymlivajecca tut pad ziamloj i ŭtvaraje krynicy, jakija padtrymlivajuć aazis. Na palach i ŭ sadach dobra raście pšanica." />
+    <string id="Settlements.Settlement.text.village_A3_2" text="Chunab lažyć u adnoj z vadzi — suchich dalinaŭ pad stałovymi ŭzvyššami ŭstupu Džardžara, raźjedzienymi vietram i vadoj. Viaskoŭcy hadujuć koniej na sakavitaj travie, jakaja ŭviesnu nienadoŭha pakryvaje schiły." />
+    <string id="Settlements.Settlement.text.village_A3_3" text="Bir Seif vyras vakoł studniaŭ i vadazbornych basejnaŭ na ŭstupie Džardžara. Viaskoŭcy kapajuć hlinu da niehłybokaha płasta hruntovych vodaŭ i pradajuć jaje hančaram Nachasy." />
+    <string id="Settlements.Settlement.text.village_A4_1" text="Kabłab staić la šyrokaj zatoki na paŭdniovym uźbiarežžy Pierasičnaha Mora. Nizkija bierahi zručnyja dla salanych basejnaŭ, u jakich vyparvajuć marskuju vadu." />
+    <string id="Settlements.Settlement.text.village_A4_2" text="Musum mieścicca kala ŭschodniaha ŭźbiarežža Bachr Al-Jašymskaha mora, dzie pustelni Aserajaŭ sastupajuć miesca pustelnamu stepu z raskidanymi akacyjami i chmyźniakami. Žychary vioski kapajuć studni, kab palivać svaje hai finikavych palmaŭ." />
+    <string id="Settlements.Settlement.text.village_A4_3" text="Kuka staić la padnožža hrady nievysokich uzhorkaŭ na ŭschod ad mora Bachr Al-Jašym. Tut pustelni Aserajaŭ pierachodziać u suchi step ź redkimi akacyjami j chmyźniakom. Viaskoŭcy kapajuć studni, kab palivać hai finikavych palmaŭ." />
+    <string id="Settlements.Settlement.text.village_A4_4" text="Doka — rybackaja vioska na mory Bachr Al-Jašym. Viaskoŭcy vychodziać na felukach łavić akunioŭ, jakija časam vyrastajuć da čałaviečaha rostu. Jany pilnujuć marskich krakadziłaŭ, što žyvuć u miascovych zatokach i bałotach i spaborničajuć ź imi za ŭłoŭ." />
+    <string id="Settlements.Settlement.text.village_A5_1" text="Machłoŭł staić u šyrokaj dalinie pamiž ustupam Džardžara j uzhorkami Džabal Ašab, u pustelnym stepie na paŭdniovy ŭschod ad mora Bachr Al-Jašym. Hruntovaj vady chapaje tolki na ŭradžaj dla ŭłasnaha pražytku. A zarablaje vioska na hadoŭli koniej: paśla viasnovych daždžoŭ na ŭzhorkach Džabal Ašabi vyrastaje bahataja trava." />
+    <string id="Settlements.Settlement.text.village_A5_3" text="Vałtas staić la Bachr Al-Jašymu, Niefrytavaha Mora, u nizinach, dobra prydatnych dla vyroščvańnia lonu." />
+    <string id="Settlements.Settlement.text.village_A6_1" text="Midžait lažyć pablizu vuścia Damaru, dzie raka ŭpadaje ŭ mora Bachr Al-Jašym. Jana pakidaje tut bahatyja hleistyja nanosy, dziakujučy jakim hety kraj — adzin z samych uradlivych u ziemlach Aserajaŭ." />
+    <string id="Settlements.Settlement.text.village_A6_2" text="Chamošavat lažyć u nizoŭjach Damaru, niedaloka ad jahonaha vuścia ŭ mory Bachr Al-Jašym. Raka pakidaje tut bahatyja hleistyja nanosy, dziakujučy jakim hety kraj — adzin z samych uradlivych u ziemlach Aserajaŭ." />
+    <string id="Settlements.Settlement.text.village_A6_3" text="Džachasim staić na paŭdniovym bierazie mora, jakoje Aserai nazyvajuć Bachr Al-Jašymam. Ciopłyja vody bahatyja tuncom, piełamidaj, sardzinami dy inšaj rybaj." />
+    <string id="Settlements.Settlement.text.village_A6_4" text="Nachłan staić u pojmie Damaru, dzie raka prarazaje ŭstup Džardžara. Štohadovyja raźlivy pakidajuć na palach śviežy hlej, i ziamla daje bahatyja ŭradžai pšanicy." />
+    <string id="Settlements.Settlement.text.village_A7_1" text="Vadar lažyć siarod skalistych vadzi na ŭnutranym krai ŭstupu Džardžara. Dalej pačynajucca biaspłodnyja žvirovyja raŭniny j vydmy. Uzimku j uviesnu chmary z mora Bachr Al-Jašym pralivajuć tut apošnija daždžy. Ich chapaje, kab vyraścić travu na pašu dla koniej." />
+    <string id="Settlements.Settlement.text.village_A7_2" text="Bait Chacif staić u pojmie Damaru, dzie raka prarazaje ŭstup Džardžara. Kamianistaja hleba ŭskładniaje palivańnie paloŭ, zatoje viasnovyja pašy na ŭzhorkach dobra kormiać koniej." />
+    <string id="Settlements.Settlement.text.village_A7_3" text="Mabvaz staić nad Damaram, jaki vichlaje siarod stałovych uzvyššaŭ ustupu Džardžara. Na ŭradlivym hlei ŭ račnoj pojmie viaskoŭcy vyroščvajuć pšanicu dy inšyja kultury." />
+    <string id="Settlements.Settlement.text.village_A7_4" text="Załm staić kala Vypalenych Bramaŭ, dzie Damar vychodzić z pustelni Nachasa j pačynaje prarazać ustup Džardžara. Pryniesieny rakoj hlej spryjaje bahatym uradžajam pšanicy." />
+    <string id="Settlements.Settlement.text.village_A8_1" text="Eźbet Nachuł staić na skalistym vystupie nad moram, jakoje Aserai nazyvajuć Bachr Al-Jašymam, abo Niefrytavym Moram. U skałach źbirajecca hruntovaja vada. Viaskoŭcy zdabyvajuć jaje sa studniaŭ i palivajuć pšaničnyja pali." />
+    <string id="Settlements.Settlement.text.village_A8_2" text="Abhan staić la nievialikaj łahuny na paŭdniovych bierahach Bachr Al-Jašymu, Niefrytavaha Mora. Viaskoŭcy łoviać tut tunca, sardzinaŭ, piełamidu i akułaŭ." />
+    <string id="Settlements.Settlement.text.village_EN1_1" text="Kumchajarn lažyć na vuzkim ustupie pamiž rakoj Miron i haroj Arakatas, najvyšejšaj viaršyniaj Drajatyčnych Horaŭ. Viaskoŭcy — umiełyja šachtary, što zdabyvajuć žaleznuju rudu ŭ bližejšym abryvie." />
+    <string id="Settlements.Settlement.text.village_EN1_2" text="Dołven lažyć u vuzkaj dalinie pad vysokim chrybtom Drajatyčnych Horaŭ. Hornyja ručai zmyvajuć uradlivuju hlebu sa schiłaŭ, i hety kraj staŭ adnym z hałoŭnych pastaŭnikoŭ zbožža Imperskaj poŭnačy." />
+    <string id="Settlements.Settlement.text.village_EN1_3" text="Aberlin — cichaja rybackaja vioska ŭ Dzijatmskaj zatocy, na krajnim zachadzie voziera Łakonis. Viaskoŭcy łoviać ščupakoŭ u hłybokich vodach zatoki." />
+    <string id="Settlements.Settlement.text.village_EN1_4" text="Majsven lažyć u dalinie Drajatyčnych Horaŭ. Niahledziačy na chałodnyja zimy, uradlivaja hleba robić hety kraj adnym z hałoŭnych pastaŭnikoŭ zbožža paŭnočnaj Imperyi." />
+    <string id="Settlements.Settlement.text.village_EN2_1" text="Aberhłas lažyć la ŭvachodu ŭ Dzijatmskuju zatoku, na krajnim zachodnim bierazie voziera Łakonis. Tutejšyja žychary žyvuć u dastatku dziakujučy łoŭli aziornych ščupakoŭ i asiatroŭ." />
+    <string id="Settlements.Settlement.text.village_EN2_2" text="Nant Aryjan staić siarod łuhoŭ u paŭnočnych pieradhorjach Drajatyčnych Horaŭ. Schiły bližejšych uzhorkaŭ pranizanyja šachtami. Ich raspracoŭvajuć užo stahodździami, ale rudy jašče chapaje. Kab zdabyć ź jaje srebra, šachtary karystajucca roznymi chitrymi pryjomami." />
+    <string id="Settlements.Settlement.text.village_EN2_3" text="Brynkoch staić na bierahach Nevisu, chałodnaj raki z pavolnaj płyńniu, što ŭpadaje ŭ voziera Łakonis. Bujnuju rahatuju žyviołu hadujuć na miescy kolišnich zabałočanych lasoŭ, ciapier asušanych i pieratvoranych u łuhi." />
+    <string id="Settlements.Settlement.text.village_EN3_1" text="Dałhoch staić na bierazie Aftysu, abo Voka, — hłybokaha voziera va ŭzhorystym krai na poŭdzień ad Drajatyčnych Horaŭ. Tut raście pšanica, napojenaja bahatymi paŭnočnymi daždžami. Pavodle padańnia, niekali tut było śviacilišča staražytnych Pałajcaŭ, jakija vieryli, što voziera — brama ŭ inšy śviet." />
+    <string id="Settlements.Settlement.text.village_EN4_1" text="Brynkelin staić u dalinie siarod nievysokich chrybtoŭ Drajatyčnych Horaŭ. Tut hadujuć bujnuju rahatuju žyviołu jašče z dakalradyjskich časoŭ. Miascovyja małako j masła achvotna kuplajuć handlary j padarožniki, što prachodziać praz hety kraj." />
+    <string id="Settlements.Settlement.text.village_EN5_3" text="Vaŭnfaŭr lažyć pad chrybtom vapniakovych skałaŭ u Majzejadzie, uzhorystym krai ŭ sercy Imperyi. Travianistyja schiły dobra padychodziać dla hadoŭli aviečak." />
+    <string id="Settlements.Settlement.text.village_ES1_1" text="Nurn-chaj staić siarod sietki rekaŭ, azioraŭ i łahunaŭ, viadomaj jak Kalsi. Dalej na ŭschod ziamla robicca ščołačnaj i biaspłodnaj, ale tut pojmy paralelnych rekaŭ Kalsa i Ciahis dazvalajuć vyroščvać pšanicu." />
+    <string id="Settlements.Settlement.text.village_ES1_2" text="Burz-Sałt staić siarod sietki rekaŭ i azioraŭ Kalsi, la pamiežža Aserajaŭ. Viaskoŭcy zdabyvajuć sol z łahuny na zachadzie — kolišniaj zatoki Pierasičnaha Mora, adrezanaj piasčanaj kasoj. Mnohija žychary Kalradyi paźbiahajuć hetych nizinaŭ, bo ličać pavietra ciažkim i smurodnym, ale tutejšyja ludzi hanaracca svajoj słužbaj na varcie suprać Aserajaŭ." />
+    <string id="Settlements.Settlement.text.village_ES1_3" text="Snahador staić krychu na poŭnač ad raki Kalsa, akurat pierad tym, jak jana ŭvachodzić u sietku azioraŭ, ručajoŭ i łahunaŭ na pamiežžy Aserajaŭ. Tutejšyja žychary vyvieli parodu aviečak, zdolnych karmicca bałotnymi travami." />
+    <string id="Settlements.Settlement.text.village_ES1_4" text="Anhburz lažyć la łahuny — kolišniaj častki Pierasičnaha Mora, jakuju niadaŭna adździaliła piasčanaja kasa. Viaskoŭcy vybirajuć hlinu z dna ručajoŭ i pradajuć jaje hančaram Danustyki dy inšych bližejšych haradoŭ." />
+    <string id="Settlements.Settlement.text.village_ES2_1" text="Vioska Huł-Sałt staić la vuścia Secisu, akurat pierad tym, jak raka dzielicca na try rukavy i ŭtvaraje dalinu Trypatamiju. Viaskoŭcy ŭładkavali salanyja basejny la miesca, dzie estuaryj Secisu złučajecca ź Pierasičnym Moram." />
+    <string id="Settlements.Settlement.text.village_ES2_2" text="Nurn-Chot staić na Harei, najpaŭdniovym prytoku Secisu ŭ dalinie Trypatamii. Ciomnaja, dobra ŭvilhotnienaja hleba robić hety kraj adnym z hałoŭnych pastaŭnikoŭ zbožža Imperyi." />
+    <string id="Settlements.Settlement.text.village_ES2_3" text="Sereh-Chad staić la viarchoŭjaŭ raki Kalsa, na ciopłych prybiarežnych uzhorkach paŭdniovaj Imperyi. Ciomnaja, dobra ŭvilhotnienaja hleba robić hety kraj adnym z hałoŭnych pastaŭnikoŭ zbožža Imperyi." />
+    <string id="Settlements.Settlement.text.village_ES3_1" text="Roch-Burz staić u roŭnaj paŭdniovaj častcy Łajkaryjskaj raŭniny. Hetaja ziamla słaviłasia końmi jašče da prychodu Imperyi. Tut hadavali skakunoŭ dla Łajkaryjskich vieršnikaŭ, jakija razhramili niekalki Kalradyjskich vojskaŭ, pierš čym urešcie byli pieramožanyja i ŭvajšli ŭ Imperskuju końnicu." />
+    <string id="Settlements.Settlement.text.village_ES3_2" text="Naerchad staić tam, dzie raŭniny Łajkaryi pastupova ŭzdymajucca da padnožža Arnijanskaj Skały. Jana atrymała nazvu ad hryfaŭ, što siadziać na jaje ŭciosach i nazirajuć za imhlistymi raŭninami ŭnizie. Katłaviny ŭ cieni skały zastajucca vilhotnymi bolšuju častku hodu i dobra padychodziać dla vyroščvańnia lonu." />
+    <string id="Settlements.Settlement.text.village_ES4_1" text="Burznar staić na nievysokim chrybcie pasiarod Łajkaryjskaj raŭniny. Hety kraj kamianisty j nieŭradlivy, ale chmyźniak u dalinach daje korm aviečkam." />
+    <string id="Settlements.Settlement.text.village_ES4_2" text="Naer-Maŭz lažyć u vuzkim kańjonie pamiž Arnijanskaj Skałoj i dalinaj voziera Aftys. U prachałodnym cieni ŭzhorkaŭ rastuć vysokija drevy, i viaskoŭcy narychtoŭvajuć chvoju dla prodažu na budaŭnictva." />
+    <string id="Settlements.Settlement.text.village_ES4_3" text="Morach lažyć na ŭschodzie Łajkaryjskaj raŭniny. Ziamla tut pastupova ŭzdymajecca i atrymlivaje bolš daždžoŭ, čym inšyja častki raŭniny. Bahatyja pašy zrabili hety kraj prydatnym dla hadoŭli koniej jašče da prychodu Imperyi." />
+    <string id="Settlements.Settlement.text.village_ES5_1" text="Hortnar lažyć na šyrokich raŭninach na poŭdzień ad voziera Tanizis. Tut dobryja pašy dla aviečak. Ale kraj spustašajuć Imperskija ŭciekačy, dzikija vieršniki Elefteroi j stepavyja kačeŭniki, tamu viaskoŭcy navučylisia pilna achoŭvać svaje statki." />
+    <string id="Settlements.Settlement.text.village_ES5_2" text="Dur-Sałt lažyć la paŭdniovaha kraju voziera Tanizis. Pablizu jość pakłady soli, a salonyja krynicy časam prabivajucca na pavierchniu, padtrymlivajučy padańnie, što niekali tut była brama da padziemnaha mora, nasielenaha pryvidami." />
+    <string id="Settlements.Settlement.text.village_ES5_3" text="Anhnaŭr staić na nievysokim pieravale pamiž Taniziskaj raŭninaj i dalinaj raki Kalsa. Na schiłach z boku Kalsy viaskoŭcy zdabyvajuć sol z pakładaŭ pad chrybtami." />
+    <string id="Settlements.Settlement.text.village_ES6_1" text="Huł-Hłob lažyć pad hipsavymi abryvami nad Secisam. Drobnyja čaścinki hleby zmyvajucca z uzhorkaŭ da raki j utvarajuć lipkuju hlinu. Jaje vysoka ceniać hančary Imperskaha poŭdnia." />
+    <string id="Settlements.Settlement.text.village_ES6_2" text="Hort-Nurn lažyć uzdoŭž spakojnaj raki Secis. Na tutejšych nievysokich uzhorkach źbirajuć bahatyja ŭradžai zbožža dla Imperyi." />
+    <string id="Settlements.Settlement.text.village_ES6_3" text="Naerhur lažyć siarod nievialikich, ale stromkich chrybtoŭ pamiž Arnijanskaj Skałoj i dalinaj Arysu. Tutejšyja ludzi paśviać aviečak i słaviacca suchim salonym syram z kmienam." />
+    <string id="Settlements.Settlement.text.village_ES7_3" text="Huł-Nurn staić na zachodnich bierahach voziera Tanizis. Hety nizinny kraj dobra prydatny dla vyroščvańnia lonu." />
+    <string id="Settlements.Settlement.text.village_EW1_1" text="Hondarskaja vioska" />
+    <string id="Settlements.Settlement.text.village_EW1_2" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW1_3" text="Nideon staić na nizkim bierazie la vyhibu raki Zijos, u cieni hary Erytrys, składzienaj z hłybinnych mahmatyčnych parodaŭ. Na spadzistych schiłach nad račnoj dalinaj vyroščvajuć vinahrad dla vina." />
+    <string id="Settlements.Settlement.text.village_EW2_2" text="Hondarskaja vioska" />
+    <string id="Settlements.Settlement.text.village_EW2_3" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW2_4" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW3_2" text="Schavany post rejndžaraŭ" />
+    <string id="Settlements.Settlement.text.village_EW3_4" text="Hondarskaja vioska" />
+    <string id="Settlements.Settlement.text.village_EW4_1" text="Ost Anhlebed — davoli vialikaje miastečka i vartavy post pry Amon Anhlebedzie, adnym z najvažniejšych syhnalnych vohniščaŭ Hondara. Sielišča akružanaje ŭradlivymi ziemlami j lažyć pablizu adnoj ź Piaci Rekaŭ Lebieninu. Jano kvitnieje dziakujučy ziemlarobstvu i vyhadnamu raźmiaščeńniu na darohach, što złučajuć Piełarhir ź inšymi krajami." />
+    <string id="Settlements.Settlement.text.village_EW4_3" text="Tumładen słužyŭ prytułkam dla mirnych žycharoŭ, jakija ŭciakali z zachoplenaha Karsarami Piełarhiru." />
+    <string id="Settlements.Settlement.text.village_EW4_4" text="Linchir — davoli vialiki horad na abodvuch bierahach Hiłrainu, adnoj ź Piaci Rekaŭ Lebieninu. Farmalna horad naležyć Dor-en-Erniłu — kniastvu, jakim kiruje kniaź Doł Amratu. Adnak jon ciesna źviazany ź Lebieninam, i praź jaho prachodzić važnaja pieraprava pamiž zachodnim uźbiarežžam i dalinaj Anduinu." />
+    <string id="Settlements.Settlement.text.village_EW5_1" text="Hondarskaja rybackaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW5_2" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW5_3" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW6_1" text="Hondarskaja rybackaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW6_3" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW6_4" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW7_1" text="Nievialikaja ŭmacavanaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW7_2" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW7_3" text="Hondarskaja vioska." />
+    <string id="Settlements.Settlement.text.village_EW8_1" text="Jafel słavicca pa ŭsim Hondary adnymi z najlepšych vinahradnikaŭ u paŭdniovych ziemlach. Dziakujučy marskomu klimatu la zatoki Bełfałas na schiłach dobra rastuć vinahradniki, zakładzienyja terasami. Ichnyja viny zdaŭna ŭpryhožvali stały namieśnikaŭ Hondara, a ciapier — i samoha karala Elesara. Jafelskija viny nastolki vydatnyja, što, pavodle čutak, navat Elfy addajuć im pieravahu pierad vinami ŭłasnaha narodu, choć nichto ź ich adkryta ŭ hetym nie pryznajecca. Vioska składajecca ź siadzibaŭ vinarobaŭ, vinačavilniaŭ i sklapoŭ, vysiečanych u schiłach. Na nievialikuju kirmašovuju płošču pryjaždžajuć handlary z Doł Amratu j Piełarhiru, kab nabyć vino ŭ bočkach. Vinny handal prynios Jafelu bahaćcie. Kamiennyja budynki tut bolš vytančanyja za zvyčajnyja viaskovyja chaty: ich upryhožvajuć arki, a mury staranna dahladajuć." />
+    <string id="Settlements.Settlement.text.village_EW8_2" text="Partłan staić pry źlićci rekaŭ. Tutejšyja ziemlaroby zabiaśpiečvajuć susiednija sieliščy charčami. Reki štohod pakidajuć na palach uradlivyja nanosy, tamu tut dobra rastuć zbožža, harodnina j pładovyja drevy. Asabliva bahatyja letnija ŭradžai: u ciopłuju paru vioska słavicca śviežaj sadavinaj i harodninaj. Ścipłyja chaty z dreva j kamieniu hurtujucca vakoł zbožžavaha młyna, jaki krucić račnaja płyń. Dalej va ŭsie baki ciahnucca łapiki paloŭ. Praź nievialiki brod na Łaharduinie prachodzić šlach z prybiarežnych sieliščaŭ uhłyb uzhorystych ziemlaŭ, tamu padarožniki časam spyniajucca ŭ Partłanie. Vioska padtrymlivaje ciesnyja suviazi z Ost Arndyram i rehularna pastaŭlaje charčy jahonamu harnizonu j ramieśnikam." />
+    <string id="Settlements.Settlement.text.village_EW8_3" text="Jaŭład raskinuŭsia na spadzistych schiłach siarod załatych pšaničnych paloŭ. Kali z zatoki dźmie viecier, jany chvalujucca, niby mora. Viaskoŭcy vyroščvajuć tryvałyja hatunki pšanicy, jakim dobra pasuje ŭmierany klimat Pinat Hielinu. Zbožža tut takoj jakaści, što piekary Ost Arndyru mienavita jamu prypisvajuć vydatny smak svajho chleba. U centry vioski stajać vialikija humny j śvirany: tam pšanicu małociać i zachoŭvajuć pierad adpraŭkaj. Tutejšyja ziemlaroby ludzi ścipłyja, ale hanaracca tym, što ichnaje zbožža kormić značnuju častku navakolnaha kraju. Budynki prostyja j tryvałyja, raźličanyja na niekalki pakaleńniaŭ: kamiennyja padmurki, draŭlanyja vierchnija pavierchi, sałamianyja strechi. U žnivo siudy prychodziać sezonnyja pracaŭniki z susiednich viosak. A supolnaje śviatkavańnie dažynak ličycca adnym z najlepšych śviataŭ va ŭsim Pinat Hielinie." />
+    <string id="Settlements.Settlement.text.village_EW9_1" text="Bar Elir słavicca najŭradliviejšaj hlebaj va ŭsim Łamedonie. Heta dar rekaŭ, jakija źlivajucca tut i štohod pakidajuć na palach bahatyja nanosy. Kala ichnaha złučeńnia raskinulisia šmatlikija siadziby j śvirany, a mocnaja płyń krucić vadzianyja młyny. U paŭnočnym Łamedonie pieravažna hadujuć aviečak, a tut intensiŭna apracoŭvajuć ziamlu: vyroščvajuć pšanicu, jačmień, harodninu j pładovyja drevy. Uradžaj idzie ŭ Kalembeł i papaŭniaje charčovyja zapasy Doł Amratu. U rekach bahata presnavodnaj ryby. Jana asabliva cenicca ŭ prybiarežnych haradach, dzie rybaki Bar Eliru pradajuć svoj ułoŭ. Na siaŭbu j žnivo siudy prychodziać sezonnyja pracaŭniki ź mienš uradlivych ziemlaŭ, i zvyčajna spakojnaja vioska ažyvaje. Pry źlićci rekaŭ staić staražytny kamienny most, mahčyma, jašče Numienorskaj pabudovy. Pa im prachodzić uschodniaja daroha da Piełarhiru. Uradlivaja ziamla pryniesła Bar Eliru zamožnaść, tamu jahonyja budynki bolš hruntoŭnyja za zvyčajnyja viaskovyja chaty. Jość tut i niekalki panskich majontkaŭ zamožnych ziemleŭłaśnickich rodaŭ, jakija prysiahnuli panu Anhbaru ŭ Kalembele." />
+    <string id="Settlements.Settlement.text.village_EW9_2" text="Łathobeł — nievialikaja, ale tryvałaja vioska na hałoŭnym paŭnočnym šlachu ŭ Łamedon. Mienavita tut padarožniki, što spuskajucca z hornych pieravałaŭ, upieršyniu bačać uradlivyja daliny ŭnizie. Budynki z kamieniu j dreva typovyja dla Hondarskaha vysakahorja: stromkija dachi dobra advodziać daždžavuju vadu, a toŭstyja ścieny baroniać ad zimovych viatroŭ ź Biełych Horaŭ. U čas Vajny Piarścionka Łathobeł zachapili Karsary Ŭmbaru. Adsiul jany pahražali darozie da Kalembełu, i mnohija žychary ŭciakli ŭ ćviardyniu svajho pana. U centry vioski staić niezvyčajna vialikaja dla takoha małoha sielišča karčma. Tut sustrakajucca miascovyja žychary j padarožniki, jakija adpačyvajuć pierad apošnim adrezkam šlachu da stalicy kraju. Paśla taho jak Arahorn i Vojska Miortvych vyzvalili viosku, ludzi viarnulisia adbudoŭvać svaje damy. Ale pamiać pra zachop žyvie: žychary dahetul naściarožana pahladajuć na paŭdniovyja darohi. Na navakolnych schiłach lažać nievialikija haspadarki j aviečyja pašy. Ichnaja voŭna padtrymlivaje słavu Łamedonu jak adnaho z centraŭ jaje vytvorčaści." />
+    <string id="Settlements.Settlement.text.village_EW9_3" text="Dynadab — uvasableńnie cichaha j stojkaha noravu žycharoŭ uzhorkaŭ Łamedonu. Małaja viosačka tulicca siarod pakatych schiłaŭ, dzie pastuchi pakaleńniami paśviać statki. Ład žyćcia tut amal nie źmianiŭsia z časoŭ da zasnavańnia Numienoru. Navat u vajennuju vichuru vioska zastavałasia adnosna biaśpiečnaj, choć straty nie abminuli j jaje. U Dzień biaź Śvitanku, kali cień Saŭrona nakryŭ Hondar, zahinuŭ tutejšy žychar Fuiryjon. Dla hetaj zhurtavanaj supolnaści jahonaja śmierć — rana, što nijak nie zahoicca. Chaty Dynadabu hurtujucca vakoł ahulnaha zahonu dla aviečak i sažałak, dzie słavutuju Łamedonskuju voŭnu myjuć u chałodnaj čystaj vadzie z horaŭ. U miascovaj havorcy zachavalisia asablivaści movy staražytnaha narodu Daen, jaki žyŭ u hetych dalinach u minułyja epochi. Heta reštki kultury, što isnavała jašče da taho, jak karali Hondara źviarnuli pozirk na zachad. biaź vioski sočać za paŭnočnymi podstupami. Kali z hornych pieravałaŭ nasuniecca niebiaśpieka, vieršniki hatovyja adrazu pavieźci viestku ŭ Kalembeł." />
+    <string id="Settlements.Settlement.text.village_K1_1" text="Fisnar staić uzdoŭž Zachanu, prytoku raki Karakaz. Choć bolšuju častku hodu tut lažyć śnieh, viasnovyja travy kormiać vialikija statki aviečak, čyja hustaja voŭna baronić ich ad lutych zimovych chaładoŭ." />
+    <string id="Settlements.Settlement.text.village_K1_2" text="Ułaan lažyć u dalinie raki Karakaz. Jahonyja žychary jašče niadaŭna byli kačeŭnikami, ale chany prymusili ich asieści. Ciapier jany navučylisia vyroščvać lon na tutejšych nizkich zabałočanych ziemlach." />
+    <string id="Settlements.Settlement.text.village_K1_3" text="Kurułuk staić na race Zachan, prytoku Karakazu. Bolšuju častku hodu dalina zaniesienaja śnieham. Stepavyja poni dobra paśviacca na viasnovych travach, a ŭzimku razhortvajuć śnieh u pošukach kormu. Ad ledzianych paryvaŭ vietru ich baronić hustaja poŭść." />
+    <string id="Settlements.Settlement.text.village_K1_4" text="Asalih staić la padnožža Bars Daha, adnoj ź viaršyniaŭ na krai płato Deŭsah. Viaskoŭcy hadujuć koniej na nižnich schiłach i pilnujuć, ci nie nabližajucca śniežnyja barsy, ad jakich hara atrymała nazvu." />
+    <string id="Settlements.Settlement.text.village_K2_1" text="Karakałat lažyć u katłavinie na płoskaj uschodniaj uskrainie płato Deŭsah. Da niadaŭniaha času na hetaj ziamli panavali kačeŭniki, i jana dahetul słavicca jak miesca raźviadzieńnia koniej." />
+    <string id="Settlements.Settlement.text.village_K2_2" text="Ciśmił staić na race Azu, jakaja ściakaje z paŭdniovaj častki płato Deŭsah. Tutejšyja žychary hadujuć aviečak. Pad uładaj Chuzaitaŭ ichnaje žyćcio palepšyłasia, bo chany strymlivajuć nabiehi kačeŭnikaŭ." />
+    <string id="Settlements.Settlement.text.village_K2_4" text="Kiraz lažyć u katłavinie na paŭdniovym kancy płato Deŭsah. Da niadaŭniaha času na hetaj ziamli panavali kačeŭniki. Tutejšyja žychary dahetul zarablajuć na žyćcio raźviadzieńniem aviečak." />
+    <string id="Settlements.Settlement.text.village_K3_1" text="Šapiešte staić tam, dzie Zachan upadaje ŭ Karakaz. Vioska žyvie sa zdabyčy soli ŭ bližejšych pakładach." />
+    <string id="Settlements.Settlement.text.village_K3_2" text="Chanechi staić na viaršyni paŭnočnaha adhorja Akkanskich Uzhorkaŭ. Čyrvanavatyja pražyłki ŭ hlebie j skałach śviedčać pra bahatyja pakłady žaleza, jakoje zdabyvajuć viaskoŭcy." />
+    <string id="Settlements.Settlement.text.village_K3_3" text="Rybackaja vioska Mazen staić la paŭnočnaha kraju voziera Tanizis, jakoje Chuzaity zavuć moram Tanaz. Viaskoŭcy staviać sietki ŭ bližejšaj race Karakaz i łoviać roznuju rybu, što idzie ŭ voziera ci viartajecca ź jaho." />
+    <string id="Settlements.Settlement.text.village_K4_1" text="Amratok staić la padnožža horaŭ Sałun Dah, što akreślivajuć uschodniuju miažu płato Deŭsah. Viaskoŭcy narychtoŭvajuć draŭninu ŭ bližejšych lasach — adnoj ź niamnohich jaje krynicaŭ na Deŭsahu." />
+    <string id="Settlements.Settlement.text.village_K4_2" text="Ransam lažyć na paŭdniova-ŭschodnich raŭninach płato Deŭsah. Viaskoŭcy, što jašče niadaŭna viali kačavoje žyćcio, śpiecyjalizujucca na hadoŭli koniej." />
+    <string id="Settlements.Settlement.text.village_K4_3" text="Mivandžan staić la padnožža horaŭ Sałun Dah, što akreślivajuć uschodniuju miažu płato Deŭsah. Viaskoŭcy, što jašče niadaŭna viali kačavoje žyćcio, hadujuć aviečak u pieradhorjach." />
+    <string id="Settlements.Settlement.text.village_K4_4" text="Urundžan staić la zachodniaha kraju płato Deŭsah, la padnožža Akkanskich Uzhorkaŭ. Viaskoŭcy hadujuć karoŭ parody, zdolnaj vytrymlivać i haračaje leta, i maroznuju zimu." />
+    <string id="Settlements.Settlement.text.village_K5_1" text="Kamšar lažyć na bierazie voziera Tanizis, jakoje Chuzaity nazyvajuć moram Tanaz. Ryby tut mała, zatoje viaskoŭcy zdabyvajuć na bierazie hlinu j pradajuć jaje hančaram Čajkandu dy inšych haradoŭ." />
+    <string id="Settlements.Settlement.text.village_K6_4" text="Kochi Adžyk lažyć u vuzkaj suchoj dalinie la padnožža tak zvanaj Hary Zakachanych, ad jakoj i pachodzić jahonaja nazva. Miascovyja žychary kuplajuć koniej u kačeŭnikaŭ na ŭschodzie j pradajuć ich Chuzaickaj arystakratyi ŭ haradach." />
+    <string id="Settlements.Settlement.text.village_S1_1" text="Vejdcholt, Dom Abasa, nazvany ŭ honar daŭno pamierłaha Sturhijskaha pravadyra z uzhorkaŭ. Jon staić vysoka na chrybcie nad dzikimi ziemlami Irkary i słužyć apornym punktam łoŭčych, što palujuć na pušnych źviaroŭ ŭ ciomnych lasach unizie." />
+    <string id="Settlements.Settlement.text.village_S1_2" text="Chestbi staić siarod paloŭ žyta i jačmieniu la raki Halcha, na ŭskrainie dzikich ziemlaŭ Irkary. Tutejšyja ziemleŭłaśniki pieratvaryli lasnyja ziemli ŭ konskija pašy." />
+    <string id="Settlements.Settlement.text.village_S1_3" text="Fiskvik niekali byŭ Kar Hryfam, haradziščam z kołcavym vałam Batanijskaha pravadyra Hryfa, ale dva pakaleńni tamu jaho zavajavali Sturhijcy. Jon lažyć na bierazie zatoki Varčah, i miascovyja rybałovy karystajucca jaje adnosna zacišnymi vodami, kudy mnohija vidy ryby prypłyvajuć na nierast." />
+    <string id="Settlements.Settlement.text.village_S2_1" text="Akrbi staić na vysokim chrybcie nad parohami, što złučajuć voziera Łakonis z vuzkaj zatokaj Mazopar. Viaskoŭcy vyroščvajuć pšanicu krychu ŭhłyb ad marskich uciosaŭ, dzie ziamla ŭkrytaja ad salonaha pavietra." />
+    <string id="Settlements.Settlement.text.village_S2_2" text="Jarnfel staić na vysokim skalistym chrybcie pamiž fijordam, viadomym jak zatoka Mazopar, i Bjaliskim moram. Naŭrad ci ludzi zasielili b hety surovy kraj, kali b nie bahatyja pakłady žaleza na ŭzhorkach." />
+    <string id="Settlements.Settlement.text.village_S2_3" text="Fiskdał — rybackaja vioska nad parohami, što złučajuć zatoku Varčah z vozieram Łakonis. Na śvitanku viaskoŭcy spuskajucca pa skałach łavić łasosia, jaki pieraskokvaje cieraz kamiani. U mory jany taksama łoviać sieladca j tresku." />
+    <string id="Settlements.Settlement.text.village_S3_1" text="Enhbi, abo Čorny Les, staić na rasčyščanych ad lesu ziemlach nad vadaspadam, praź jaki Miron upadaje ŭ voziera Łakonis. Viaskoŭcy vyroščvajuć žyta i jačmień na palach, uvilhotnienych pyrskami vadaspadu." />
+    <string id="Settlements.Settlement.text.village_S3_2" text="Fiskbi staić na mysie, jaki adździalaje zatoku Dajatam ad asnoŭnaj častki voziera Łakonis. Viaskoŭcy łoviać presnavodnuju kambału na płytkavodździ zatoki i bujniejšuju rybu, u tym liku ščupakoŭ, u samim voziery." />
+    <string id="Settlements.Settlement.text.village_S4_1" text="Vatnbi staić na nievialikim uzvyššy na stromkich paŭnočnych bierahach voziera Łakonis. Vioska žyvie pieravažna z rybałoŭstva: ź jahonych vodaŭ vyciahvajuć akunia, lašča, łasosia, a časam vialikich asiatroŭ i ščupakoŭ." />
+    <string id="Settlements.Settlement.text.village_S4_3" text="Jarndał lažyć tam, dzie bierah voziera Łakonis uzdymajecca da ledzianych horaŭ Čertyh. Viaskoŭcy hadujuć śviniej, solać ichnaje sała z časnakom i pradajuć jaho pa ŭsioj poŭnačy." />
+    <string id="Settlements.Settlement.text.village_S4_4" text="Skohdał staić u zacišnym kutku horaŭ Čertyh na paŭnočnych bierahach voziera Łakonis. Lesaruby narychtoŭvajuć na hornych schiłach dub, viaz dy inšuju ćviorduju draŭninu." />
+    <string id="Settlements.Settlement.text.village_S5_1" text="Saŭdbi — vioska aviečkavodaŭ na nižnich schiłach hary Iltan, krychu nižej za sietku ledavikovych azioraŭ, viadomuju jak Iltanskija Vołaki. Kraj chałodny j addaleny, ale davoli husta zasieleny. Tut prachodzić važny handlovy šlach pamiž aziorami Łakonis i Tanizis, jaki złučaje Imperyju sa stepam." />
+    <string id="Settlements.Settlement.text.village_S5_2" text="Fedał lažyć na ŭschodnich schiłach hary Iltan, na Chuzaickim pamiežžy. Viaskoŭcy hadujuć tut karoŭ hornaj parody, zdolnych vytrymlivać ledzianyja paryvy vietru, što zryvajucca z hary." />
+    <string id="Settlements.Settlement.text.village_S5_3" text="Akrdał staić la ledavikovych azioraŭ, viadomych jak Iltanskija Vołaki. Viaskoŭcy vyroščvajuć žyta j jačmień na ŭzvyššach nad aziorami. Uradlivy čarnaziom daje dobry ŭradžaj navat pry doŭhich zimach i karotkaj pary, prydatnaj dla rostu zbožža." />
+    <string id="Settlements.Settlement.text.village_S7_3" text="Chrosdał lažyć na paŭnočnym uźbiarežžy paŭvyspy Kačjar. Bahatyja travianistyja pali hetaha kraju — vydatnaje miesca, dzie miascovyja ziemleŭłaśniki hadujuć koniej." />
+    <string id="Settlements.Settlement.text.village_V1_1" text="Eoŭart staić na roŭnaj raŭninie pamiž Epiryčnymi i Biskanskimi Ŭzhorkami centralnaj Vlandyi. Tutejšyja ludzi vyroščvajuć lon na zabałočanych ziemlach." />
+    <string id="Settlements.Settlement.text.village_V1_2" text="Ecifurd staić la Batanijskaj miažy, na nievysokim adhorji krychu na zachad ad miesca, dzie raka Ecir vyryvajecca z krynicy ŭ skałach Uchalijonskaha masivu. Viaskoŭcy vyroščvajuć pšanicu i lohka znachodziać zbyt u bližejšych harnizonach." />
+    <string id="Settlements.Settlement.text.village_V1_3" text="Hraftan atrymaŭ nazvu ad čyrvanavataj, bahataj žalezam hleby hetaj častki ŭzhorkaŭ Rennaŭd. Tutejšyja kapalni zabiaśpiečvajuć žaleznaj rudoj mnohija kuźni Vlandyjskaha haspadarstva." />
+    <string id="Settlements.Settlement.text.village_V2_1" text="Ueałdcham staić na stromkich lasistych schiłach horaŭ Rennaŭd nad vozieram Akspuł. Viaskoŭcy siakuć vysokija drevy na hornych schiłach i pradajuć biarvieńnie prybiarežnym haradam." />
+    <string id="Settlements.Settlement.text.village_V2_2" text="Ekiertun staić na karotkaj race, što imčyć z horaŭ paŭvyspy Ebor i ŭpadaje ŭ Akspuł. Na bližejšym vyhibie płyń zapavolvajecca, i na bierahach možna źbirać hančarnuju hlinu." />
+    <string id="Settlements.Settlement.text.village_V3_1" text="Stodcham staić nad estuaryjem Trandu. Miascovyja ziemleŭłaśniki hadujuć koniej u zahonach na ziemlach, advajavanych u pryračnych bałotaŭ." />
+    <string id="Settlements.Settlement.text.village_V3_2" text="Śvintun staić u lasistaj siaredniaj častcy daliny Trandu. Viaskoŭcy śpiecyjalizujucca na hadoŭli śviniej, što kormiacca žałudami dubovych lasoŭ." />
+    <string id="Settlements.Settlement.text.village_V3_3" text="Biereŭjik staić na spadzistych uzhorkach u nižniaj častcy daliny Trandu. Viaskoŭcy siejuć žyta, jačmień i pšanicu, kab pradavać zbožža žycharam bližejšaha Praviendu." />
+    <string id="Settlements.Settlement.text.village_V5_1" text="Orecham staić na ŭstupie nad skalistym Biskanskim uźbiarežžam centralnaj Vlandyi. Bolšuju častku hodu tut ciopła, i na schiłach Biskanskich Uzhorkaŭ dobra raście vinahrad." />
+    <string id="Settlements.Settlement.text.village_V5_2" text="Mercham — rybackaja vioska nad buchtaj Biskanskaha ŭźbiarežža. Viaskoŭcy vychodziać u zachodni akijan pa kiefal i marskoha akunia la bierahu, a pa tunca i sardzinaŭ — da vyspaŭ na poŭdni." />
+    <string id="Settlements.Settlement.text.village_V6_1" text="Ryhiecham lažyć u Nervale, dalinie pamiž Biskanskimi i Epiryčnymi Ŭzhorkami. Ciopłyja ziemli paŭdniovaj Vlandyi dobra prydatnyja dla vyroščvańnia aliŭkaŭ." />
+    <string id="Settlements.Settlement.text.village_V6_2" text="Neatcham lažyć u Nervale, dalinie pamiž Biskanskimi i Epiryčnymi Ŭzhorkami. Ciopłyja ziemli paŭdniovaj Vlandyi dobra prydatnyja dla vyroščvańnia aliŭkaŭ." />
+    <string id="Settlements.Settlement.text.village_V6_3" text="Ŭjikcham staić na ŭstupie nad moram, la padnožža Biskanskich Uzhorkaŭ. Ciopły poŭdzień Vlandyjskich ziemlaŭ dobra prydatny dla vyroščvańnia aliŭkaŭ." />
+    <string id="Settlements.Settlement.text.village_V7_1" text="Eołeja staić na ciopłych travianistych raŭninach na poŭnač ad zatoki Čaras. Tut dobryja pašy dla słavutych Vlandyjskich koniej." />
+    <string id="Settlements.Settlement.text.village_V7_2" text="Vioska Vudetun lažyć la ručaja, što ściakaje z Epiryčnych Uzhorkaŭ u zatoku Čaras. Hetaja ciopłaja ziamla dobra prydatnaja dla vyroščvańnia aliŭkavych drevaŭ." />
+    <string id="Settlements.Settlement.text.village_isengard_a" text="Sielišča kala Izienhardu." />
+    <string id="WGtzBswe" text="Pryrodnaja ćviardynia Likaron staić na adhorji vialikaj Arnijanskaj Skały. U apošnija hady Imperskich zavajovaŭ tutejšaje Pałajskaje plemia damoviłasia pra mirnaje dałučeńnie da Imperyi, ale nieŭzabavie ichnaje sielišča zachapiŭ pravadyr paŭstancaŭ Hietuz. Abłoha, što pačałasia nieŭzabavie, była tolki pieršaj z mnohich, jakija Likaron pieražyŭ za nastupnyja stahodździ: bližejšyja srebnyja kapalni zrabili jaho žadanaj zdabyčaj dla kožnaha Imperskaha pretendenta, što sprabavaŭ uziać uładu ŭ hramadzianskaj vajnie. Kažuć, hryfy, što žyvuć na vierchnich ustupach Skały, pajadali cieły ludziej usich narodaŭ Kalradyi." />
+    <string id="Xom9DeXZ" text="Balhard, što staić la ledzianych vodaŭ zatoki Mazopar, zasnavali pierasialency z Nordlandu. Pavodle padańnia, pieršaja chvala Nordaŭ nachabna zapatrabavała daniny ad susiednich Vakkienaŭ i Sturhijcaŭ. Tyja zaklučyli chaŭrus i adahnali pryšelcaŭ da karabloŭ. Ale pieramožcy pasvarylisia praz zdabyču, pakul chitry Nord Hundar nie vysadziŭsia i nie prapanavaŭ dapamahčy spraviadliva padzialić zbroju i pancyry svaich zahinułych svajakoŭ. Žychary pryznali ŭładu Hundara nad krajem. Jahonyja naščadki, što paradnilisia sa Sturhijcami, ciapier — vialikija kniazi Sturhii." />
+    <string id="YNm9vaHw" text="Bałtakand, Ćviardynia Siakiery, zasialili Iltanłary — hornyja rodzičy Chuzaitaŭ. Stahodździ tamu ichnyja bei spuścilisia na raŭniny i zbudavali tut ćviardyniu, što achoŭvaje Iltanskija Vołaki — sietku azioraŭ i rekaŭ pamiž Sturhijskimi ziemlami i Chuzaickim panstvam. Lutyja zimy baranili ich ad Imperyi, ale nivodzin viecier nia byŭ nastolki praniźlivym, kab spynić vieršnikaŭ chana Urchuna. Sorak hadoŭ tamu jon prymusiŭ horad padparadkavacca chanstvu." />
+    <string id="a0MVffcN" text="Hłuchaja Vulica" />
+    <string id="aOn6pa0D" text="Sarhot — pašyranaja nazva ŭzhorkaŭ, mysaŭ, vyspaŭ i inšych zručnych dla abarony miaścinaŭ u zachodniaj Kalradyi. Jana aznačaje ŭmacavany lahier Masa, plemieni chaŭruśnikaŭ Vlandyjcaŭ, jakoje ŭdzielničała ŭ ichnym uvarvańni. Choć Masa rušyli dalej, ichnaje znachodžańnie časta pakidała ŭ krai takuju ciažkuju pamiać, što nazva zastavałasia nadoŭha paśla ichnaha sychodu. Hety Sarhot paŭstaŭ na ruinach Imperskaha horadu, nanoŭ zasielenaha Vlandyjcami, i zaćmiŭ pamiać pra supolnaść, što žyła tut raniej." />
+    <string id="aTMypBiY" text="Varnavapol, što staić pad harami Čertyh la kryštalovych vodaŭ voziera Łakonis, viadomy svajoj sumnaj dolaj: badaj, nivodzin inšy horad Kalradyi nie zavajoŭvali hetak časta. Spačatku heta była Imperskaja kalonija, viadomaja jak miesca vyhnańnia niazhodnych senataraŭ. Potym Nordy zachapili jaje jak bazu dla pašyreńnia svajho ŭpłyvu na Sturhijski handal pušninaj. Paźniej horad zachapiła plemia Ałkit z uschodniaha stepu, i jon nienadoŭha staŭ stalicaj małoha chanstva, pierš čym urešcie trapiŭ u ruki lutaha kłanu Armidavinhaŭ." />
+    <string id="bPDqyqkb" text="Makieb staić la paŭnočnaha kraju voziera Tanizis, jakoje na stepavaj movie zaviecca Tanazam. Horad achoŭvaje paroh, praź jaki Karakaz upadaje ŭ voziera. Zdaŭna tut kiravali drobnyja chany i šachi, što źbirali myta z handlaroŭ, vymušanych pieraciahvać łodki ŭ abychod parohaŭ. Apošniamu ź ich sam Urchun adsiek hałavu paśla admovy płacić daninu, a kiroŭny Chuzaicki rod zabraŭ horad sabie." />
+    <string id="bnl7Va4c" text="Chusn Fułk staić na paŭdniova-ŭschodnim krai Kaldei, sietki rekaŭ i sałanavatych łahunaŭ, što złučaje Imperyju ź ziemlami Aserajaŭ. Fułk, viadomy taksama jak Falkas, byŭ smuhłym pravadyrom najmitaŭ ź ziemlaŭ dalokaha poŭdnia. Jon zasnavaŭ tut ćviardyniu i razbahacieŭ dziakujučy jaje vyhadnamu raźmiaščeńniu: braŭ chabar to ad Imperyi, to ad Aserajaŭ i pierachodziŭ na bok tych, chto płaciŭ. Paśla dvaccaci hadoŭ takoj hulni jon adpłyŭ dadomu na karabli, nahružanym zołatam. Ale mnohija Aserajskija kłany z honaram nazyvajuć siabie jahonymi naščadkami, a «Chitryki Fułka» — ulubiony siužet mnohich kirmašovych apaviadalnikaŭ." />
+    <string id="fOUsLdZR" text="Paša" />
+    <string id="i2VkRLBg" text="Kolišniaja Nordzkaja kalonija Varčah staić na adkrytym viatram marskim abryvie la asnovy paŭvyspy Kačjar, na niekali Batanijskaj ziamli. Jarł, što zasnavaŭ hety prybiarežny farpost dziela handlu z unutranymi ziemlami, prysiahnuŭ Batanijskamu viarchoŭnamu karalu Dernmachadu, ale potym pačaŭ umiešvacca ŭ Batanijskuju palityku. Razzłavany Dernmachad naniaŭ Sturhijskaje vojska, kab razhramić nienadziejnaha novaha vasała. Sturhijcy vykanali prośbu i raźbili Nordaŭ, ale zapatrabavali zachopleny horad u jakaści płaty. Jany nazvali jaho «Varčaham», skažonym Nordzkim słovam na aznačeńnie tavaryša, źviazanaha prysiahaj, kab pakpić z abodvuch supiernikaŭ, čyja svarka pryniesła im zdabyču." />
+    <string id="iXA5SttU" text="Bahna" />
+    <string id="jXBnf2hQ" text="Kažuć, Razich byŭ adpraŭnym punktam Kanijskich padarožnikaŭ, jakija zasnoŭvali kalonii na bierahach Pierasičnaha Mora za stahodździ da prychodu Imperyi. Nasavyja častki ichnych karabloŭ upryhožvała pieraplecienaje vinahradnaje liście Kanijskaj bahini bahaćcia, vina, kachańnia i vajny. Ciapier miesca Kanijskaj movy zaniali Nachasavijskija havorki, a relihija amal zabytaja. Ale symbal žyvie: kažuć, jon baronić tych, chto ryzykuje ŭsim dziela zdabytku ci słavy." />
+    <string id="n9WMUuSp" text="Hałtreŭ, «Usiopieramožny», nazvany ŭ honar Sarapijosa — ekscentryčnaha doŭhavałosaha vajskovaha hienija, jaki razhramiŭ Batanijskaje vojska j zamacavaŭ za Imperyjaj ziemli na zachad ad voziera Łakonis. Jahonyja viežy ŭzvyšajucca nad rakoj Miron. Ubačyŭšy ich, mnohija paŭnočniki ŭpieršyniu adčuvali, jakaja vieličnaja j strašnaja siła panuje na poŭdni." />
+    <string id="nhmBQIC4" text="Oks Choł — adzin ź niamnohich haradoŭ Vlandyjskaha haspadarstva, zasnavanych paśla zachopu ziemlaŭ Imperyi. Niekali hetaja dalina była adasoblenym prytułkam Batanijcaŭ, jakija žyli vakoł Lin Modrysu — voziera ŭ vulkaničnaj kaldery. Pavodle padańnia, tam žyŭ vołat. Ziamlu zavajavaŭ Vlandyjski vojskavod Oka, jaki taksama daŭ svajo imia bližejšamu vozieru Akspuł. Batanijskija plamiony vyhnali ŭhłyb sušy, i jany zabrali svaje padańni z saboj." />
+    <string id="pbHXtJ82" text="Omor staić na ŭschodnich bierahach voziera Łakonis. Zadoŭha da taho, jak Sturhijcy ŭtvaryli kniastva, heta było śviatoje miesca lasnych plamionaŭ, jakija ŭšanoŭvali bahoŭ i prodkaŭ la śviatych duboŭ u bližejšych lasach. Ciapier heta handlovy centar łoŭčych i lesavikoŭ, što błukajuć pa dzikich Irkarskich ziemlach na ŭschodzie. Staražytny spakoj lasoŭ ciapier parušajuć homan handlaroŭ, skryhat piłaŭ i šum razhruzki karabloŭ na voziery." />
+    <string id="rGXdJybe" text="Poras staić la paŭnočnaha ŭźbiarežža Pierasičnaha Mora. Ciopłyja pakatyja ŭzhorki dobra padychodziać dla hadoŭli aviečak i koniej. Tutejšyja pastuchi słaviacca hanarlivym i lutym noravam. Ale šlachcičy kłanu Leanipardes, što kiruje krajem, starajucca pavažać ichnaje samakiravańnie. Kradziež žyvioły j kroŭnaja pomsta tut — zvyčajnaja reč. Kažuć, Leanipardes umiešvajucca tolki na prośbu abodvuch bakoŭ, zatoje tady ŭsie padparadkoŭvajucca ichnym prysudam." />
+    <string id="uO4dxCl8" text="Port Sanała — brama, praź jakuju zbožža ź nizoŭjaŭ Damaru pastupaje ŭ hałodnyja harady ŭsiaho śvietu. Mienavita dziela hetaha stratehična važnaha portu Imperyja raz-poraz nastupała na poŭdzień ad Pierasičnaha Mora. Lehijony daŭno musili adstupić, ale Sanała zastajecca adnym z samych šmatnacyjanalnych haradoŭ Kalradyi. Siudy zjaždžajucca handlary z roznych ziemlaŭ, kab nabyć vialikija partyi tavaru jak maha tańniej." />
+    <string id="wKMo2CUP" text="Dzijatmu, horad Boskaha Ŭkazu, zbudavaŭ Imperski vojskavod na ruinach drajatyčnaha śviacilišča nad vozieram Łakonis. Heta byŭ apošni rubiež Drajatykaŭ, najpaŭnočniejšaha z Pałajskich narodaŭ, jakija paŭstali suprać Imperyi i byli pieramožanyja. Pavodle padańnia, ich adcisnuli na aziornaje płytkavodździe. Jany bilisia da źniamohi, pakul kryvavyja vody nie pahłynuli ich." />
+    <string id="xkkI7ejQ" text="Pamiežnaja Danustyka panuje nad sietkaj azioraŭ i łahunaŭ, viadomaj jak Kalsi. Horad zdaŭna strymlivaje ŭvarvańni Aserajaŭ i roznych Daršyjskich šachaŭ i padyšachaŭ z dalejšaha ŭschodu. Mnohija Imperskija lehijanery, što słužyli tut, pakidali na murach nadpisy, praklinajučy śpiakotnaje leta, sałanavatuju vadu i kamaroŭ z Kalsi. Ale žychary hanaracca tym, što baroniać pamiežža i kpiać z sałdataŭ, jakija źniemahajuć ad śpioki." />
+    <string id="ytBRXqt8" text="Vostrum zasnavaŭ Kalradyjski najmit Arčakos — adzin z vojskavodaŭ, jakija adkałolisia ad Imperyi padčas jaje pašyreńnia. Adny ź ich sprabavali adnavić Imperskija respublikanskija tradycyi, a jon vyrašyŭ kiravać jak karol-boh. Jahonaja dynastyja praisnavała niekalki pakaleńniaŭ. Urešcie Imperskija vojski zachapili horad i raźbili daščentu ŭsie statui Arčakosa j jahonych nastupnikaŭ, azdoblenyja nimbami. Navat ciapier zachodnija j paŭnočnyja Imperskija senatary vinavaciać rody hetaha kraju ŭ tym, što jany ŭpotaj padtrymlivajuć manarchiju." />
+  </strings>
+</base>

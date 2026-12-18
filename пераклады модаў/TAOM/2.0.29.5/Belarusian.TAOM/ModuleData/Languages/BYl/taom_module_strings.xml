@@ -1,0 +1,1330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--taom_module_strings.xml-->
+    <string id="0CsbbwtN" text="Zaklikać {CALLED_KINGDOM} da Vajny Suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}" />
+    <string id="0aXG8dvJ" text="Zaklučyć mir z {KINGDOM_NAME}. Danina nia budzie vypłačvacca." />
+    <string id="0bPb5btR" text="{LORD.NAME} naležyć da {CLAN_NAME}, {CLAN_DESCRIPTION} z {FACTION_NAME}, što padtrymlivaje {RULER} u hramadzianskaj vajnie. {?LORD.GENDER}Jana{?}Jon{\?} maje takuju reputacyju: {REPUTATION}." />
+    <string id="0cdXddA9" text="{KINGDOM1_LINK} i {KINGDOM2_LINK} zaklučyli chaŭrus." />
+    <string id="0nhqJewP" text="{RULER.NAME} z {KINGDOM} pieradaje {SETTLEMENT} {LEADER.NAME} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="17A2DDgD" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje zaklučyć mir z {KINGDOM} z padtrymkaj {?PEACEMAKER_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="1V8f9vRM" text="Da pałacu vašaha panstva prybyŭ haniec z prapanovaj chaŭrusu ad {PROPOSER_KINGDOM}." />
+    <string id="1aQAmENB" text="{ENEMY_KINGDOM_INFORMAL_NAME} moža być mocnym, ale jahonyja ziemli bahatyja i hatovyja da zachopu." />
+    <string id="1o8vgwTf" text="{RULER.NAME} z {KINGDOM} vyrašaje padpisać handlovaje pahadnieńnie z {OTHER_KINGDOM}, niahledziačy na supraciŭ {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="1rbg3Hz2" text="{FACTION_1} i {FACTION_2} bolš nie vorahi." />
+    <string id="21yUheIy" text="{KINGDOM_NAME} zasnavanaje ŭ {CREATION_YEAR} hodzie. Zasnavalnik — {RULER.NAME}, {CULTURE_ADJECTIVE} vojskavod, što nabiraje siłu." />
+    <string id="22LCyCoA" text="Mahu prapanavać vašamu panstvu {GOLD}{GOLD_ICON} za abviaščeńnie vajny {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="2BVDp7Tg" text="{KINGDOM} spynić {POLICY_DESCRIPTION} ({POLICY}). {POLICY_SUPPORT}" />
+    <string id="2KaXj3Qa" text="Rabavańni {NEARBY_ENEMY_FACTION} vyhnali šmat ziemlarobaŭ z domu. Tyja, chto maje ziamlu, zvyčajna viartajucca, ale mnohija biadniejšyja šukajuć novaje miesca dla žyćcia. Vy razmaŭlajecie ź niekalkimi, što stali lahieram na ŭskrainie vašaj vioski. Ziamli dla ich niama. Jany achvotna pracavali b arandatarami, ale mahčymyja sprečki sa starymi viaskovymi siemjami." />
+    <string id="2b1xZGaQ" text="Zaklučyć mir z {KINGDOM_NAME}. Naša karaleŭstva budzie płacić štodzionnuju daninu ŭ pamiery {TRIBUTE_AMOUNT} ciaham {TRIBUTE_DURATION} dzion." />
+    <string id="2mVZORaE" text="słuha {FACTION_NAME}" />
+    <string id="4GgfFDWG" text="Zaklučeńnie miru z {KINGDOM_NAME}" />
+    <string id="4JSzHkpt" text="Jak {?IS_FEMALE}karaleva{?}karol{\?}, vy musicie vyrašyć, ci abviaščać vajnu {KINGDOM_NAME}" />
+    <string id="4fXpOe4N" text="Prybyvaje haniec ad {CLAN_NAME}. U ichnym pałonie — {CAPTIVE_HERO.NAME}; jany patrabujuć vykup u pamiery {GOLD_AMOUNT}{GOLD_ICON}." />
+    <string id="4pmvrnmN" text="Zamak {SETTLEMENT_LINK} naležyć {LORD.LINK}, {FACTION_OFFICIAL} z {FACTION_TERM}. {KEEP_INFO}" />
+    <string id="4z1t75be" text="{FIRSTNAME} z {CLAN_NAME}" />
+    <string id="5DdbkWLu" text="{RULER.NAME} z {KINGDOM} vyrašaje padpisać handlovaje pahadnieńnie z {OTHER_KINGDOM} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="5L0wDGhR" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} vyrašaje nie pačynać vajnu z {KINGDOM}, i hałasy {?AGGRESSOR_RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="5bBAOHmC" text="{RULER.NAME} z {KINGDOM} biare {SETTLEMENT} jak {?RULER.GENDER}jaje{?}jaho{\?} vołaść, i hałasy {?RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="5bza9sDs" text="Mnie vielmi škada heta čuć. Lepšaha najmalnika za {FACTION_NAME} vy nia znojdziecie, budźcie peŭnyja." />
+    <string id="5pOKmHsf" text="{RULER.NAME} vyrašaje zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie padtrymała pałova {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="6d4ZTvGv" text="{LORD.NAME} — {TITLE} z {FACTION_NAME} i kiraŭnik {CLAN_NAME}, {CLAN_DESCRIPTION} hetaha panstva. {?LORD.GENDER}Jana{?}Jon{\?} maje takuju reputacyju: {REPUTATION}." />
+    <string id="79lEPn1u" text="{ENEMY_KINGDOM_INFORMAL_NAME} zaniali ziemli našych prodkaŭ i pryhniatajuć naš rod." />
+    <string id="7ouzFASf" text="Prybyvaje haniec z paviedamleńniem ad {OFFERED_KINGDOM_LEADER.NAME}. {?OFFERED_KINGDOM_LEADER.GENDER}Jana{?}Jon{\?} adznačaje vašu ŭzrosłuju słavu i pytajecca, ci nie žadajecie vy prysiahnuć jak vasał {OFFERED_KINGDOM_NAME}. Kali vas heta cikavić, varta pahavaryć asabista." />
+    <string id="8RBZaQKk" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} vyrašaje nie pačynać vajnu z {KINGDOM} z padtrymkaj {?AGGRESSOR_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="940TwBPs" text="{RULER.NAME} vyrašaje nie vyhaniać kłan {CLAN} z {KINGDOM}, niahledziačy na piarečańni {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="9Obe3S6L" text="{LORD.FIRSTNAME} naležyć da {CLAN_NAME}, {CLAN_DESCRIPTION} ź ziemlaŭ {FACTION_NAME}. {?LORD.GENDER}Jana{?}Jon{\?} maje takuju reputacyju: {REPUTATION}." />
+    <string id="9WDK03GW" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} vyrašaje nie pačynać vajnu z {KINGDOM}." />
+    <string id="AGdmoIUc" text="{RULER.NAME} vyrašaje zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie supiarečyła paradzie {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="AThZtg7U" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje nie zaklučać mir z {KINGDOM}, i hałasy {?PEACEMAKER_RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="AWm7Kb9Y" text="{RULER.NAME} vyrašaje nie zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie padtrymała pałova {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="AXsbnTBb" text="{QUEST_GIVER.LINK} zaklučaje mir z {ENEMYFACTION_INFORMALNAME}. Vaša pahadnieńnie z {QUEST_GIVER.LINK} skasavanaje." />
+    <string id="AwCnrOan" text="Jak {RULER_NAME_AND_TITLE}, vy musicie vyrašyć, ci zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_COST}{GOLD_ICON}." />
+    <string id="B818zx3W" text="Vaš kłan vajuje z frakcyjami, ź jakimi {KINGDOM} žyvie ŭ miry." />
+    <string id="Bk3Wqy5j" text="{RULER.NAME} admaŭlajecca adkazać na zaklik {CALLING_KINGDOM} i nia budzie vajavać suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="BlVjIlZF" text="{FACTION_LEADER} vyrašyć, ci zaklučyć {KINGDOM_CONSIDERING_PEACE_NAME} mir z {KINGDOM_NAME}, płaciačy daninu ŭ pamiery {TRIBUTE_AMOUNT} ciaham {TRIBUTE_DURATION} dzion. Vy možacie abrać svaju pazicyju nakont hetaha rašeńnia." />
+    <string id="Cf0amFBD" text="Pryniać Zaklik {CALLING_KINGDOM} da Vajny Suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_PAYMENT}{GOLD_ICON}" />
+    <string id="CrzFdo2H" text="Tak. Heta pra vajnu z {ENEMYFACTION_INFORMALNAME}. [ib:hip][if:convo_excited]Nam treba adciahnuć častku ichnych siłaŭ. Nievialiki atrad, što chutka ruchajecca pa ichnych ziemlach i paśpiachova rabuje vioski, dobra adciahnie ichnuju ŭvahu. Ichnyja pany buduć musić pieraśledavać nalotnikaŭ i nia zmohuć pahražać nam u inšych miescach. Zdajecca, vy mienavita {?PLAYER.GENDER}taja vajaŭnica{?}toj čałaviek{\?}, što padychodzić dla hetaj spravy. Što skažacie? U vypadku pośpiechu atrymajecie maju padziaku i dobruju ŭznaharodu." />
+    <string id="CswzBb02" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje zaklučyć mir z {KINGDOM}." />
+    <string id="DphlPaF9" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} abviaščaje vajnu {KINGDOM}, niahledziačy na supraciŭ {?AGGRESSOR_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="EqevKYZD" text="Jak {RULER_NAME_AND_TITLE}, vy musicie vyrašyć, ci zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_COST}{GOLD_ICON}" />
+    <string id="F7CMsDyG" text="{RULER.NAME} vyrašaje nie zaklučać chaŭrus z {KINGDOM_NAME}, niahledziačy na supraciŭ {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="FNCq25P1" text="{RULER.NAME} vyrašaje zaklučyć chaŭrus z {KINGDOM_NAME} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="FuNbouTu" text="Prybyŭ haniec ad {KINGDOM_NAME}. Jany zaklikajuć vaša karaleŭstva da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Vaša karaleŭstva prahałasuje, ci prymać prapanovu." />
+    <string id="G3qGLAeQ" text="{RULER.NAME} vyhaniaje kłan {CLAN} z {KINGDOM}, nasupierak voli {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="GiaTh92Q" text="{QUEST_GIVER.LINK} kamanduje vojskam {QUEST_GIVER_FACTION} i paviedamlaje vam pra patrebu ŭ charčach dla budučaha pachodu. {?QUEST_GIVER.GENDER}Jana{?}Jon{\?} prosić dastavić {GRAIN_AMOUNT} miachoŭ ziernia. {LIVESTOCK_AMOUNT} hałoŭ žyvioły i {WINE_AMOUNT} bočak vina nieabaviazkovyja, ale {?QUEST_GIVER.GENDER}jana{?}jon{\?} acenić takuju dapamohu." />
+    <string id="Gj5d9y2g" text="{RULER.NAME} z {KINGDOM} vyrašaje padpisać handlovaje pahadnieńnie z {OTHER_KINGDOM}." />
+    <string id="IB1xsVEr" text="Prybyŭ haniec ad {MAP_FACTION_NAME}. Jany prapanujuć mir biez daniny. Vašyja vasały pakinuli rašeńnie vam." />
+    <string id="INfHUqxT" text="{RULER.NAME} vyrašaje zaklučyć chaŭrus z {KINGDOM_NAME}." />
+    <string id="Ing5gFbO" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje nie zaklučać mir z {KINGDOM}, niahledziačy na piarečańni {?PEACEMAKER_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="ItueKmqd" text="Vaš kłan ciapier vajuje z {QUEST_GIVER_SETTLEMENT_FACTION}. Vaša damova z {QUEST_GIVER.LINK} skasavanaja." />
+    <string id="JDfnPFsW" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje zaklučyć mir z {KINGDOM}, niahledziačy na supraciŭ {?PEACEMAKER_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="JJQ0Hp4m" text="Prybyŭ haniec ad {MAP_FACTION_NAME}. Kab skončyć vajnu pamiž vašymi panstvami, {MAP_FACTION_NAME} budzie štodnia płacić daninu ŭ pamiery {GOLD_AMOUNT} {GOLD_ICON}. Vašyja vasały pakinuli rašeńnie vam." />
+    <string id="JOe3BC41" text="{ENEMY_KINGDOM_INFORMAL_NAME} ciapier macniejšaje za nas. Nam patrebny čas, kab nabracca siły." />
+    <string id="JQligd8z" text="Sojm {KINGDOM} abraŭ novaha vaładara: {KING.NAME}." />
+    <string id="JY717hPW" text="Ja nia maju paŭnamoctvaŭ zaklučać mir ad imia {ENEMY_INFORMAL_NAME}. {ENEMY_RULER.NAME} i {?ENEMY_RULER.GENDER}jaje{?}jaho{\?} sojm musiać vyrašyć, ci prapanoŭvać mir i na jakich umovach." />
+    <string id="JuPUG5wX" text="{LORD.NAME} — {TITLE} z {FACTION_NAME} i kiraŭnik {CLAN_NAME}, {CLAN_DESCRIPTION}, što padtrymlivaje {RULER} u hramadzianskaj vajnie. {?LORD.GENDER}Jana{?}Jon{\?} maje takuju reputacyju: {REPUTATION}." />
+    <string id="K5w135N9" text="{RULER.NAME} admaŭlajecca adkazać na zaklik {CALLING_KINGDOM} i nia budzie vajavać suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie pryniataje nasupierak mierkavańniu {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="KFHj7ckm" text="Jak {?PLAYER.GENDER}haspadarynia{?}haspadar{\?}, vy musicie vyrašyć, ci zaklučać mir z {KINGDOM_NAME}" />
+    <string id="KSrNutEO" text="{FACTION_LEADER} vyrašyć, ci abviaščać vajnu {KINGDOM_NAME}. Vy možacie abrać svaju pazicyju nakont hetaha rašeńnia." />
+    <string id="KlATZEbb" text="Zaklučeńnie Chaŭrusu z {KINGDOM_NAME}." />
+    <string id="Ktpia7Pa" text="{RULER.NAME} z {KINGDOM} pieradaje {SETTLEMENT} {LEADER.NAME}, niahledziačy na supraciŭ {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="L802I9W2" text="Tak, ja dałučusia da {FACTION_NAME}." />
+    <string id="L81DPSom" text="Jak {RULER_NAME_AND_TITLE}, vy musicie vyrašyć, ci adkaža vaša panstva na zaklik {CALLING_KINGDOM} i abviaścić vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_COST}{GOLD_ICON}." />
+    <string id="LVX2x6Jf" text="Chaču skončyć svaju damovu z {SERVED_FACTION}." />
+    <string id="Lalj0T1i" text="{RULER.NAME} adkazvaje na zaklik {CALLING_KINGDOM} i abviaščaje vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST}, niahledziačy na supraciŭ {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="Lbs2bNlg" text="{KINGDOM} pačnie {POLICY_DESCRIPTION} ({POLICY}). {POLICY_SUPPORT}" />
+    <string id="LjUhEJxz" text="Karavan {OWNER.NAME}" />
+    <string id="MSr3HRa1" text="{QUEST_GIVER.NAME}, {?QUEST_GIVER.GENDER}pani{?}pan{\?} {CLAN}, choča navučyć maładoha čalca kłanu majsterstvu vajny." />
+    <string id="MYIgSsfk" text="{RULER.NAME} vyrašaje nie zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie supiarečyła paradzie {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="NFuezpbG" text="{CALLED_KINGDOM} i {KINGDOM_NAME} užo vajujuć." />
+    <string id="Nd0Vhkxn" text="Prybyŭ haniec ad {MAP_FACTION_NAME}. Jany prapanujuć mir, kali vy pahodziciesia štodnia płacić daninu ŭ pamiery {GOLD_AMOUNT} {GOLD_ICON}. Vašyja vasały pakinuli rašeńnie vam." />
+    <string id="NjPMRWbW" text="Zaklučyć mir z {KINGDOM_NAME}. Naša karaleŭstva budzie atrymlivać štodzionnuju daninu ŭ pamiery {TRIBUTE_AMOUNT} ciaham {TRIBUTE_DURATION} dzion." />
+    <string id="NuYzgBZB" text="Vy zajšli zanadta daloka. {KINGDOM} nia budzie tryvać źniščeńnia svaich karavanaŭ." />
+    <string id="O9XpB5Ah" text="Jak {?PLAYER.GENDER}haspadarynia{?}haspadar{\?}, vy musicie vyrašyć, ci zaklučać handlovaje pahadnieńnie z {KINGDOM}" />
+    <string id="Oe1NdVLe" text="{RULER.NAME} vyrašaje nie vyhaniać kłan {CLAN} z {KINGDOM}, i hałasy {?RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="Oi20UrO2" text="Naša vajna z {TARGET_SETTLEMENT_FACTION_INFORMAL_NAME} idzie dastatkova dobra. Ale niekatoryja kažuć, što vynik nie apraŭdvaje pralitaj kryvi i vydatkavanaha srebra. Vyraznaja pieramoha ciapier vielmi dapamahła b. Dumaju, ja chaču pabačyć naš ściah na viežach {TARGET_SETTLEMENT}.[ib:normal2][if:convo_thinking]" />
+    <string id="OlIWwLbP" text="Tak. Heta pra vajnu z {ENEMYFACTION_INFORMALNAME}. [ib:closed][if:convo_pondering]Nam treba adciahnuć častku ichnych siłaŭ, i najpraściej budzie rabavać ichnyja vioski. Heta žorstkaja sprava, ad jakoj pacierpić prosty lud, ale ichnyja pany buduć pieraśledavać nalotnikaŭ i nia zmohuć zrabić taho samaha z nami. Kali voźmieciesia i dasiahniacie pośpiechu, ja ŭznaharodžu vas." />
+    <string id="Ouj6eSWC" text="{RULER.NAME} admaŭlajecca adkazać na zaklik {CALLING_KINGDOM} i nia budzie vajavać suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie padtrymała pałova {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="PP7KD7OC" text="{RULER.NAME} z {KINGDOM} vyrašaje padpisać handlovaje pahadnieńnie z {OTHER_KINGDOM}, i hałasy {?RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="PneX4Ayw" text="Da pałacu vašaha panstva prybyŭ haniec ad {KINGDOM_NAME} z zaklikam da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="PutoRsWp" text="Prybyvaje haniec ad {CLAN_NAME}. Jany prapanujuć {GOLD_AMOUNT}{GOLD_ICON} vykupu, kali vy vyzvalicie {CAPTIVE_HERO.NAME}." />
+    <string id="R0bJS0pn" text="Zaklučyć mir z {OTHER_FACTION}" />
+    <string id="RH8mgLEk" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} abviaščaje vajnu {KINGDOM} z padtrymkaj pałovy {?AGGRESSOR_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="RVDojUOM" text="Ziemli vakoł {SETTLEMENT_LINK} naležać pieravažna {LORD.LINK}, {FACTION_OFFICIAL} z {FACTION_TERM}. {PROSPERITY_INFO}" />
+    <string id="SR9FC5jH" text="Prybyŭ haniec ad {MAP_FACTION_NAME} z prapanovaj miru. Kab skončyć vajnu pamiž vašymi panstvami, {MAP_FACTION_NAME} budzie štodnia płacić daninu ŭ pamiery {GOLD_AMOUNT} {GOLD_ICON}. Vaša karaleŭstva prahałasuje, ci prymać prapanovu." />
+    <string id="Shk9QCDg" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} abviaščaje vajnu {KINGDOM}." />
+    <string id="TENbJKpP" text="{OFFERED_KINGDOM_NAME} prapanuje vam najmickuju słužbu i płacić {GOLD_AMOUNT}{GOLD_ICON} za kožnaje ačko ŭpłyvu, zdabytaje ŭ bai na jahonym baku. Prymajecie?" />
+    <string id="TauRjAud" text="{NAME} z {FACTION}" />
+    <string id="UQq4ekeu" text="{RULER.NAME} z {KINGDOM} vyrašaje nie padpisvać handlovaje pahadnieńnie z {OTHER_KINGDOM}." />
+    <string id="UWzQsHA2" text="U {SETTLEMENT_LINK} kiruje {LORD.LINK}, {FACTION_OFFICIAL} z {FACTION_TERM}. {PROSPERITY_INFO} {MORALE_INFO}" />
+    <string id="UtnItjeJ" text="{CALLING_KINGDOM_LINK} zaklikali {CALLED_KINGDOM_LINK} abviaścić vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST_LINK}." />
+    <string id="V097rA1v" text="{LORD.FIRSTNAME} ŭznačalvaje {CLAN_NAME}, novy kłan, što nabiraje siłu. {?LORD.GENDER}Jana{?}Jon{\?} jašče buduje svaju reputacyju." />
+    <string id="VWoHoUin" text="Pamiž nami i {ENEMY_INFORMAL_NAME} nia budzie miru, jak nia byvaje miru pamiž vaŭkom i aviečkaj." />
+    <string id="Vg5RmOqL" text="{FACTION_LEADER} vyrašyć, ci padpiša {KINGDOM} handlovaje pahadnieńnie z {OTHER_KINGDOM}. Vy možacie abrać svaju pazicyju nakont hetaha rašeńnia." />
+    <string id="XaZyU3Cn" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} vyrašaje nie pačynać vajnu z {KINGDOM}, nasupierak žadańniu {?AGGRESSOR_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="XbYCVCbR" text="My suprać zakliku našaha chaŭruśnika {CALLED_KINGDOM} da vajny." />
+    <string id="YT4OvaAG" text="Dobra. Možacie ličyć siabie pad abaronaj {FACTION_NAME}. Da hetaj pary zaŭtra vy musicie skončyć padarožža, inakš my možam zapatrabavać jašče adnu płatu." />
+    <string id="ZZ1oLfEq" text="{RULER.NAME} adkazvaje na zaklik {CALLING_KINGDOM} i abviaščaje vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="Zckbdm4Z" text="{RULER.NAME} z {KINGDOM} biare {SETTLEMENT} jak {?RULER.GENDER}jaje{?}jaho{\?} vołaść z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="aE7OQDMS" text="Zaklučyć chaŭrus z {KINGDOM_NAME}." />
+    <string id="aEt1kqxm" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje zaklučyć mir z {KINGDOM}, i hałasy {?PEACEMAKER_RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="aQAI99d4" text="Abviaščeńnie Vajny {KINGDOM_NAME}" />
+    <string id="amdgO9Hr" text="Ja — {CONVERSATION_HERO.FIRSTNAME}. Ja ścipły paśladoŭnik braterstva {FACTION_NAME}, jakoje {DIVINITY} abrali nieści ichnaje pasłańnie ŭ hetuju Epochu." />
+    <string id="aom_abanissa_desc" text="Vialikija Damy Abanisy panujuć na dalokim poŭdni Charadu, u krai vilhotnych džunhlaŭ, staražytnych kamiennych pałacaŭ i vielizarnych bajavych źviaroŭ. Ichnyja vojski iduć pad dynastyčnymi ściahami, vyklikajučy pavahu i žach va ŭsich paŭdniovych ziemlach." />
+    <string id="aom_abanissa_name" text="Abanisa" />
+    <string id="aom_shaghana_desc" text="Šahana — luty plemianny narod uschodnich stepaŭ Charadu, słavuty niaŭmolnymi nalotnikami i ŭmiełymi vieršnikami. Źviazanyja prysiahaj i kłanam, jany padparadkoŭvajucca svajmu Taskrału i słužać ciomnym zadumam Saŭrona sa svaich raspalenych soncam ćviardyniaŭ." />
+    <string id="aom_shaghana_name" text="Šahana" />
+    <string id="awoeb3br" text="{FACTION_LEADER} vyrašyć, ci zaklučyć {KINGDOM_CONSIDERING_PEACE_NAME} mir z {KINGDOM_NAME}. Vy možacie abrać svaju pazicyju nakont hetaha rašeńnia." />
+    <string id="az3K3j4C" text="Ciapier my macniejšyja za {ENEMY_KINGDOM_INFORMAL_NAME}. Treba ŭdaryć, pakul možam." />
+    <string id="bMCZ5rWQ" text="{RULER.NAME} vyrašaje nie zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie padtrymaŭ {?RULER.GENDER}jaje{?}jaho{\?} sojm." />
+    <string id="bR7MIkFi" text="{RULER.NAME} vyrašaje nie zaklučać chaŭrus z {KINGDOM_NAME} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="bXN2fbcv" text="Vašyja vajary staviacca da žycharoŭ {SETTLEMENT_NAME} jak da niepasłuchmianych paddanych {SETTLEMENT_CULTURE_NAME}, a nie vorahaŭ, i abychodziacca ź imi davoli dobra." />
+    <string id="bYmc9fi3" text="{RULER.NAME} vyrašaje zaklučyć chaŭrus z {KINGDOM_NAME}, niahledziačy na supraciŭ {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="bjEN2OzZ" text="Praz vašyja varožyja namiery suprać niejtralnaj vioski {KINGDOM} abviaščaje vam vajnu." />
+    <string id="cRpsjvOM" text="{AGGRESSOR_RULER.NAME} z {AGGRESSOR_KINGDOM} abviaščaje vajnu {KINGDOM} z padtrymkaj {?AGGRESSOR_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="d6KbdIWg" text=" Praz vašyja varožyja namiery suprać niejtralnaj vioski {MERCENARY_KINGDOM} skasoŭvaje vašu damovu, a {KINGDOM} abviaščaje vam vajnu." />
+    <string id="dCDBqYsh" text="{RULER.NAME} z {KINGDOM} vyrašaje nie padpisvać handlovaje pahadnieńnie z {OTHER_KINGDOM} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="dDsJyerw" text="Zaklikać {CALLED_KINGDOM} da Vajny Suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="dEsIQDo3" text="Čas zaklikać našaha chaŭruśnika {CALLED_KINGDOM} da vajny!" />
+    <string id="dPOOmYGQ" text="Dumajecie, pany i vajary {KINGDOM} buduć biaździejna hladzieć, jak vykradajuć ichnych ludziej? Lepš adpuścicie nas!" />
+    <string id="dov3iRlt" text="{ENEMY_RULER.NAME} z {ENEMY_KINGDOM_INFORMAL_NAME} — miarzotnaja i niebiaśpiečnaja asoba. Treba razabracca ź {?ENEMY_RULER.GENDER}joj{?}im{\?}, pakul nia pozna." />
+    <string id="drZC1Frp" text="{KINGDOM_NAME} zasnavanaje ŭ {CREATION_YEAR} hodzie. Zasnavalnik — {RULER.NAME}, lidar hrupy {CULTURE_ADJECTIVE} paŭstancaŭ." />
+    <string id="eAhgrwkZ" text="Jak {RULER_NAME_AND_TITLE}, vy musicie vyrašyć, ci zaklučać chaŭrus z {KINGDOM_NAME}." />
+    <string id="eEmFbQet" text="{RULER.NAME} vyrašaje zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie padtrymaŭ {?RULER.GENDER}jaje{?}jaho{\?} sojm." />
+    <string id="eTylgLCc" text="Prybyŭ haniec ad {KINGDOM_NAME}. Jany prapanujuć chaŭrus. Vaša karaleŭstva prahałasuje, ci prymać prapanovu." />
+    <string id="eUWYqwE6" text="{CALLING_KINGDOM} i {KINGDOM_TO_CALL_TO_WAR_AGAINST} bolš nie vajujuć." />
+    <string id="efTah9rk" text="Ja nia maju paŭnamoctvaŭ zaklučać mir ad imia {ENEMY_INFORMAL_NAME}. Naš sojm musić vyrašyć, ci prapanoŭvać mir i na jakich umovach." />
+    <string id="eiGl6XBr" text="Prahałasavać, ci adkazvać na zaklik {CALLING_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_PAYMENT}{GOLD_ICON}." />
+    <string id="faUooB7V" text="{KINGDOM} nia budzie {POLICY_DESCRIPTION} ({POLICY}). {POLICY_SUPPORT}" />
+    <string id="fcuUcjYV" text="{RULER.NAME} admaŭlajecca adkazać na zaklik {CALLING_KINGDOM} i nia budzie vajavać suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}. Rašeńnie padtrymaŭ {?RULER.GENDER}jaje{?}jaho{\?} sojm." />
+    <string id="gNf0ALKw" text="Prybyŭ haniec ad {MAP_FACTION_NAME}. Jany prapanujuć mir biez daniny. Vaša karaleŭstva prahałasuje, ci prymać prapanovu." />
+    <string id="gf2Lje7o" text="{RULER.NAME} vyrašaje nie zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="h5eTEYON" text="{RULER.NAME} vyhaniaje kłan {CLAN} z {KINGDOM}." />
+    <string id="h9bWTLgK" text="Čas dałučycca da našych chaŭruśnikaŭ, {KINGDOM_NAME}, u ichnaj vajnie." />
+    <string id="hRfXSdlP" text="{LORD.FIRSTNAME} ŭznačalvaje {CLAN_NAME}, {CLAN_DESCRIPTION} ź ziemlaŭ {FACTION_NAME}. {?LORD.GENDER}Jana{?}Jon{\?} maje takuju reputacyju: {REPUTATION}." />
+    <string id="iOmgCFDI" text="Prahałasavać za zaklučeńnie chaŭrusu z {KINGDOM_NAME}." />
+    <string id="izwKmH2I" text="{RULER.NAME} vyrašaje zaklučyć chaŭrus z {KINGDOM_NAME} z padtrymkaj pałovy {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="jaioXYDc" text="{RULER.NAME} vyrašaje nie zaklučać chaŭrus z {KINGDOM_NAME} z padtrymkaj pałovy {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="jnYwiCAz" text="{KINGDOM} praciahnie {POLICY_DESCRIPTION} ({POLICY}). {POLICY_SUPPORT}" />
+    <string id="l4pRw7pO" text="Uzbrojeny Karavan {OWNER.NAME}" />
+    <string id="l5H9x7Lo" text="{RULER.NAME} z {KINGDOM} pieradaje {SETTLEMENT} {LEADER.NAME}, i hałasy {?RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="lseJ70y0" text="Vaša panstva vajuje z {KINGDOM_NAME}." />
+    <string id="m69pvful" text="{KINGDOM_LEADER} vyrašyć, ci adkaža vaša panstva na zaklik {CALLING_KINGDOM} i abviaścić vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_PAYMENT}{GOLD_ICON}. Vy možacie abrać svaju pazicyju nakont hetaha rašeńnia." />
+    <string id="m6OVl6Dg" text="{RULER.NAME} vyhaniaje kłan {CLAN} z {KINGDOM}, i hałasy {?RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="mRrYn2qm" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje nie zaklučać mir z {KINGDOM} z padtrymkaj {?PEACEMAKER_RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="mfYzCeGR" text="U minułym {CHARACTER.NAME} — {TITLE} z {CHARACTER_FACTION_SHORT}. {FURTHER_DETAILS}." />
+    <string id="mvkKP6OE" text="{RULER.NAME} vyrašaje nie vyhaniać kłan {CLAN} z {KINGDOM}." />
+    <string id="n4I3pWOn" text="Jak {?PLAYER.GENDER}haspadarynia{?}haspadar{\?}, vy musicie vyrašyć, ci zaklučać mir z {KINGDOM_NAME}, płaciačy daninu ŭ pamiery {TRIBUTE_AMOUNT} ciaham {TRIBUTE_DURATION} dzion." />
+    <string id="nkvT88r2" text="Vam nie chapaje hrošaj, kab zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="o4IxXHnB" text="{RULER.NAME} vyrašaje nie zaklučać chaŭrus z {KINGDOM_NAME}." />
+    <string id="o5AUljbW" text="{LORD.NAME} naležyć da {CLAN_NAME}, {CLAN_DESCRIPTION} z {FACTION_NAME}. {?LORD.GENDER}Jana{?}Jon{\?} maje takuju reputacyju: {REPUTATION}." />
+    <string id="o69PZuce" text="{OLD_LEADER.LINK} bolš nie ŭznačalvaje {CLAN_NAME}. Novy kiraŭnik kłanu — {NEW_LEADER.LINK}." />
+    <string id="oAw74q3r" text="Jak {RULER_NAME_AND_TITLE}, vy musicie vyrašyć, ci adkaža vaša panstva na zaklik {CALLING_KINGDOM} i abviaścić vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_PAYMENT}{GOLD_ICON}." />
+    <string id="q3wD0rbq" text="U {SETTLEMENT_LINK} kiruje {LORD.LINK}, {FACTION_OFFICIAL} z {FACTION_TERM}. {KEEP_INFO}" />
+    <string id="q9DnHVcZ" text="Dałučacca da {KINGDOM_NAME} u jahonaj vajnie nam niavyhadna." />
+    <string id="qN3x2usk" text="Prahałasavać, ci zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_COST}{GOLD_ICON}." />
+    <string id="qa4FlTWS" text="{RULER.NAME} z {KINGDOM} biare {SETTLEMENT} jak {?RULER.GENDER}jaje{?}jaho{\?} vołaść, niahledziačy na supraciŭ {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="qgN9o2ip" text="Čas zaklikać našaha chaŭruśnika {KINGDOM_NAME} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}! Vaša karaleŭstva prahałasuje, ci prapanoŭvać jamu pahadnieńnie pra zaklik da vajny." />
+    <string id="r0Kq0aeB" text="{FACTION_LEADER} vyrašyć, ci zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST} za {CALL_TO_WAR_COST}{GOLD_ICON}. Vy možacie abrać svaju pazicyju nakont hetaha rašeńnia." />
+    <string id="rJIuQ0hc" text="{RULER.NAME} z {KINGDOM} vyrašaje nie padpisvać handlovaje pahadnieńnie z {OTHER_KINGDOM}, niahledziačy na piarečańni {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="rd229FYG" text="{RULER.NAME} vyhaniaje kłan {CLAN} z {KINGDOM} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="rtfoywJl" text="Abviaścić vajnu {KINGDOM_NAME}" />
+    <string id="sbFboHmV" text="Prybyŭ haniec ad {MAP_FACTION_NAME}. Jany prapanujuć mir, kali vy pahodziciesia štodnia płacić daninu ŭ pamiery {GOLD_AMOUNT} {GOLD_ICON}. Vaša karaleŭstva prahałasuje, ci prymać prapanovu." />
+    <string id="syGyjjKE" text="Adkazać na zaklik {CALLING_KINGDOM} i abviaścić vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="taom_abanissa_desc" text="Abanisa lažyć na dalokim poŭdni Charadu — panstva vilhotnych džunhlaŭ i staražytnych dynastyjaŭ kamiennych pałacaŭ. Vialikija Damy Abanisy kirujuć žachlivymi bajavymi źviarami i vojskami dyscyplinavanych vajaroŭ, padparadkoŭvajučysia tolki samomu Saŭronu." />
+    <string id="taom_abanissa_name" text="Abanisa" />
+    <string id="taom_abanissa_ruler_title" text="Čadžafan" />
+    <string id="taom_abanissa_short_name" text="Abanisa" />
+    <string id="taom_abanissa_title" text="Čadžafan Abanisy" />
+    <string id="taom_ai_forage" text="Pachodnaja Zdabyča Charčoŭ" />
+    <string id="taom_ai_garrison_size" text="Umacavanaje Panstva" />
+    <string id="taom_ai_levy" text="Słužba Apałčeńnia" />
+    <string id="taom_ai_party_size" text="Vojska Vajennaha Vaładara" />
+    <string id="taom_align_desertion" text="{COUNT} vajaroŭ dezertavała, jany admaŭlajucca słužyć panu supraćlehłaha boku." />
+    <string id="taom_alliance_accept" text="Niachaj našyja karaleŭstvy stajać razam. Chaŭrus zaklučany." />
+    <string id="taom_alliance_blocked" text="Hetyja karaleŭstvy nikoli nia mohuć stać chaŭruśnikami." />
+    <string id="taom_alliance_desc" text="Zaklučyć Chaŭrus z {FACTION}" />
+    <string id="taom_alliance_lore" text="Bok Pavodle Padańniaŭ" />
+    <string id="taom_alliance_player_freedom" text="Dyplamatyja Hulca" />
+    <string id="taom_alliance_propose" text="Prapanuju chaŭrus pamiž našymi karaleŭstvami." />
+    <string id="taom_answer_call" text="Adkazać na Zaklik {CALLING_KINGDOM} Abviaścić Vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST}" />
+    <string id="taom_bandit_dunland_f1" text="Branven" />
+    <string id="taom_bandit_dunland_f2" text="Aelis" />
+    <string id="taom_bandit_dunland_f3" text="Maerven" />
+    <string id="taom_bandit_dunland_f4" text="Hvinet" />
+    <string id="taom_bandit_dunland_f5" text="Ołven" />
+    <string id="taom_bandit_dunland_m1" text="Karadak" />
+    <string id="taom_bandit_dunland_m10" text="Idrys" />
+    <string id="taom_bandit_dunland_m2" text="Hvidyjon" />
+    <string id="taom_bandit_dunland_m3" text="Brenar" />
+    <string id="taom_bandit_dunland_m4" text="Tarhał" />
+    <string id="taom_bandit_dunland_m5" text="Maedrun" />
+    <string id="taom_bandit_dunland_m6" text="Druhu" />
+    <string id="taom_bandit_dunland_m7" text="Ołfan" />
+    <string id="taom_bandit_dunland_m8" text="Ketryn" />
+    <string id="taom_bandit_dunland_m9" text="Chvałbar" />
+    <string id="taom_bandit_erebor_f1" text="Dys" />
+    <string id="taom_bandit_erebor_f2" text="Bryła" />
+    <string id="taom_bandit_erebor_f3" text="Vahna" />
+    <string id="taom_bandit_erebor_f4" text="Tora" />
+    <string id="taom_bandit_erebor_f5" text="Fryda" />
+    <string id="taom_bandit_erebor_m1" text="Narhum" />
+    <string id="taom_bandit_erebor_m10" text="Chahry" />
+    <string id="taom_bandit_erebor_m2" text="Boryn" />
+    <string id="taom_bandit_erebor_m3" text="Frar" />
+    <string id="taom_bandit_erebor_m4" text="Łafar" />
+    <string id="taom_bandit_erebor_m5" text="Hrymbarad" />
+    <string id="taom_bandit_erebor_m6" text="Trar" />
+    <string id="taom_bandit_erebor_m7" text="Dvałhin" />
+    <string id="taom_bandit_erebor_m8" text="Naładr" />
+    <string id="taom_bandit_erebor_m9" text="Vidry" />
+    <string id="taom_bandit_goblin_f1" text="Skara" />
+    <string id="taom_bandit_goblin_f2" text="Vorha" />
+    <string id="taom_bandit_goblin_f3" text="Mazra" />
+    <string id="taom_bandit_goblin_f4" text="Hryšta" />
+    <string id="taom_bandit_goblin_f5" text="Narzha" />
+    <string id="taom_bandit_goblin_m1" text="Bołh" />
+    <string id="taom_bandit_goblin_m10" text="Łuhduš" />
+    <string id="taom_bandit_goblin_m2" text="Jazneh" />
+    <string id="taom_bandit_goblin_m3" text="Fimbuł" />
+    <string id="taom_bandit_goblin_m4" text="Narzuh" />
+    <string id="taom_bandit_goblin_m5" text="Horbah" />
+    <string id="taom_bandit_goblin_m6" text="Maŭchur" />
+    <string id="taom_bandit_goblin_m7" text="Snaha" />
+    <string id="taom_bandit_goblin_m8" text="Uftak" />
+    <string id="taom_bandit_goblin_m9" text="Radbuh" />
+    <string id="taom_bandit_goblin_name" text="Hoblinskija Nalotniki" />
+    <string id="taom_bandit_gondor_f1" text="Iaret" />
+    <string id="taom_bandit_gondor_f2" text="Łatyryel" />
+    <string id="taom_bandit_gondor_f3" text="Morven" />
+    <string id="taom_bandit_gondor_f4" text="Hiłraen" />
+    <string id="taom_bandit_gondor_f5" text="Anven" />
+    <string id="taom_bandit_gondor_m1" text="Berhił" />
+    <string id="taom_bandit_gondor_m10" text="Chałmir" />
+    <string id="taom_bandit_gondor_m2" text="Tarhon" />
+    <string id="taom_bandit_gondor_m3" text="Forłanh" />
+    <string id="taom_bandit_gondor_m4" text="Duiłas" />
+    <string id="taom_bandit_gondor_m5" text="Chirhan" />
+    <string id="taom_bandit_gondor_m6" text="Berehond" />
+    <string id="taom_bandit_gondor_m7" text="Mardył" />
+    <string id="taom_bandit_gondor_m8" text="Aradret" />
+    <string id="taom_bandit_gondor_m9" text="Kiryjon" />
+    <string id="taom_bandit_gundabad_f1" text="Skara" />
+    <string id="taom_bandit_gundabad_f2" text="Vorha" />
+    <string id="taom_bandit_gundabad_f3" text="Mazra" />
+    <string id="taom_bandit_gundabad_f4" text="Hryšta" />
+    <string id="taom_bandit_gundabad_f5" text="Narzha" />
+    <string id="taom_bandit_gundabad_m1" text="Bołh" />
+    <string id="taom_bandit_gundabad_m10" text="Łuhduš" />
+    <string id="taom_bandit_gundabad_m2" text="Jazneh" />
+    <string id="taom_bandit_gundabad_m3" text="Fimbuł" />
+    <string id="taom_bandit_gundabad_m4" text="Narzuh" />
+    <string id="taom_bandit_gundabad_m5" text="Horbah" />
+    <string id="taom_bandit_gundabad_m6" text="Maŭchur" />
+    <string id="taom_bandit_gundabad_m7" text="Snaha" />
+    <string id="taom_bandit_gundabad_m8" text="Uftak" />
+    <string id="taom_bandit_gundabad_m9" text="Radbuh" />
+    <string id="taom_bandit_harad_f1" text="Niłchuna" />
+    <string id="taom_bandit_harad_f2" text="Sacharyja" />
+    <string id="taom_bandit_harad_f3" text="Aklira" />
+    <string id="taom_bandit_harad_f4" text="Bezara" />
+    <string id="taom_bandit_harad_f5" text="Muzana" />
+    <string id="taom_bandit_harad_m1" text="Suładan" />
+    <string id="taom_bandit_harad_m10" text="Zuran" />
+    <string id="taom_bandit_harad_m2" text="Azahał" />
+    <string id="taom_bandit_harad_m3" text="Chaled" />
+    <string id="taom_bandit_harad_m4" text="Varah" />
+    <string id="taom_bandit_harad_m5" text="Dat" />
+    <string id="taom_bandit_harad_m6" text="Tarkił" />
+    <string id="taom_bandit_harad_m7" text="Muzan" />
+    <string id="taom_bandit_harad_m8" text="Achor" />
+    <string id="taom_bandit_harad_m9" text="Sachir" />
+    <string id="taom_bandit_mirkwood_f1" text="Taŭryel" />
+    <string id="taom_bandit_mirkwood_f2" text="Netłaryel" />
+    <string id="taom_bandit_mirkwood_f3" text="Eaven" />
+    <string id="taom_bandit_mirkwood_f4" text="Faeliŭryn" />
+    <string id="taom_bandit_mirkwood_f5" text="Miryel" />
+    <string id="taom_bandit_mirkwood_m1" text="Faehlir" />
+    <string id="taom_bandit_mirkwood_m10" text="Lindyr" />
+    <string id="taom_bandit_mirkwood_m2" text="Tranduił" />
+    <string id="taom_bandit_mirkwood_m3" text="Halijon" />
+    <string id="taom_bandit_mirkwood_m4" text="Bełehorn" />
+    <string id="taom_bandit_mirkwood_m5" text="Nimłat" />
+    <string id="taom_bandit_mirkwood_m6" text="Arafin" />
+    <string id="taom_bandit_mirkwood_m7" text="Rumił" />
+    <string id="taom_bandit_mirkwood_m8" text="Chałdamir" />
+    <string id="taom_bandit_mirkwood_m9" text="Taŭron" />
+    <string id="taom_bandit_mistymountainorcs_f1" text="Skara" />
+    <string id="taom_bandit_mistymountainorcs_f2" text="Vorha" />
+    <string id="taom_bandit_mistymountainorcs_f3" text="Mazra" />
+    <string id="taom_bandit_mistymountainorcs_f4" text="Hryšta" />
+    <string id="taom_bandit_mistymountainorcs_f5" text="Narzha" />
+    <string id="taom_bandit_mistymountainorcs_m1" text="Bołh" />
+    <string id="taom_bandit_mistymountainorcs_m10" text="Łuhduš" />
+    <string id="taom_bandit_mistymountainorcs_m2" text="Jazneh" />
+    <string id="taom_bandit_mistymountainorcs_m3" text="Fimbuł" />
+    <string id="taom_bandit_mistymountainorcs_m4" text="Narzuh" />
+    <string id="taom_bandit_mistymountainorcs_m5" text="Horbah" />
+    <string id="taom_bandit_mistymountainorcs_m6" text="Maŭchur" />
+    <string id="taom_bandit_mistymountainorcs_m7" text="Snaha" />
+    <string id="taom_bandit_mistymountainorcs_m8" text="Uftak" />
+    <string id="taom_bandit_mistymountainorcs_m9" text="Radbuh" />
+    <string id="taom_bandit_mistymountainorcs_name" text="Orčyja Nalotniki" />
+    <string id="taom_bandit_rhun_f1" text="Saryła" />
+    <string id="taom_bandit_rhun_f2" text="Chazna" />
+    <string id="taom_bandit_rhun_f3" text="Varyna" />
+    <string id="taom_bandit_rhun_f4" text="Tachdžyja" />
+    <string id="taom_bandit_rhun_f5" text="Sanhieła" />
+    <string id="taom_bandit_rhun_m1" text="Chamuł" />
+    <string id="taom_bandit_rhun_m10" text="Charzuł" />
+    <string id="taom_bandit_rhun_m2" text="Tarhon" />
+    <string id="taom_bandit_rhun_m3" text="Burzach" />
+    <string id="taom_bandit_rhun_m4" text="Sanhar" />
+    <string id="taom_bandit_rhun_m5" text="Chazhrym" />
+    <string id="taom_bandit_rhun_m6" text="Varzuł" />
+    <string id="taom_bandit_rhun_m7" text="Dahir" />
+    <string id="taom_bandit_rhun_m8" text="Ołmiek" />
+    <string id="taom_bandit_rhun_m9" text="Tarvon" />
+    <string id="taom_bandit_umbar_f1" text="Bierutyel" />
+    <string id="taom_bandit_umbar_f2" text="Nimret" />
+    <string id="taom_bandit_umbar_f3" text="Aduniel" />
+    <string id="taom_bandit_umbar_f4" text="Tarmiryel" />
+    <string id="taom_bandit_umbar_f5" text="Inziłbet" />
+    <string id="taom_bandit_umbar_m1" text="Kastamir" />
+    <string id="taom_bandit_umbar_m10" text="Karazir" />
+    <string id="taom_bandit_umbar_m2" text="Sanhachjandyjon" />
+    <string id="taom_bandit_umbar_m3" text="Anhamajte" />
+    <string id="taom_bandit_umbar_m4" text="Cherumar" />
+    <string id="taom_bandit_umbar_m5" text="Fuinur" />
+    <string id="taom_bandit_umbar_m6" text="Adunafel" />
+    <string id="taom_bandit_umbar_m7" text="Arahoł" />
+    <string id="taom_bandit_umbar_m8" text="Kałemir" />
+    <string id="taom_bandit_umbar_m9" text="Varondył" />
+    <string id="taom_bld_stall_dismiss" text="Zakryć" />
+    <string id="taom_bld_stall_openfolder" text="Adkryć tečku łohaŭ" />
+    <string id="taom_bld_stall_title" text="TAOM: zahruzka apošniaj bitvy mahła nie zaviaršycca" />
+    <string id="taom_caravan_escort" text="Supravadžeńnie Karavanu" />
+    <string id="taom_career" text="Karjera" />
+    <string id="taom_career_ability_label" text="Zdolnaść Karjery" />
+    <string id="taom_career_active_effects" text="Aktyŭnyja Efiekty" />
+    <string id="taom_career_choice_while_active" text="Padčas Aktyvavanaści" />
+    <string id="taom_career_dmg_attrib" text="{TARGET}: {DMG} škody (+{BONUS} ad zdolnaści)" />
+    <string id="taom_career_dmg_none" text="Karjernaja zdolnaść aktyŭnaja — jana ŭzmacniaje štości inšaje, aprača škody." />
+    <string id="taom_career_done" text="Hatova" />
+    <string id="taom_career_free_points" text="Svabodnyja Ački: {COUNT}" />
+    <string id="taom_career_screen_title" text="Karjera" />
+    <string id="taom_career_switch" text="Chaču abmierkavać svoj vajskovy šlach." />
+    <string id="taom_career_switch_choose" text="Abrać" />
+    <string id="taom_career_switch_no_targets" text="Niama karjeraŭ, dastupnych dla vašaj kultury i stanovišča." />
+    <string id="taom_career_switch_subtitle" text="Karjery, dastupnyja dla vašaj kultury i stanovišča." />
+    <string id="taom_career_switch_title" text="Abiarycie Svoj Šlach" />
+    <string id="taom_career_switched_open_screen" text="Dobra — abmiarkujem šlachi, što adkrytyja pierad vami." />
+    <string id="taom_career_tier1" text="Uzrovień 1" />
+    <string id="taom_career_tier2" text="Uzrovień 2" />
+    <string id="taom_career_tier3" text="Uzrovień 3" />
+    <string id="taom_career_tier_requirement" text="Patrabuje Ŭzrovień {LEVEL}" />
+    <string id="taom_change_faction" text="Kłan {CLAN_NAME} dałučyŭsia da {FACTION}." />
+    <string id="taom_cq_accept" text="Pryniać" />
+    <string id="taom_cq_body" text="Pakazać siabie." />
+    <string id="taom_cq_decline" text="Nie ciapier" />
+    <string id="taom_cq_task" text="Meta" />
+    <string id="taom_cq_title" text="Zadańnie Karjery" />
+    <string id="taom_destroy_party" text="{VICTOR_PARTY} z {VICTOR_FACTION} pieramahaje {DEFEATED_PARTY} z {DEFEATED_FACTION}." />
+    <string id="taom_encounter_peace" text="Vy sustreli {PARTY}. Boj ź imi vykliča vajnu z {KINGDOM}." />
+    <string id="taom_ep_bad_name" text="Nazva harnituru nia moža być pustoj." />
+    <string id="taom_ep_cancel" text="Skasavać" />
+    <string id="taom_ep_delete" text="Vydalić" />
+    <string id="taom_ep_delete_hint" text="Vydalić harnitur." />
+    <string id="taom_ep_delete_msg" text="Vy ŭpeŭnienyja, što chočacie vydalić hety harnitur?" />
+    <string id="taom_ep_delete_title" text="Vydaleńnie Harnituru" />
+    <string id="taom_ep_deleted" text="Harnitur vydaleny." />
+    <string id="taom_ep_disabled" text="Harnitury ryštunku vyklučanyja ŭ MCM." />
+    <string id="taom_ep_header" text="Hieroj: {HERO}  Harnitury: {COUNT}/{MAX}" />
+    <string id="taom_ep_load" text="Zahruzić" />
+    <string id="taom_ep_load_failed" text="Nie ŭdałosia zahruzić." />
+    <string id="taom_ep_load_hint" text="Apranuć zachavany harnitur ryštunku." />
+    <string id="taom_ep_load_ok" text="Harnitur zahružany ({COUNT} pradmietaŭ)." />
+    <string id="taom_ep_load_partial" text="Apranuta pradmietaŭ: {EQUIPPED}. Adsutnyja pradmiety: {MISS_ITEMS}. Adsutnyja madyfikatary: {MISS_MODS}." />
+    <string id="taom_ep_max" text="Dasiahnutaja miaža harnituraŭ ({MAX}). Vydalicie adzin, kab zachavać novy." />
+    <string id="taom_ep_no" text="Nie" />
+    <string id="taom_ep_no_hero" text="Na ekranie ryštunku niama aktyŭnaha hieroja." />
+    <string id="taom_ep_notfound" text="Harnitur nia znojdzieny." />
+    <string id="taom_ep_ok" text="Dobra" />
+    <string id="taom_ep_psummary" text="Bajavy: {B}  Cyvilny: {C}  Vierchavyja Žyvioły: {M}" />
+    <string id="taom_ep_save" text="Zachavać Novy" />
+    <string id="taom_ep_save_hint" text="Zachavać ciapierašni ryštunak jak novy harnitur." />
+    <string id="taom_ep_save_msg" text="Uviadzicie nazvu. Harnitur zachoŭvaje vaš ciapierašni bajavy i cyvilny ryštunak, a taksama vierchavuju žyviołu." />
+    <string id="taom_ep_save_title" text="Zachavańnie Harnituru" />
+    <string id="taom_ep_saved" text="Harnitur «{NAME}» zachavany." />
+    <string id="taom_ep_select" text="Vybar Harnituru" />
+    <string id="taom_ep_select_delete" text="Vydaleńnie Harnituru" />
+    <string id="taom_ep_select_load" text="Zahruzka Harnituru" />
+    <string id="taom_ep_select_update" text="Abnaŭleńnie Harnituru" />
+    <string id="taom_ep_title" text="Harnitury Ryštunku" />
+    <string id="taom_ep_update" text="Abnavić" />
+    <string id="taom_ep_update_hint" text="Zamianić zachavany harnitur ciapierašnim ryštunkam." />
+    <string id="taom_ep_updated" text="Harnitur abnoŭleny." />
+    <string id="taom_ep_yes" text="Tak" />
+    <string id="taom_extra_fast_forward_hint" text="Dadatkovaje paskareńnie času" />
+    <string id="taom_faction_difficulty_1" text="Składanaść: Vielmi Lohkaja" />
+    <string id="taom_faction_difficulty_2" text="Składanaść: Lohkaja" />
+    <string id="taom_faction_difficulty_3" text="Składanaść: Siaredniaja" />
+    <string id="taom_faction_difficulty_4" text="Składanaść: Siarednie-Ciažkaja" />
+    <string id="taom_faction_difficulty_5" text="Składanaść: Ciažkaja" />
+    <string id="taom_faction_difficulty_6" text="Składanaść: Vielmi Ciažkaja" />
+    <string id="taom_faction_difficulty_7" text="Składanaść: Ekstremalnaja" />
+    <string id="taom_fcamp_ambush_enemy" text="vorah" />
+    <string id="taom_fcamp_ambush_fail" text="{ENEMY} zaŭvažyŭ vas da ŭdaru — usio adno atakavać?" />
+    <string id="taom_fcamp_ambush_ok" text="Zasada padrychtavanaja. Cel — {ENEMY}. Udaryć ciapier?" />
+    <string id="taom_fcamp_ambush_terrain" text="Patrebnaja miascovaść dla schovu: les, uzhorki, bałota, kańjon, vydmy, most abo brod." />
+    <string id="taom_fcamp_ambush_title" text="Zasada" />
+    <string id="taom_fcamp_broken" text="Lahier zhornuty." />
+    <string id="taom_fcamp_btn_make" text="Raźbić lahier" />
+    <string id="taom_fcamp_btn_options" text="Nałady lahieru" />
+    <string id="taom_fcamp_building" text="Lahier jašče ŭładkoŭvajecca." />
+    <string id="taom_fcamp_established" text="{CAMP}: lahier uładkavany." />
+    <string id="taom_fcamp_forage_field_only" text="Zdabyvać charčy možna tolki ŭ palavym abo ŭmacavanym lahiery." />
+    <string id="taom_fcamp_forage_start" text="Zdabyvać prypasy" />
+    <string id="taom_fcamp_forage_stop" text="Spynić zdabyču prypasaŭ" />
+    <string id="taom_fcamp_foraged" text="Zdabyta +{N} ziernia (ŭsiaho ŭ lahiery: {TOTAL})." />
+    <string id="taom_fcamp_fortify_cost" text="Košt: {GOLD}{GOLD_ICON}" />
+    <string id="taom_fcamp_fortify_field_only" text="Umacavać možna tolki palavy lahier." />
+    <string id="taom_fcamp_lookout_terrain" text="Patrebnaje ŭzvyšša abo adkryty ahlad: hory, uzhorki, les, step ci raŭniny." />
+    <string id="taom_fcamp_menu_active" text="Aktyŭny: {CAMP}" />
+    <string id="taom_fcamp_menu_active_forage" text="Aktyŭny: {CAMP} (zdabyča prypasaŭ)" />
+    <string id="taom_fcamp_menu_base" text="Vaša partyja raźbivaje lahier.{NEWLINE}{TAOM_FC_STATUS}" />
+    <string id="taom_fcamp_menu_raising" text="{RAISING} {PROGRESS}% (efekty pačnuć dziejničać paśla ŭładkavańnia)" />
+    <string id="taom_fcamp_move_no" text="Zastacca ŭ lahiery" />
+    <string id="taom_fcamp_move_text" text="Ruch zhornie vaš lahier. Zharnuć lahier i rušyć dalej?" />
+    <string id="taom_fcamp_move_title" text="Zharnuć Lahier?" />
+    <string id="taom_fcamp_move_yes" text="Zharnuć lahier i rušyć" />
+    <string id="taom_fcamp_need_camp" text="Spačatku ŭładkujcie lahier." />
+    <string id="taom_fcamp_need_field" text="Spačatku ŭładkujcie palavy lahier." />
+    <string id="taom_fcamp_no_gold" text="Nie chapaje zołata dla ŭmacavańnia lahieru." />
+    <string id="taom_fcamp_opt_ambush" text="Uładkavać zasadu" />
+    <string id="taom_fcamp_opt_break" text="Zharnuć lahier" />
+    <string id="taom_fcamp_opt_continue" text="Praciahnuć" />
+    <string id="taom_fcamp_opt_field" text="Uładkavać palavy lahier" />
+    <string id="taom_fcamp_opt_fortify" text="Pieratvaryć va ŭmacavany lahier" />
+    <string id="taom_fcamp_opt_leave" text="Pakinuć" />
+    <string id="taom_fcamp_opt_lookout" text="Vystavić naziralny post" />
+    <string id="taom_fcamp_opt_manage" text="Kiravać lahieram" />
+    <string id="taom_fcamp_opt_supplies" text="Zamović prypasy" />
+    <string id="taom_fcamp_raising_ambush" text="Uładkoŭvajecca zasada." />
+    <string id="taom_fcamp_raising_field" text="Uładkoŭvajecca palavy lahier." />
+    <string id="taom_fcamp_raising_fortified" text="Uładkoŭvajecca ŭmacavany lahier." />
+    <string id="taom_fcamp_raising_generic" text="Uładkoŭvajecca lahier." />
+    <string id="taom_fcamp_raising_lookout" text="Uładkoŭvajecca naziralny post." />
+    <string id="taom_fcamp_reason_blocked" text="Tut nielha raźbić lahier." />
+    <string id="taom_fcamp_reason_disabled" text="Palavyja lahiery vyklučanyja ŭ naładach modu." />
+    <string id="taom_fcamp_reason_enlisted" text="Nielha raźbić lahier padčas słužby ŭ vojsku inšaha pana." />
+    <string id="taom_fcamp_reason_moving" text="Spynicie partyju, pierš čym raźbivać lahier." />
+    <string id="taom_fcamp_reason_settlement" text="Nielha raźbić lahier unutry sielišča." />
+    <string id="taom_fcamp_reason_terrain" text="Hetaja miascovaść nie padychodzić dla takoha lahieru." />
+    <string id="taom_fcamp_state_ambush" text="Zasada Hatovaja" />
+    <string id="taom_fcamp_state_field" text="Palavy Lahier" />
+    <string id="taom_fcamp_state_fortified" text="Umacavany Lahier" />
+    <string id="taom_fcamp_state_generic" text="Lahier" />
+    <string id="taom_fcamp_state_lookout" text="Naziralny Post Vystaŭleny" />
+    <string id="taom_fcamp_status_choose" text="Abiarycie, jak raźbić tut lahier." />
+    <string id="taom_fcamp_status_foraging" text="{CAMP} (zdabyča prypasaŭ — ziernia: {GRAIN})" />
+    <string id="taom_fcamp_supplies_needs" text="Šlachi zabieśpiačeńnia vyklučanyja." />
+    <string id="taom_fcamp_supplies_stealth" text="Lahiery zasad i naziralnych pastoŭ zastajucca schavanymi — abozaŭ zabieśpiačeńnia niama." />
+    <string id="taom_fcamp_too_close" text="Zanadta blizka da horadu abo zamku — raźbicie palavy lahier dalej ad sieliščaŭ." />
+    <string id="taom_feat_aba_ds" text="Kačeŭniki Hłybokaj Pustelni" />
+    <string id="taom_feat_aba_ds_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ pustelniach." />
+    <string id="taom_feat_bcg_ps" text="Zhraja Siniaj Skały" />
+    <string id="taom_feat_bcg_ps_desc" text="Limit pamieru partyi pavialičvajecca na 40%." />
+    <string id="taom_feat_dale_loy" text="Uraźlivaść Małych Uładańniaŭ" />
+    <string id="taom_feat_dale_loy_desc" text="Łajalnaść sielišča źmianšajecca na 0.5 za dzień." />
+    <string id="taom_feat_dale_pls" text="Handlary Daliny" />
+    <string id="taom_feat_dale_pls_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na raŭninach." />
+    <string id="taom_feat_dale_r" text="Tradycyja Čornaj Strały" />
+    <string id="taom_feat_dale_r_desc" text="Viadomaść za bitvy pavialičvajecca na 10%." />
+    <string id="taom_feat_dale_ti" text="Hnomski Handlovy Chaŭrus" />
+    <string id="taom_feat_dale_ti_desc" text="Prybytak ad myta pavialičvajecca na 10%." />
+    <string id="taom_feat_dg_aic" text="Kamandavańnie Cieniu" />
+    <string id="taom_feat_dg_aic_desc" text="Zbor vojska patrabuje na 50% mienš upłyvu." />
+    <string id="taom_feat_dg_cs" text="Rujnavalnyja Raboty" />
+    <string id="taom_feat_dg_cs_desc" text="Chutkaść budaŭnictva źmianšajecca na 20%." />
+    <string id="taom_feat_dg_fc" text="Pražerlivyja Ordy" />
+    <string id="taom_feat_dg_fc_desc" text="Spažyvańnie ježy partyjaj pavialičvajecca na 10%." />
+    <string id="taom_feat_dg_mp" text="Ciomny Nabor" />
+    <string id="taom_feat_dg_mp_desc" text="Imaviernaść zjaŭleńnia vieteranaŭ u rušeńni pavialičvajecca na 20%." />
+    <string id="taom_feat_dg_ncta" text="Ciomnyja Kuźni" />
+    <string id="taom_feat_dg_ncta_desc" text="+1 ramieśnik siarod ziamianaŭ u haradach." />
+    <string id="taom_feat_dg_nctg" text="Kapitany Cieniu" />
+    <string id="taom_feat_dg_nctg_desc" text="+13 vierchavodaŭ bandaŭ siarod ziamianaŭ u haradach (centar cieniavoha kamandavańnia Doł Hułduru)." />
+    <string id="taom_feat_dg_nctm" text="Cieniavyja Pasiaredniki" />
+    <string id="taom_feat_dg_nctm_desc" text="+1 handlar siarod ziamianaŭ u haradach." />
+    <string id="taom_feat_dg_ncv" text="Schavanyja Chałupy" />
+    <string id="taom_feat_dg_ncv_desc" text="Kolkaść ziamianaŭ u vioskach pavialičvajecca na 10%." />
+    <string id="taom_feat_dg_ps" text="Ciomnyja Lehijony" />
+    <string id="taom_feat_dg_ps_desc" text="Limit pamieru partyi pavialičvajecca na 20%." />
+    <string id="taom_feat_dg_vr" text="Ciomnyja Rekruty" />
+    <string id="taom_feat_dg_vr_desc" text="Chutkaść zjaŭleńnia dobraachvotnikaŭ u vioskach pavialičvajecca na 20%." />
+    <string id="taom_feat_dun_pls" text="Pachodniki Ŭzhorkaŭ" />
+    <string id="taom_feat_dun_pls_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na raŭninach." />
+    <string id="taom_feat_dun_ps" text="Apałčeńnie Hornych Plamionaŭ" />
+    <string id="taom_feat_dun_ps_desc" text="Limit pamieru partyi pavialičvajecca na 5%." />
+    <string id="taom_feat_dun_vr" text="Rekrutavańnie Ŭzhorkavych Plamionaŭ" />
+    <string id="taom_feat_dun_vr_desc" text="Chutkaść zjaŭleńnia dobraachvotnikaŭ u vioskach pavialičvajecca na 10%." />
+    <string id="taom_feat_erebor_cs" text="Hnomski Pierfiekcyjanizm" />
+    <string id="taom_feat_erebor_cs_desc" text="Chutkaść budaŭnictva źmianšajecca na 15%." />
+    <string id="taom_feat_erebor_gw" text="Hnomski Harnizon" />
+    <string id="taom_feat_erebor_gw_desc" text="Zarobak harnizonu źmianšajecca na 25%." />
+    <string id="taom_feat_erebor_loy" text="Hnomski Honar" />
+    <string id="taom_feat_erebor_loy_desc" text="Łajalnaść sielišča pavialičvajecca na 1 za dzień." />
+    <string id="taom_feat_erebor_mor" text="Hnomskaja Ŭpartaść" />
+    <string id="taom_feat_erebor_mor_desc" text="Maral partyi pavialičvajecca na 5." />
+    <string id="taom_feat_erebor_p" text="Hnomskaja Pramysłovaść" />
+    <string id="taom_feat_erebor_p_desc" text="Usia viaskovaja vytvorčaść pavialičvajecca na 10%." />
+    <string id="taom_feat_erebor_sm" text="Majstry-Kavali" />
+    <string id="taom_feat_erebor_sm_desc" text="Vydatki enerhii na kavalstva źmianšajecca na 30%." />
+    <string id="taom_feat_erebor_ss" text="Horny Narod" />
+    <string id="taom_feat_erebor_ss_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na śniezie." />
+    <string id="taom_feat_erebor_ti" text="Hnomskaja Aščadnaść" />
+    <string id="taom_feat_erebor_ti_desc" text="Prybytak ad myta pavialičvajecca na 5%." />
+    <string id="taom_feat_gob_fc" text="Nienažernaja Zhraja" />
+    <string id="taom_feat_gob_fc_desc" text="Spažyvańnie ježy partyjaj pavialičvajecca na 20%." />
+    <string id="taom_feat_gob_ps" text="Hoblinskaja Zhraja" />
+    <string id="taom_feat_gob_ps_desc" text="Limit pamieru partyi pavialičvajecca na 40%." />
+    <string id="taom_feat_gob_rd" text="Hoblinskaja Zasada" />
+    <string id="taom_feat_gob_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 10%." />
+    <string id="taom_feat_gob_sm" text="Zapas Trafejnaj Zbroi" />
+    <string id="taom_feat_gob_sm_desc" text="Vydatki enerhii na kavalstva źmianšajecca na 10%." />
+    <string id="taom_feat_gob_ss" text="Tunelnyja Biehuny" />
+    <string id="taom_feat_gob_ss_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na śniezie." />
+    <string id="taom_feat_gob_vr" text="Biaskoncy Prypłod" />
+    <string id="taom_feat_gob_vr_desc" text="Chutkaść zjaŭleńnia dobraachvotnikaŭ u vioskach pavialičvajecca na 25%." />
+    <string id="taom_feat_gon_ai" text="Hondarskaja Dyscyplina" />
+    <string id="taom_feat_gon_ai_desc" text="Uznaharoda ŭpłyvam dla vojska pavialičvajecca na 30%." />
+    <string id="taom_feat_gon_gw" text="Varta Viežy" />
+    <string id="taom_feat_gon_gw_desc" text="Zarobak harnizonu źmianšajecca na 20%." />
+    <string id="taom_feat_gon_hg" text="Ziemli, Źniasilenyja Vajnoj" />
+    <string id="taom_feat_gon_hg_desc" text="Pryrost viaskovych ačahoŭ źmianšajecca na 15%." />
+    <string id="taom_feat_gon_loy" text="Dyscyplina Varty Viežy" />
+    <string id="taom_feat_gon_loy_desc" text="Łajalnaść sielišča pavialičvajecca na 1 za dzień." />
+    <string id="taom_feat_gon_mor" text="Hondarskaja Rašučaść" />
+    <string id="taom_feat_gon_mor_desc" text="Maral partyi pavialičvajecca na 5." />
+    <string id="taom_feat_gon_ps" text="Stałyja Vojski" />
+    <string id="taom_feat_gon_ps2" text="Ludzi Paloŭ" />
+    <string id="taom_feat_gon_ps2_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na raŭninach." />
+    <string id="taom_feat_gon_ps_desc" text="Limit pamieru partyi pavialičvajecca na 2.5%." />
+    <string id="taom_feat_gun_aic" text="Orčaja Arda" />
+    <string id="taom_feat_gun_aic_desc" text="Zbor vojska patrabuje na 40% mienš upłyvu." />
+    <string id="taom_feat_gun_gp" text="Razrabavanyja Zapasy" />
+    <string id="taom_feat_gun_gp_desc" text="Vytvorčaść ziernia pavialičvajecca na 15%." />
+    <string id="taom_feat_gun_ncta" text="Kaścianyja Kavali" />
+    <string id="taom_feat_gun_ncta_desc" text="+1 ramieśnik siarod ziamianaŭ u haradach." />
+    <string id="taom_feat_gun_nctg" text="Pravadyry Blednych Zahonaŭ" />
+    <string id="taom_feat_gun_nctg_desc" text="+3 vierchavoda bandaŭ siarod ziamianaŭ u haradach." />
+    <string id="taom_feat_gun_ncv" text="Kaścianyja Lahiery" />
+    <string id="taom_feat_gun_ncv_desc" text="Kolkaść ziamianaŭ u vioskach pavialičvajecca na 10%." />
+    <string id="taom_feat_gun_ps" text="Hornaja Zhraja" />
+    <string id="taom_feat_gun_ps_desc" text="Limit pamieru partyi pavialičvajecca na 20%." />
+    <string id="taom_feat_gun_rd" text="Orčyja Rabaŭniki" />
+    <string id="taom_feat_gun_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 25%." />
+    <string id="taom_feat_gun_ss" text="Hornyja Maradziory" />
+    <string id="taom_feat_gun_ss_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na śniezie." />
+    <string id="taom_feat_gun_vr" text="Hornaje Apałčeńnie" />
+    <string id="taom_feat_gun_vr_desc" text="Chutkaść zjaŭleńnia dobraachvotnikaŭ u vioskach pavialičvajecca na 20%." />
+    <string id="taom_feat_gun_w" text="Patrabavańni Zdabyčy" />
+    <string id="taom_feat_gun_w_desc" text="Zarobak partyi pavialičvajecca na 10%." />
+    <string id="taom_feat_har_ds" text="Syny Sonca" />
+    <string id="taom_feat_har_ds_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ pustelniach." />
+    <string id="taom_feat_har_ps" text="Zahony Charadryma" />
+    <string id="taom_feat_har_ps_desc" text="Limit pamieru partyi pavialičvajecca na 5%." />
+    <string id="taom_feat_harad_aic" text="Razjadnanyja Plamiony" />
+    <string id="taom_feat_harad_aic_desc" text="Zbor vojska patrabuje na 15% bolš upłyvu." />
+    <string id="taom_feat_harad_fc" text="Pustelnaja Tryvałaść" />
+    <string id="taom_feat_harad_fc_desc" text="Spažyvańnie ježy partyjaj źmianšajecca na 15%." />
+    <string id="taom_feat_harad_mor" text="Pahaniatyja Mumakiłaŭ" />
+    <string id="taom_feat_harad_mor_desc" text="Maral partyi pavialičvajecca na 5." />
+    <string id="taom_feat_harad_rd" text="Dzikaść Dalokaha Charadu" />
+    <string id="taom_feat_harad_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 15%." />
+    <string id="taom_feat_isen_cr" text="Vajskovaja Mašyna" />
+    <string id="taom_feat_isen_cr_desc" text="Vydatki na rekrutavańnie i palapšeńnie konnych vajaroŭ źmianšajecca na 15%." />
+    <string id="taom_feat_isen_cs" text="Pramysłovaja Moc" />
+    <string id="taom_feat_isen_cs_desc" text="Chutkaść budaŭnictva pavialičvajecca na 15%." />
+    <string id="taom_feat_isen_dp" text="Chvatka Sarumana" />
+    <string id="taom_feat_isen_dp_desc" text="Štrafy da adnosinaŭ za rašeńni karaleŭstva pavialičvajecca na 25%." />
+    <string id="taom_feat_isen_gw" text="Harnizon Ortanku" />
+    <string id="taom_feat_isen_gw_desc" text="Zarobak harnizonu źmianšajecca na 20%." />
+    <string id="taom_feat_isen_ncta" text="Pramysłovyja Kuźni" />
+    <string id="taom_feat_isen_ncta_desc" text="+1 ramieśnik siarod ziamianaŭ u haradach." />
+    <string id="taom_feat_isen_nctg" text="Kapitany Uruk-chajaŭ" />
+    <string id="taom_feat_isen_nctg_desc" text="+12 vierchavodaŭ bandaŭ siarod ziamianaŭ u haradach (adziny horad Izienhardu stanovicca bujnym centram rekrutavańnia)." />
+    <string id="taom_feat_isen_nctm" text="Kvatermajstry Ortanku" />
+    <string id="taom_feat_isen_nctm_desc" text="+2 handlara siarod ziamianaŭ." />
+    <string id="taom_feat_isen_ncv" text="Žalezny Pres" />
+    <string id="taom_feat_isen_ncv_desc" text="Kolkaść ziamianaŭ u vioskach pavialičvajecca na 10%." />
+    <string id="taom_feat_isen_ps" text="Lehijony Uruk-chajaŭ" />
+    <string id="taom_feat_isen_ps2" text="Farsiravany Marš" />
+    <string id="taom_feat_isen_ps2_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na raŭninach." />
+    <string id="taom_feat_isen_ps_desc" text="Limit pamieru partyi pavialičvajecca na 20%." />
+    <string id="taom_feat_isen_rd" text="Nabiehi Vajskovaj Mašyny" />
+    <string id="taom_feat_isen_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 20%." />
+    <string id="taom_feat_isen_sm" text="Pramysłovyja Kuźni" />
+    <string id="taom_feat_isen_sm_desc" text="Vydatki enerhii na kavalstva źmianšajecca na 20%." />
+    <string id="taom_feat_isen_sws" text="Bahnavyja Strajavyja Rychtavalniki" />
+    <string id="taom_feat_isen_sws_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na bahnach." />
+    <string id="taom_feat_khand_fc" text="Stepavaja Tryvałaść" />
+    <string id="taom_feat_khand_fc_desc" text="Spažyvańnie ježy partyjaj źmianšajecca na 10%." />
+    <string id="taom_feat_khand_ps" text="Mabilnaść Kalaśničych" />
+    <string id="taom_feat_khand_ps_desc" text="Limit pamieru partyi pavialičvajecca na 5%." />
+    <string id="taom_feat_khand_r" text="Najmickaja Nadbaŭka" />
+    <string id="taom_feat_khand_r_desc" text="Viadomaść za bitvy pavialičvajecca na 8%." />
+    <string id="taom_feat_khand_sts" text="Stepavyja Kalaśničyja" />
+    <string id="taom_feat_khand_sts_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ stepach." />
+    <string id="taom_feat_khand_ti" text="Danina Mordaru" />
+    <string id="taom_feat_khand_ti_desc" text="Prybytak ad myta źmianšajecca na 10%." />
+    <string id="taom_feat_loth_cs" text="Spradviečnaje Ramiastvo" />
+    <string id="taom_feat_loth_cs_desc" text="Chutkaść budaŭnictva źmianšajecca na 10%." />
+    <string id="taom_feat_loth_fc" text="Chleb Lembas" />
+    <string id="taom_feat_loth_fc_desc" text="Spažyvańnie ježy partyjaj źmianšajecca na 15%." />
+    <string id="taom_feat_loth_fs" text="Załaty Les" />
+    <string id="taom_feat_loth_fs_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ lasach." />
+    <string id="taom_feat_loth_gw" text="Achoŭniki Łoryjenu" />
+    <string id="taom_feat_loth_gw_desc" text="Zarobak harnizonu źmianšajecca na 20%." />
+    <string id="taom_feat_loth_loy" text="Elfijskaja Hracyja" />
+    <string id="taom_feat_loth_loy_desc" text="Łajalnaść sielišča pavialičvajecca na 0.5 za dzień." />
+    <string id="taom_feat_loth_mor" text="Elfijskaja Zhoda" />
+    <string id="taom_feat_loth_mor_desc" text="Maral partyi pavialičvajecca na 3." />
+    <string id="taom_feat_loth_vr" text="Zhasłaje Śviatło" />
+    <string id="taom_feat_loth_vr_desc" text="Chutkaść zjaŭleńnia dobraachvotnikaŭ u vioskach źmianšajecca na 15%." />
+    <string id="taom_feat_mmo_aic" text="Orčaja Arda" />
+    <string id="taom_feat_mmo_aic_desc" text="Zbor vojska patrabuje na 40% mienš upłyvu." />
+    <string id="taom_feat_mmo_cs" text="Hułkija Zali" />
+    <string id="taom_feat_mmo_cs_desc" text="Chutkaść budaŭnictva źmianšajecca na 10%." />
+    <string id="taom_feat_mmo_fc" text="Hałodnaje Vojska" />
+    <string id="taom_feat_mmo_fc_desc" text="Spažyvańnie ježy partyjaj pavialičvajecca na 15%." />
+    <string id="taom_feat_mmo_ps" text="Hornaje Vojska" />
+    <string id="taom_feat_mmo_ps_desc" text="Limit pamieru partyi pavialičvajecca na 30%." />
+    <string id="taom_feat_mmo_rd" text="Rušeńnie Piačornych Trolaŭ" />
+    <string id="taom_feat_mmo_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 15%." />
+    <string id="taom_feat_mmo_sm" text="Razrabavanyja Kuźni" />
+    <string id="taom_feat_mmo_sm_desc" text="Vydatki enerhii na kavalstva źmianšajecca na 15%." />
+    <string id="taom_feat_mmo_ss" text="Vyhadavanyja ŭ Horach" />
+    <string id="taom_feat_mmo_ss_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na śniezie." />
+    <string id="taom_feat_mor_aic" text="Vola Ciomnaha Vaładara" />
+    <string id="taom_feat_mor_aic_desc" text="Zbor vojska patrabuje na 60% mienš upłyvu." />
+    <string id="taom_feat_mor_gp" text="Pali Nurnu" />
+    <string id="taom_feat_mor_gp_desc" text="Vytvorčaść ziernia pavialičvajecca na 20%." />
+    <string id="taom_feat_mor_nctg" text="Hieroldy Čornaj Movy" />
+    <string id="taom_feat_mor_nctg_desc" text="+2 vierchavoda bandaŭ siarod ziamianaŭ u haradach." />
+    <string id="taom_feat_mor_ncv" text="Nahladčyki Raboŭ" />
+    <string id="taom_feat_mor_ncv_desc" text="Kolkaść ziamianaŭ u vioskach pavialičvajecca na 5%." />
+    <string id="taom_feat_mor_ns" text="Istoty Ciemry" />
+    <string id="taom_feat_mor_ns_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭnačy." />
+    <string id="taom_feat_mor_pls" text="Cieniavy Marš" />
+    <string id="taom_feat_mor_pls_desc" text="Chutkaść ruchu partyi pavialičvajecca na 5% na raŭninach." />
+    <string id="taom_feat_mor_ps" text="Ordy Saŭrona" />
+    <string id="taom_feat_mor_ps_desc" text="Limit pamieru partyi pavialičvajecca na 20%." />
+    <string id="taom_feat_mor_rd" text="Hnieŭ Saŭrona" />
+    <string id="taom_feat_mor_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 25%." />
+    <string id="taom_feat_mor_sws" text="Miortvyja Bahny" />
+    <string id="taom_feat_mor_sws_desc" text="Chutkaść ruchu partyi pavialičvajecca na 5% na bahnach." />
+    <string id="taom_feat_mor_vr" text="Rušeńnie Saŭrona" />
+    <string id="taom_feat_mor_vr_desc" text="Chutkaść zjaŭleńnia dobraachvotnikaŭ u vioskach pavialičvajecca na 20%." />
+    <string id="taom_feat_mor_w" text="Ciomnaja Danina" />
+    <string id="taom_feat_mor_w_desc" text="Zarobak partyi pavialičvajecca na 20%." />
+    <string id="taom_feat_mord_sm" text="Ciomnaje Kavalstva" />
+    <string id="taom_feat_mord_sm_desc" text="Vydatki enerhii na kavalstva źmianšajecca na 15%." />
+    <string id="taom_feat_mrk_aic" text="Izalacyjaniscki Dvor" />
+    <string id="taom_feat_mrk_aic_desc" text="Zbor vojska patrabuje na 15% bolš upłyvu." />
+    <string id="taom_feat_mrk_fc" text="Lasnoje Charčavańnie" />
+    <string id="taom_feat_mrk_fc_desc" text="Spažyvańnie ježy partyjaj źmianšajecca na 15%." />
+    <string id="taom_feat_mrk_fs" text="Lasnoje Panstva" />
+    <string id="taom_feat_mrk_fs_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ lasach." />
+    <string id="taom_feat_mrk_hg" text="Lasnaja Izalacyja" />
+    <string id="taom_feat_mrk_hg_desc" text="Pryrost viaskovych ačahoŭ źmianšajecca na 20%." />
+    <string id="taom_feat_mrk_mor" text="Lasnyja Poviazi" />
+    <string id="taom_feat_mrk_mor_desc" text="Maral partyi pavialičvajecca na 3." />
+    <string id="taom_feat_mrk_mp" text="Lasnyja Achoŭniki" />
+    <string id="taom_feat_mrk_mp_desc" text="Imaviernaść zjaŭleńnia vieteranaŭ u rušeńni pavialičvajecca na 25%." />
+    <string id="taom_feat_rhun_loy" text="Danina Ŭschodnikaŭ" />
+    <string id="taom_feat_rhun_loy_desc" text="Łajalnaść sielišča źmianšajecca na 0.5 za dzień." />
+    <string id="taom_feat_rhun_ps" text="Vojska Ŭschodnikaŭ" />
+    <string id="taom_feat_rhun_ps_desc" text="Limit pamieru partyi pavialičvajecca na 5%." />
+    <string id="taom_feat_rhun_rd" text="Daktryna Stepavych Nalotnikaŭ" />
+    <string id="taom_feat_rhun_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 15%." />
+    <string id="taom_feat_rhun_sts" text="Miežavyja Najeźniki Ŭschodnikaŭ" />
+    <string id="taom_feat_rhun_sts_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ stepach." />
+    <string id="taom_feat_riv_ai" text="Elfijskaja Mudraść" />
+    <string id="taom_feat_riv_ai_desc" text="Uznaharoda ŭpłyvam dla vojska pavialičvajecca na 35%." />
+    <string id="taom_feat_riv_aic" text="Elfijski Honar" />
+    <string id="taom_feat_riv_aic_desc" text="Zbor vojska patrabuje na 25% bolš upłyvu." />
+    <string id="taom_feat_riv_fc" text="Elfijskaja Aščadnaść" />
+    <string id="taom_feat_riv_fc_desc" text="Spažyvańnie ježy partyjaj źmianšajecca na 15%." />
+    <string id="taom_feat_riv_fs" text="Lasnaja Hracyja" />
+    <string id="taom_feat_riv_fs_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ lasach." />
+    <string id="taom_feat_riv_hg" text="Apošni Ŭtulny Dom" />
+    <string id="taom_feat_riv_hg_desc" text="Pryrost viaskovych ačahoŭ pavialičvajecca na 20%." />
+    <string id="taom_feat_riv_loy" text="Elfijskaja Mudraść" />
+    <string id="taom_feat_riv_loy_desc" text="Łajalnaść sielišča pavialičvajecca na 0.5 za dzień." />
+    <string id="taom_feat_roh_is" text="Zaležnaść ad Końnicy" />
+    <string id="taom_feat_roh_is_desc" text="Chutkaść partyi źmianšajecca na 10%, kali bolšaść składaje piachota." />
+    <string id="taom_feat_roh_loy" text="Braterstva Vaładaroŭ Koniej" />
+    <string id="taom_feat_roh_loy_desc" text="Łajalnaść sielišča pavialičvajecca na 0.5 za dzień." />
+    <string id="taom_feat_roh_mc" text="Spadčyna Vaładaroŭ Koniej" />
+    <string id="taom_feat_roh_mc_desc" text="Vydatki na rekrutavańnie i palapšeńnie konnych vajaroŭ źmianšajecca na 15%." />
+    <string id="taom_feat_roh_mor" text="Duch Vieršnikaŭ" />
+    <string id="taom_feat_roh_mor_desc" text="Maral partyi pavialičvajecca na 5." />
+    <string id="taom_feat_roh_mw" text="Najeźniki Marki" />
+    <string id="taom_feat_roh_mw_desc" text="Zarobak konnych vajaroŭ źmianšajecca na 15%." />
+    <string id="taom_feat_roh_pls" text="Vieršniki Raŭninaŭ" />
+    <string id="taom_feat_roh_pls_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% na raŭninach." />
+    <string id="taom_feat_shg_ds" text="Vandroŭniki Vydmaŭ" />
+    <string id="taom_feat_shg_ds_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ pustelniach." />
+    <string id="taom_feat_umb_cc" text="Karsarski Handal" />
+    <string id="taom_feat_umb_cc_desc" text="Košt stvareńnia karavanu źmianšajecca na 25%." />
+    <string id="taom_feat_umb_ds" text="Pustelnyja Karsary" />
+    <string id="taom_feat_umb_ds_desc" text="Chutkaść ruchu partyi pavialičvajecca na 10% ŭ pustelniach." />
+    <string id="taom_feat_umb_fc" text="Tryvałaść Čornych Numienorcaŭ" />
+    <string id="taom_feat_umb_fc_desc" text="Spažyvańnie ježy partyjaj źmianšajecca na 10%." />
+    <string id="taom_feat_umb_r" text="Karsarskaja Chvała" />
+    <string id="taom_feat_umb_r_desc" text="Viadomaść za bitvy pavialičvajecca na 8%." />
+    <string id="taom_feat_umb_rd" text="Daktryna Karsarskich Nalotaŭ" />
+    <string id="taom_feat_umb_rd_desc" text="Škoda ad rabavańniaŭ pavialičvajecca na 20%." />
+    <string id="taom_feat_umb_ti" text="Karsarskija Handlovyja Sietki" />
+    <string id="taom_feat_umb_ti_desc" text="Prybytak ad myta pavialičvajecca na 15%." />
+    <string id="taom_feat_umb_w" text="Karsarskaja Prahnaść" />
+    <string id="taom_feat_umb_w_desc" text="Zarobak partyi pavialičvajecca na 8%." />
+    <string id="taom_fief_hub_empty" text="Kiravańnie Vałaściami — niama ŭłasnych vałaściaŭ" />
+    <string id="taom_fief_hub_leave" text="Pakinuć" />
+    <string id="taom_fief_hub_manage" text="Kiravać hetaj vołaściu" />
+    <string id="taom_fief_hub_next" text="Nastupnaja vołaść" />
+    <string id="taom_fief_hub_prev" text="Papiaredniaja vołaść" />
+    <string id="taom_fief_hub_remote_disabled" text="Dystancyjnaja čarha budaŭnictva vyklučanaja — naviedajcie vołaść dla kiravańnia." />
+    <string id="taom_fief_hub_title" text="Kiravańnie Vałaściami — {NAME} ({KIND}) [{INDEX}/{COUNT}]" />
+    <string id="taom_fief_kind_castle" text="Zamak" />
+    <string id="taom_fief_kind_town" text="Horad" />
+    <string id="taom_fief_nav_label" text="Vołaści" />
+    <string id="taom_fief_no_fiefs" text="Vy jašče nia majecie vałaściaŭ." />
+    <string id="taom_force_supply_peace" text="Kali vy sprabujecie prymusić viaskoŭcaŭ addać tavary, niekatoryja žychary źbirajucca supraćstajać vam. Boj ź imi vykliča vajnu z {KINGDOM}." />
+    <string id="taom_force_vol_peace" text="Kali vy sprabujecie prymusić ziamianaŭ dać vam rekrutaŭ, niekatoryja žychary źbirajucca supraćstajać vam. Boj ź imi vykliča vajnu z {KINGDOM}." />
+    <string id="taom_hideout_desc_dunland" text="Siarod lasnych uzhorkaŭ Dunłandu vy zaŭvažajecie hruby lahier sa skuranych namiotaŭ i prymityŭnaha častakołu, napaŭschavany na palanie." />
+    <string id="taom_hideout_desc_erebor" text="Siarod zmročnych uschodnich uzhorkaŭ vy natraplajecie na Hnomski lahier Čarnakosych — kłanu, jaki daŭno ŭpaŭ u cień i zaniapad." />
+    <string id="taom_hideout_desc_goblin" text="Pad skałami Vysokaha Pieravału vy znachodzicie smurodnyja Hoblinskija chady, prakapanyja hłyboka ŭ hołaj skale." />
+    <string id="taom_hideout_desc_gundabad" text="Pad skałami Imhlistych Horaŭ vy znachodzicie brydkija chady Hundabadzkich Orkaŭ, prakapanyja ŭ hołaj skale." />
+    <string id="taom_hideout_desc_harad" text="Siarod vydmaŭ Charadu vy natraplajecie na zamaskavany lahier paŭdnioŭcaŭ vakoł schavanaj pustelnaj studni." />
+    <string id="taom_hideout_desc_mistymountainorcs" text="Pad skałami Imhlistych Horaŭ vy znachodzicie brydkija Orčyja chady, prakapanyja ŭ hołaj skale." />
+    <string id="taom_hideout_desc_rhun" text="Na šyrokich travianistych raŭninach Runu vy zaŭvažajecie pavozki i skuranyja namioty zahonu nalotnikaŭ Uschodnikaŭ, što stali lahieram u jary." />
+    <string id="taom_hideout_desc_umbar" text="Na paŭdniovym bierazie vy znachodzicie schavanuju buchtu, dzie na jakary stajać čornyja karabli karsaraŭ Umbaru." />
+    <string id="taom_main_menu_new_game" text="U Epochu Ludziej" />
+    <string id="taom_merc_contract" text="{CLAN} damovilisia vajavać razam z {KINGDOM}." />
+    <string id="taom_merc_end" text="{CLAN} bolš nia słužyć {KINGDOM}." />
+    <string id="taom_merc_rank" text="Najmit na słužbie {FACTION_INFORMAL_NAME}" />
+    <string id="taom_minor_intro" text="Ja — {CONVERSATION_CHARACTER.LINK} z {FACTION}." />
+    <string id="taom_nativeskinfixes_degraded" text="Praca NativeSkinFixes abmiežavanaja — dla hetaj zborki Bannerlord nia stvoranyja syhnatury šablonaŭ; standartny renderynh" />
+    <string id="taom_nativeskinfixes_loaded" text="NativeSkinFixes dziejničaje — vypraŭleńnie morfinhu covers_head i symulacyja tkaniny vałasoŭ/barady" />
+    <string id="taom_noble_rank" text="Šlachcič {FACTION_INFORMAL_NAME}" />
+    <string id="taom_peace_news" text="{FACTION1} i {FACTION2} zaklučyli mir." />
+    <string id="taom_player_alliance_formed" text="Chaŭrus zaklučany pamiž {PLAYER_KINGDOM} i {TARGET_KINGDOM}." />
+    <string id="taom_precompile_hint" text="Zahadzia kampiluje šejdary vajaroŭ i ryštunku, kab pieršyja bitvy nie tarmazili i nie zavisali. Zapuścicie znoŭ paśla luboj źmieny śpisu modaŭ: hulnia vydalaje skampilavanyja šejdary, kali śpis modulaŭ źmianiajecca." />
+    <string id="taom_precompile_inquiry_body" text="Zahružaje šerah schavanych bitvaŭ z vajarami, panami i bajavym ryštunkam TAOM dy asnoŭnaj hulni, kab ichnyja šejdary kampilavalisia ciapier, a nie padčas vašaj pieršaj bitvy z kožnaj kulturaj.{newline}{newline}Heta zojmie čas: pry pustym kešy šejdaraŭ čakajcie ad 20 da 70 chvilinaŭ. Pakińcie hulniu pracavać i nie pačynajcie inšaj bitvy; chod pracy pakazvajecca na ekranie zahruzki i ŭ radku stanu. Kab skasavać, u luby momant utrymlivajcie Ctrl+Shift+K.{newline}{newline}Hulnia vydalaje skampilavanyja šejdary pry kožnaj źmienie śpisu modulaŭ, tamu paŭtarycie praces paśla dadańnia, vydaleńnia abo pieraŭparadkavańnia modaŭ.{newline}{newline}Prachody scenaŭ (šejdary miascovaści i atmaśfiery ŭłasnych bajavych scenaŭ TAOM) vyklučanyja zmaŭčalna, bo vyklikajuć zboi na niekatorych videakartach. Pry patrebie ŭklučycie ich u naładach modu: TAOM, Graphics/Shader Precompilation.{newline}{newline}Kali zjavicca «Shader pre-compilation COMPLETE», možna hulać." />
+    <string id="taom_precompile_inquiry_title" text="Papiaredniaja Kampilacyja Šejdaraŭ" />
+    <string id="taom_precompile_shaders" text="Zahadzia skampilavać šejdary" />
+    <string id="taom_propose_call" text="Zaklikać {CALLED_KINGDOM} da Vajnu Suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}" />
+    <string id="taom_qa_cancel" text="Skasavać" />
+    <string id="taom_qa_confirm_msg" text="Užyć hetaje masavaje dziejańnie?" />
+    <string id="taom_qa_confirm_title" text="Paćvierdzić" />
+    <string id="taom_qa_desc" text="Abiarycie dziejańnie." />
+    <string id="taom_qa_no" text="Nie" />
+    <string id="taom_qa_ok" text="Dobra" />
+    <string id="taom_qa_title" text="Chutkija Dziejańni" />
+    <string id="taom_qa_yes" text="Tak" />
+    <string id="taom_raid_army" text="Vioska {SETTLEMENT} razrabavana vojskam {FACTION_NAME}, jakoje ŭznačalvaje {LORD.LINK}" />
+    <string id="taom_raid_noresist_peace" text="Vy prybyli rabavać {SETTLEMENT}. Supracivu niama. Rabavańnie hetaj vioski pačnie vajnu z {KINGDOM}." />
+    <string id="taom_raid_party" text="Vioska {SETTLEMENT} razrabavana {LORD.LINK} z {FACTION_NAME}" />
+    <string id="taom_raid_resist_peace" text="Vy prybyli rabavać {SETTLEMENT}. Niekatoryja žychary źbirajucca supraćstajać vam. Rabavańnie hetaj vioski pačnie vajnu z {KINGDOM}." />
+    <string id="taom_recruit_needs_resource" text="Patrabujecca {AMOUNT} {RESOURCE}" />
+    <string id="taom_res_badge_emissary" text="Cana elitnych vajaroŭ u emisara" />
+    <string id="taom_res_badge_paid_in" text="Palapšeńni, nabor i ŭtrymańnie apłačvajucca vašymi {RESOURCE}" />
+    <string id="taom_res_badge_recruit" text="Rekrut" />
+    <string id="taom_res_badge_title" text="Patrabujecca {RESOURCE}" />
+    <string id="taom_res_badge_upgrade" text="Palepšyć" />
+    <string id="taom_res_badge_upkeep" text="Utrymańnie za dzień" />
+    <string id="taom_res_daily_upkeep" text="{RESOURCE}: +{INCOME} prybytku, -{UPKEEP} na ŭtrymańnie (zastałosia: {BALANCE})" />
+    <string id="taom_res_desertion" text="{COUNT} elitnych vajaroŭ dezertyravali — vašyja {RESOURCE} vyčarpanyja!" />
+    <string id="taom_res_recruit_charge" text="-{AMOUNT} {RESOURCE} za {COUNT} {TROOP}" />
+    <string id="taom_res_tt_daily_change" text="Dzionnaja źmiena" />
+    <string id="taom_res_tt_days" text="{DAYS} dzion" />
+    <string id="taom_res_tt_depleted_in" text="Vyčarpajecca praz" />
+    <string id="taom_res_tt_deserting" text="Elitnyja vajary dezertyrujuć štodnia, pakul u vas niama {RESOURCE}" />
+    <string id="taom_res_tt_income" text="Prybytak ({TOWNS} haradoŭ)" />
+    <string id="taom_res_tt_net" text="Čysty vynik" />
+    <string id="taom_res_tt_next_tier" text="Nastupny ŭzrovień pry" />
+    <string id="taom_res_tt_next_tier_value" text="{THRESHOLD} ({NAME})" />
+    <string id="taom_res_tt_per_battle" text="Za bitvu" />
+    <string id="taom_res_tt_per_prisoner" text="Za pałonnaha" />
+    <string id="taom_res_tt_per_raid" text="Za rabavańnie" />
+    <string id="taom_res_tt_per_siege" text="Za abłohu" />
+    <string id="taom_res_tt_tier" text="Uzrovień" />
+    <string id="taom_res_tt_tier_value" text="{LEVEL} ({NAME})" />
+    <string id="taom_res_tt_troop_line" text="{TROOP} x{COUNT}" />
+    <string id="taom_res_tt_upkeep" text="Utrymańnie elitnych vajaroŭ ({TYPES} typaŭ vajaroŭ)" />
+    <string id="taom_res_upgrade_spend" text="-{AMOUNT} {RESOURCE} vydatkavana na palapšeńni (zastałosia {BALANCE})" />
+    <string id="taom_res_upkeep_overdraft" text="Utrymańnie ŭ pamiery {UPKEEP} {RESOURCE} pieravysiła vaš zapas {BALANCE}; ničoha nie zastałosia" />
+    <string id="taom_rf_attacked" text="Vaš prytułak atakavany! Napadnik — {ENEMY}." />
+    <string id="taom_rf_blocks_camp" text="Tut staić prytułak — raźbiarycie jaho, kab raźbić zvyčajny lahier." />
+    <string id="taom_rf_cancel" text="Skasavać" />
+    <string id="taom_rf_cap_refuge" text="Prytułak" />
+    <string id="taom_rf_cap_stronghold" text="Ćviardynia" />
+    <string id="taom_rf_clan_row_building" text="{NAME} (budujecca)" />
+    <string id="taom_rf_confirm" text="Paćvierdzić" />
+    <string id="taom_rf_dismantled" text="Prytułak razabrany; jahony harnizon i zapasy viartajucca ŭ vašu partyju." />
+    <string id="taom_rf_enemy" text="vorah" />
+    <string id="taom_rf_fallen" text="Vaš prytułak paŭ. Reštki harnizonu stračanyja; los kamiendanta vyrašycca razam z acalełymi." />
+    <string id="taom_rf_food_note" text="Harnizon charčujecca zapasami; papaŭniajcie schovišča, inakš jon budzie haładać." />
+    <string id="taom_rf_found_orders_warning" text="Zhortvańnie lahieru dziela pabudovy prytułku skasoŭvaje ŭsie zamovy prypasaŭ ź lahieru; ichnyja tavary i zołata stračvajucca." />
+    <string id="taom_rf_found_tooltip" text="Košt: {GOLD} denaraŭ. Abiarycie kamiendanta (kampańjona albo vajara, prasunutaha da aficera), a potym raźmiaścicie harnizon." />
+    <string id="taom_rf_founded" text="Prytułak zasnavany — raźmiaścicie harnizon, i tady pačniecca budoŭla." />
+    <string id="taom_rf_hold_note" text="Vaša kampanija zastajecca na miescy, pakul budujecca prytułak. Jana zmoža rušyć paśla zakančeńnia pracy." />
+    <string id="taom_rf_menu_gone" text="Pablizu niama prytułku." />
+    <string id="taom_rf_menu_orphan" text="Tut staić pakinuty prytułak, jaki nielha adnavić. Jaho lha tolki razabrać." />
+    <string id="taom_rf_menu_status" text="Tut staić vaš {TIER} — harnizon: {COUNT}." />
+    <string id="taom_rf_menu_status_warden" text="Tut staić vaš {TIER} — harnizon: {COUNT}, kamiendant: {WARDEN}." />
+    <string id="taom_rf_no_warden" text="Kab kiravać prytułkam, patrebny kampańjon albo vajar, jakoha lha prasunuć." />
+    <string id="taom_rf_opt_break" text="Razabrać prytułak" />
+    <string id="taom_rf_opt_enter" text="Uvajści ŭ prytułak" />
+    <string id="taom_rf_opt_found" text="Zasnavać tut prytułak" />
+    <string id="taom_rf_opt_items" text="Pakinuć tavary na zachoŭvańnie" />
+    <string id="taom_rf_opt_leave" text="Pakinuć" />
+    <string id="taom_rf_opt_manage" text="Kiravać harnizonam (vajary i pałonnyja)" />
+    <string id="taom_rf_opt_upgrade" text="Palepšyć da ćviardyni" />
+    <string id="taom_rf_party_name" text="Prytułak" />
+    <string id="taom_rf_promote_entry_tier" text="{NAME} (uzrovień {TIER}, prasunuć da aficera)" />
+    <string id="taom_rf_promote_failed" text="Nie ŭdałosia pryznačyć hetaha kamiendanta." />
+    <string id="taom_rf_raised" text="Prytułak zbudavany. Heta vaša pieradavaja baza; praz kiravańnie možna pakinuć u im vajaroŭ." />
+    <string id="taom_rf_reason_already_here" text="Tut užo staić prytułak — skarystajciesia kiravańniem im." />
+    <string id="taom_rf_reason_blocked" text="Tut nielha hetaha zrabić." />
+    <string id="taom_rf_reason_building" text="Prytułak jašče budujecca." />
+    <string id="taom_rf_reason_camp_type" text="U prytułak lha pieratvaryć tolki palavy abo ŭmacavany lahier." />
+    <string id="taom_rf_reason_disabled" text="Prytułki vyklučanyja ŭ naładach modu." />
+    <string id="taom_rf_reason_enlisted" text="Nielha budavać prytułak padčas słužby ŭ vojsku inšaha pana." />
+    <string id="taom_rf_reason_gold" text="Vam nie chapaje srodkaŭ — košt: {GOLD} denaraŭ." />
+    <string id="taom_rf_reason_limit" text="Vaš kłan užo maje maksimalnuju kolkaść prytułkaŭ, jakija lha ŭtrymlivać ({LIMIT})." />
+    <string id="taom_rf_reason_no_camp" text="Spačatku ŭładkujcie tut lahier, a potym pieratvarycie jaho ŭ prytułak." />
+    <string id="taom_rf_reason_no_refuge" text="Pablizu niama prytułku." />
+    <string id="taom_rf_reason_top_tier" text="Heta ŭžo ćviardynia — najvyšejšy ŭzrovień." />
+    <string id="taom_rf_reason_town" text="Zanadta blizka da horadu abo zamku — budujcie prytułak dalej ad sieliščaŭ." />
+    <string id="taom_rf_status_raising" text="Budujecca prytułak." />
+    <string id="taom_rf_status_upgrading" text="Pierabudova ŭ ćviardyniu." />
+    <string id="taom_rf_stronghold_done" text="Ćviardynia skončanaja; jaje ścieny i harnizon stali macniejšyja." />
+    <string id="taom_rf_tier_refuge" text="prytułak" />
+    <string id="taom_rf_tier_stronghold" text="ćviardynia" />
+    <string id="taom_rf_upgrade_no_gold" text="Brakuje zołata dla pierabudovy prytułku ŭ ćviardyniu." />
+    <string id="taom_rf_upgrade_tooltip" text="Košt: {GOLD} denaraŭ. Vaša kampanija zastajecca na miescy padčas pierabudovy ŭ ćviardyniu." />
+    <string id="taom_rf_upgrading" text="Prytułak pierabudoŭvajecca ŭ ćviardyniu — vašaja kampanija musić zastavacca da zakančeńnia pracy." />
+    <string id="taom_rf_warden_desc" text="Abiarycie kiraŭnika prytułku: kampańjona abo adnaho z vašych vajaroŭ, prasunutaha da aficera. Jon pakinie vašu partyju, kab kiravać prytułkam." />
+    <string id="taom_rf_warden_lost" text="Vaš prytułak straciŭ kamiendanta. Harnizon utrymlivaje lahier, ale ciapier jaho lha tolki razabrać." />
+    <string id="taom_rf_warden_title" text="Pryznačeńnie Kamiendanta" />
+    <string id="taom_ruler_rank" text="Haspadar {FACTION_INFORMAL_NAME}" />
+    <string id="taom_secondary_peace" text="{FACTION1} i {FACTION2} zaklučyli mir." />
+    <string id="taom_settlement_food_adjustment" text="Charčavańnie sielišča (TAOM)" />
+    <string id="taom_shaghana_desc" text="Šahana — uschodniaja ŭskraina Charadu, kraj raspalenych soncam stepaŭ i staražytnych ćviardyniaŭ. Jaje dzieviać plemiannych kłanaŭ — lutyja vajary, źviazanyja prysiahaj i kryvioj, što pałochajuć usich, chto advažvajecca im supraćstajać." />
+    <string id="taom_shaghana_name" text="Šahana" />
+    <string id="taom_shaghana_ruler_title" text="Taskrał" />
+    <string id="taom_shaghana_short_name" text="Šahana" />
+    <string id="taom_shaghana_title" text="Taskrałan Šahany" />
+    <string id="taom_siege_army" text="{TOWN_NAME} u abłozie! Vojska {FACTION_NAME} uznačalvaje {LORD.LINK}." />
+    <string id="taom_siege_army_link" text="{TOWN_NAME} u abłozie! Vojska {FACTION_NAME} uznačalvaje {LORD.LINK}." />
+    <string id="taom_siege_party" text="{TOWN_NAME} u abłozie! Siły {FACTION_NAME} uznačalvaje {LORD.LINK}." />
+    <string id="taom_siege_party_link" text="{TOWN_NAME} u abłozie! Siły {FACTION_NAME} uznačalvaje {LORD.LINK}." />
+    <string id="taom_sl_at_war" text="Padčas vajny tut nielha handlavać." />
+    <string id="taom_sl_cancel" text="Skasavać" />
+    <string id="taom_sl_cancelled" text="Zamovy prypasaŭ skasavanyja; tavary i zołata stračanyja." />
+    <string id="taom_sl_caravan_meet" text="Vaš karavan zabieśpiačeńnia rušyć da vas." />
+    <string id="taom_sl_caravan_name" text="Karavan Zabieśpiačeńnia" />
+    <string id="taom_sl_clear" text="Ačyścić" />
+    <string id="taom_sl_confirm" text="Paćvierdzić" />
+    <string id="taom_sl_delivered" text="Vašyja prypasy prybyli." />
+    <string id="taom_sl_dispatched" text="Karavan zabieśpiačeńnia vypraviŭsia da vašaj partyi." />
+    <string id="taom_sl_escort_companion" text="Kampańjon" />
+    <string id="taom_sl_escort_mercs" text="Najmity" />
+    <string id="taom_sl_escort_none" text="Niama" />
+    <string id="taom_sl_fail_blockaded" text="Nielha arhanizavać zabieśpiačeńnie padčas błakady." />
+    <string id="taom_sl_fail_disabled" text="Šlachi zabieśpiačeńnia vyklučanyja." />
+    <string id="taom_sl_fail_gold" text="Nie chapaje zołata dla hetaj zamovy." />
+    <string id="taom_sl_fail_no_route" text="Ciapier niama šlachu ad hetaj krynicy da vas." />
+    <string id="taom_sl_fail_source" text="Krynica zabieśpiačeńnia nie abranaja." />
+    <string id="taom_sl_fail_spawn" text="Nie ŭdałosia sabrać karavan zabieśpiačeńnia." />
+    <string id="taom_sl_fail_stock" text="Ničoha z abranaha vami ŭžo niama ŭ krynicy." />
+    <string id="taom_sl_good_row" text="{NAME} — {STOCK} u zapasie, {PRICE} denaraŭ" />
+    <string id="taom_sl_goods" text="Tavary" />
+    <string id="taom_sl_goods_header" text="Tavary ŭ zapasie" />
+    <string id="taom_sl_guard" text="Vartaŭnik" />
+    <string id="taom_sl_hit_detail" text="{STOCK} u zapasie, {PRICE} denaraŭ, na adlehłaści {DISTANCE}" />
+    <string id="taom_sl_hit_row" text="{ITEM} u {SOURCE}" />
+    <string id="taom_sl_lord_dispatched" text="{LORD} dasyłaje padmacavańnie, jano ŭžo ŭ darozie." />
+    <string id="taom_sl_lost" text="Karavan zabieśpiačeńnia stračany!" />
+    <string id="taom_sl_order" text="Zamović Prypasy" />
+    <string id="taom_sl_order_failed" text="Nie ŭdałosia raźmiaścić zamovu." />
+    <string id="taom_sl_rel_allied" text="Chaŭruśnickaja" />
+    <string id="taom_sl_rel_enemy" text="Varožaja" />
+    <string id="taom_sl_rel_lord" text="Šlachieckaja" />
+    <string id="taom_sl_rel_neutral" text="Niejtralnaja" />
+    <string id="taom_sl_rel_own" text="Ułasnaja" />
+    <string id="taom_sl_screen_open_failed" text="Nie ŭdałosia adkryć ekran zabieśpiačeńnia (hladzicie žurnał). Viartańnie da mapy." />
+    <string id="taom_sl_screen_title" text="Zamova Prypasaŭ" />
+    <string id="taom_sl_search_capped" text="Supadzieńniaŭ: {COUNT}, pakazanyja najbližejšyja {SHOWN}. Udakładnicie pošuk." />
+    <string id="taom_sl_search_count" text="Supadzieńniaŭ: {COUNT}, najbližejšyja spačatku." />
+    <string id="taom_sl_search_none" text="Nivodnaja krynica nia maje hetaha ŭ zapasie." />
+    <string id="taom_sl_search_placeholder" text="Šukać tavary na ŭsich kirmašach" />
+    <string id="taom_sl_source_row" text="{NAME} ({RELATION})" />
+    <string id="taom_sl_source_row_blocked" text="{NAME} ({RELATION}) — {REASON}" />
+    <string id="taom_sl_total" text="Usiaho" />
+    <string id="taom_sl_transport" text="Pieravozka" />
+    <string id="taom_sl_troop_row" text="{NAME} — {COUNT} dastupna, {PRICE} denaraŭ" />
+    <string id="taom_sl_troops" text="Rekruty" />
+    <string id="taom_sl_troops_header" text="Dobraachvotniki (rekruty)" />
+    <string id="taom_str_adjective_for_culture.abanissa" text="Abaniskaja" />
+    <string id="taom_str_adjective_for_culture.aserai" text="Charadzkaja" />
+    <string id="taom_str_adjective_for_culture.battania" text="Varaskaja" />
+    <string id="taom_str_adjective_for_culture.bluecraig" text="Hoblinskaja" />
+    <string id="taom_str_adjective_for_culture.dolguldur" text="Dołhułdurskaja" />
+    <string id="taom_str_adjective_for_culture.empire" text="Dunłandzkaja" />
+    <string id="taom_str_adjective_for_culture.erebor" text="Hnomskaja" />
+    <string id="taom_str_adjective_for_culture.goblin" text="Hoblinskaja" />
+    <string id="taom_str_adjective_for_culture.gondor" text="Hondarskaja" />
+    <string id="taom_str_adjective_for_culture.gundabad" text="Hundabadzkaja" />
+    <string id="taom_str_adjective_for_culture.isengard" text="Izienhardzkaja" />
+    <string id="taom_str_adjective_for_culture.khuzait" text="Uschodnickaja" />
+    <string id="taom_str_adjective_for_culture.lindon" text="Lindanskaja" />
+    <string id="taom_str_adjective_for_culture.lothlorien" text="Łatłoryjenskaja" />
+    <string id="taom_str_adjective_for_culture.mirkwood" text="Zmročnaleskaja" />
+    <string id="taom_str_adjective_for_culture.mistymountainorcs" text="Orčaja" />
+    <string id="taom_str_adjective_for_culture.mordor" text="Mordarskaja" />
+    <string id="taom_str_adjective_for_culture.rivendell" text="Ryviendelskaja" />
+    <string id="taom_str_adjective_for_culture.shaghana" text="Šahanskaja" />
+    <string id="taom_str_adjective_for_culture.sturgia" text="Bardynskaja" />
+    <string id="taom_str_adjective_for_culture.umbar" text="Umbarskaja" />
+    <string id="taom_str_adjective_for_culture.vlandia" text="Rochanskaja" />
+    <string id="taom_str_adjective_for_faction.abanissa" text="Abaniskaja" />
+    <string id="taom_str_adjective_for_faction.aserai" text="Charadzkaja" />
+    <string id="taom_str_adjective_for_faction.battania" text="Varaskaja" />
+    <string id="taom_str_adjective_for_faction.bluecraig" text="Hoblinskaja" />
+    <string id="taom_str_adjective_for_faction.dolguldur" text="Dołhułdurskaja" />
+    <string id="taom_str_adjective_for_faction.empire" text="Dunłandzkaja" />
+    <string id="taom_str_adjective_for_faction.erebor" text="Ereborskaja" />
+    <string id="taom_str_adjective_for_faction.goblin" text="Hoblinskaja" />
+    <string id="taom_str_adjective_for_faction.gondor" text="Hondarskaja" />
+    <string id="taom_str_adjective_for_faction.gundabad" text="Hundabadzkaja" />
+    <string id="taom_str_adjective_for_faction.isengard" text="Izienhardzki" />
+    <string id="taom_str_adjective_for_faction.khuzait" text="Uschodnickaja" />
+    <string id="taom_str_adjective_for_faction.lindon" text="Lindanskaja" />
+    <string id="taom_str_adjective_for_faction.lothlorien" text="Haładrymskaja" />
+    <string id="taom_str_adjective_for_faction.mirkwood" text="Lasny Elfijskaja" />
+    <string id="taom_str_adjective_for_faction.mistymountainorcs" text="Orčaja" />
+    <string id="taom_str_adjective_for_faction.mordor" text="Mordarskaja" />
+    <string id="taom_str_adjective_for_faction.rivendell" text="Ryviendelskaja" />
+    <string id="taom_str_adjective_for_faction.shaghana" text="Šahanskaja" />
+    <string id="taom_str_adjective_for_faction.sturgia" text="Bardynskaja" />
+    <string id="taom_str_adjective_for_faction.umbar" text="Karsarskaja" />
+    <string id="taom_str_adjective_for_faction.vlandia" text="Rochanskaja" />
+    <string id="taom_str_culture_description.abanissa" text="Abanisa lažyć na dalokim poŭdni Charadu — panstva vilhotnych džunhlaŭ i staražytnych dynastyjaŭ kamiennych pałacaŭ. Vialikija Damy Abanisy kirujuć žachlivymi bajavymi źviarami i dyscyplinavanymi vojskami kapijnikaŭ, padparadkoŭvajučysia tolki samomu Saŭronu. Pad dynastyčnymi ściahami jany iduć, vyklikajučy pavahu i žach va ŭsich paŭdniovych ziemlach." />
+    <string id="taom_str_culture_description.aserai" text="Charadrym, vajary paŭdniovych pustelniaŭ, — luty i tryvały narod, chaŭruśnik Saŭrona. Viadomyja ekzatyčnymi bajavymi źviarami i ŭmiełaj końnicaj, jany iduć na vajnu pad barvovymi ściahami. Hordyja i viernyja svaim tradycyjam, jany prynosiać dzikaść pustelni na pali bitvaŭ Mižziemja." />
+    <string id="taom_str_culture_description.battania" text="Varahi Chandu — biaźlitasny i vajaŭničy narod uschodnich stepaŭ. Słavutyja majsterstvam vierchavoj jazdy i śmiarotnymi kalaśnicami, jany majuć admietny i žorstki sposab vajny. Na baku Saŭrona Varahi zmahajucca za ŭładu i zdabyču, siejučy strach va ŭsim Mižziemji." />
+    <string id="taom_str_culture_description.bluecraig" text="Hobliny Ered Luinu — šmatlikaja, złaja zhraja, što žyvie ŭ padziemnych chodach Siniaj Skały. Pad kiraŭnictvam svajho Vialikaha Hoblina i drobnych kapitanaŭ jany biaskonca rabujuć hornyja darohi, ruchomyja skvapnaściu i staražytnaj nianaviściu da Volnych Narodaŭ." />
+    <string id="taom_str_culture_description.dolguldur" text="Słuhi Doł Hułduru pad kamandavańniem Niekramanta — ciomnaja i złaviesnaja siła. Schavanyja ŭ apahanienym Zmročnym Lesie, jany asłablajuć vorahaŭ zdradaj i cieniem. Orki, Varhi i inšyja brydkija istoty iduć siejać strach i zaniapad pa ŭsim Mižziemji." />
+    <string id="taom_str_culture_description.empire" text="Dunłandcy, lutyja horcy zachodnich vysakahorjaŭ, — hordy i staražytny narod. Zataiŭšy kryŭdu na Rochiryma, jany viadomyja partyzanskaj taktykaj i ŭpartaściu ŭ bai. Abjadnanyja mocnymi pravadyrami, jany zmahajucca za vyžyvańnie i viartańnie ziemlaŭ, jakija ličać svaimi pa pravie." />
+    <string id="taom_str_culture_description.erebor" text="Šlachietnyja Hnomy Ereboru słaviacca ramiastvom, tryvałaściu i honaram. U zalach Samotnaj Hary jany kujuć mahutnuju zbroju i skarby nieparaŭnalnaj pryhažości. U kalčuhach i ź siakierami jany niepachisna i advažna baroniać svoj rod, imknučysia viarnuć spadčynu i zachavać jaje ad usich pahrozaŭ." />
+    <string id="taom_str_culture_description.goblin" text="Hobliny Vysokaha Pieravału — šmatlikaja, złaja zhraja, što žyvie ŭ padziemnych chodach Hoblin-Horadu. Pad kiraŭnictvam svajho Vialikaha Hoblina i drobnych kapitanaŭ jany biaskonca rabujuć hornyja darohi, ruchomyja skvapnaściu i staražytnaj nianaviściu da Volnych Narodaŭ." />
+    <string id="taom_str_culture_description.gondor" text="Hondarcy, naščadki Numienorskich vyhnancaŭ, — hordyja zachavalniki najvialikšaha karaleŭstva Ludziej u Mižziemji. Słavuty vysokimi kamiennymi ćviardyniami i niepachisnaj advahaj, Hondar — bastyjon nadziei suprać nasoŭvanaha cieniu Mordaru. Jahonyja dyscyplinavanyja vojski z advažnaj piachoty, umiełych łučnikaŭ i konnych rycaraŭ stajać ščytom dla ŭsich Volnych Narodaŭ. Pad kiraŭnictvam šlachietnych namieśnikaŭ i kapitanaŭ Hondarcy trymajucca tradycyjaŭ i niepachisna vykonvajuć abaviazak baranić karaleŭstva dy jahonuju spadčynu." />
+    <string id="taom_str_culture_description.gundabad" text="Orki Hundabadu, što žyvuć u achutanych tumanam harach, — žorstkaja i dzikaja siła. Pad kiraŭnictvam vojskavodaŭ jany biaskonca napadajuć na susiednija ziemli. Ruchomyja nianaviściu i žorstkaściu, jany niaŭmolna imknucca padparadkavać poŭnač." />
+    <string id="taom_str_culture_description.isengard" text="Vojski Izienhardu pad kiraŭnictvam Sarumana Biełaha — hroznaja siła Uruk-chajaŭ i najmitaŭ. U ahni pramysłovaści dla ich stvarajucca zbroja i daśpiechi, pryznačanyja dla źniščeńnia. Siły Izienhardu iduć na vajnu ź biaźlitasnaj efektyŭnaściu, imknučysia da zavajovaŭ i panavańnia." />
+    <string id="taom_str_culture_description.khuzait" text="Uschodniki — hordy i dyscyplinavany narod šyrokich uschodnich ziemlaŭ za Mordaram. Słavutyja tryvałaściu i vajennym majsterstvam, jany adnačasova ziemlaroby i vajary, spałučajuć ziemlarobčyja tradycyi ź lutaj bajavoj kulturaj. Ichnyja vojski viadomyja hroznaj końnicaj u azdoblenych daśpiechach, sa śmiarotnymi kopjami i łukami. Majučy bahatuju ramiesnuju spadčynu i viernaść svajmu rodu, Uschodniki iduć na vajnu pad jarkimi załatymi i barvovymi ściahami, pałochajučy vorahaŭ. Viernaść Saŭronu zrabiła ich hroznaj siłaj, što abjadnoŭvajecca pad jahonym cieniem dziela pašyreńnia ŭłady pa ŭsim Mižziemji." />
+    <string id="taom_str_culture_description.lindon" text="Lindan, Šeryja Havani, — prystanak mudraści i pryhažości pad kiraŭnictvam Kirdana Karabielnika. Na bierahach Zatoki Łun jahony narod vyvučaje padańni i zachoŭvaje staražytnyja viedy Mižziemja. Elfy Lindanu dajuć parady i dapamohu tym, chto supraćstaić ciemry, zachoŭvajučy śviatło nadziei i adzinstva." />
+    <string id="taom_str_culture_description.lothlorien" text="Haładrym Łatłoryjenu, žychary Załatoha Lesu, — nieziamny i šlachietny narod pad kiraŭnictvam Vaładarki Haładryel i Vaładara Kieleborna. Majstry stralby z łuka i lasnoj vajny, jany baroniać svajo začaravanaje panstva ź nieparaŭnalnym umielstvam. Ichnaja viernaść rodu i radzimie niepachisnaja, a tonkaja mahija zachoŭvaje Łatłoryjen prystankam nadziei i śviatła siarod narastajučaha cieniu." />
+    <string id="taom_str_culture_description.mirkwood" text="Lasnyja Elfy Zmročnaha Lesu pad kiraŭnictvam karala Tranduiła — achoŭniki vialikaha i tajamničaha lesu. Słavutyja sprytam i majsterstvam łuka, jany źlivajucca ź cieniami i bjuć dakładna dy hracyjozna. Ichnaje panstva pryhožaje i niebiaśpiečnaje, abaronienaje rašučaściu vajaroŭ i spradviečnaj mudraściu karala. Zaciata niezaležnyja, Elfy Zmročnaha Lesu zmahajucca za zachavańnie svajho lesu suprać nastupu ciemry." />
+    <string id="taom_str_culture_description.mistymountainorcs" text="Orki Imhlistych Horaŭ — žorstkaje i nieźličonaje vojska vysokich viaršyniaŭ. Pad kiraŭnictvam vojskavodaŭ jany biaskonca rabujuć ziemli ŭnizie, niaŭmolnyja ŭ žorstkaści i prahnieńni zavajovaŭ." />
+    <string id="taom_str_culture_description.mordor" text="Vojski Mordaru, sfarmavanyja ŭ cieni Hary Losu, — niaŭmolnaja siła ciemry pad kamandavańniem Saŭrona, Ciomnaha Vaładara. Z Orkaŭ, Trolaŭ i złych Ludziej jany iduć na vajnu pad pałymianym Vokam, siejučy strach i źniščeńnie. Hetyja lehijony ruchomyja žorstkaściu i rabstvam, uzbrojenyja zubčastymi klinkami i hrubymi daśpiechami. Źviazanyja žaleznaj volaj Saŭrona, siły Mordaru — śmiarotny pryliŭ, što prahnie achinuć usio Mižziemje cieniem." />
+    <string id="taom_str_culture_description.rivendell" text="Ryviendeł, Apošni Ŭtulny Dom, — prystanak mudraści i pryhažości pad kiraŭnictvam Vaładara Ełronda. Schavany ŭ Imhlistych Horach, jahony narod vyvučaje padańni i zachoŭvaje staražytnyja viedy Mižziemja. Elfy Ryviendełu dajuć parady i dapamohu tym, chto supraćstaić ciemry, zachoŭvajučy śviatło nadziei i adzinstva." />
+    <string id="taom_str_culture_description.shaghana" text="Šahana — uschodniaja ŭskraina Charadu, kraj raspalenych soncam stepaŭ i staražytnych ćviardyniaŭ. Jaje dzieviać plemiannych kłanaŭ — lutyja vieršniki i nalotniki, źviazanyja prysiahaj i kryvioj, što pałochajuć usich, chto advažvajecca im supraćstajać. Jany padparadkoŭvajucca svajmu Taskrału, a praź jaho — voli Saŭrona." />
+    <string id="taom_str_culture_description.sturgia" text="Bardynhi Dejłu, naščadki Barda Łučnika, — hordy i pracavity narod, što žyvie ŭ cieni Ereboru. Słavutyja ŭmiełymi łučnikami i dyscyplinavanymi vajarami, jany baroniać svoj kvitniejučy horad i handlovyja šlachi poŭnačy. Zjadnanyja mocnym pačućciom supolnaści i honaru, Bardynhi niepachisna supraćstajać ciemry, jakaja pahražaje ichnym ziemlam." />
+    <string id="taom_str_culture_description.umbar" text="Karsary Ŭmbaru, marskija nalotniki i majstry marachodztva, — biaźlitasny i chitry narod, chaŭruśnik Saŭrona. Słavutyja chutkimi karablami i niaŭmolnaj marskoj vajnoj, jany pałochajuć uźbiarežžy Mižziemja. Hordyja svajoj marskoj spadčynaj, jany niasuć chaos moraŭ na sušu, napadajučy i rabujučy ŭ imia svaich ciomnych chaŭrusaŭ." />
+    <string id="taom_str_culture_description.vlandia" text="Rochirym, viadomyja jak Konnyja Vaładary, — hordy i šlachietny narod Rochanu, panstva šyrokich adkrytych raŭninaŭ i pakatych uzhorkaŭ. Jany słaviacca vieršnickim majsterstvam i nieparaŭnalnaj końnicaj, asnovaj svajoj vajennaj siły. U zhurtavanym fieadalnym hramadztvie ich viaduć karol i viernaja šlachta, źviazanyja honaram i tradycyjaj baranić ziamlu dy narod. Zaciata niezaležnyja, jany najvyšej ceniać svabodu, a ichnyja vajary vučacca bicca kopjami, miačami i łukami, siedziačy na mahutnych skakunach." />
+    <string id="taom_str_culture_rich_name.abanissa" text="Abanisa" />
+    <string id="taom_str_culture_rich_name.aserai" text="Charadrym" />
+    <string id="taom_str_culture_rich_name.battania" text="Varahi" />
+    <string id="taom_str_culture_rich_name.bluecraig" text="Hobliny" />
+    <string id="taom_str_culture_rich_name.dolguldur" text="Doł Hułdur" />
+    <string id="taom_str_culture_rich_name.empire" text="Dunłand" />
+    <string id="taom_str_culture_rich_name.erebor" text="Hnomy" />
+    <string id="taom_str_culture_rich_name.goblin" text="Hobliny" />
+    <string id="taom_str_culture_rich_name.gondor" text="Hondar" />
+    <string id="taom_str_culture_rich_name.gundabad" text="Hundabadzkija Orki" />
+    <string id="taom_str_culture_rich_name.isengard" text="Uruk-chaj" />
+    <string id="taom_str_culture_rich_name.khuzait" text="Uschodniki" />
+    <string id="taom_str_culture_rich_name.lindon" text="Fałatrym" />
+    <string id="taom_str_culture_rich_name.lothlorien" text="Haładrym" />
+    <string id="taom_str_culture_rich_name.mirkwood" text="Silvany" />
+    <string id="taom_str_culture_rich_name.mistymountainorcs" text="Orki Imhlistych Horaŭ" />
+    <string id="taom_str_culture_rich_name.mordor" text="Mordar" />
+    <string id="taom_str_culture_rich_name.rivendell" text="Noldar" />
+    <string id="taom_str_culture_rich_name.shaghana" text="Šahana" />
+    <string id="taom_str_culture_rich_name.sturgia" text="Bardynhi" />
+    <string id="taom_str_culture_rich_name.umbar" text="Umbar" />
+    <string id="taom_str_culture_rich_name.vlandia" text="Rochirym" />
+    <string id="taom_str_faction_formal_name_for_culture.abanissa" text="Daminijon Abanisy" />
+    <string id="taom_str_faction_formal_name_for_culture.aserai" text="Karaleŭstva Charadu" />
+    <string id="taom_str_faction_formal_name_for_culture.battania" text="Varahi Chandu" />
+    <string id="taom_str_faction_formal_name_for_culture.bluecraig" text="Hobliny Siniaj Skały" />
+    <string id="taom_str_faction_formal_name_for_culture.dolguldur" text="Siły Doł Hułduru" />
+    <string id="taom_str_faction_formal_name_for_culture.empire" text="Kłany Dunłandu" />
+    <string id="taom_str_faction_formal_name_for_culture.erebor" text="Karaleŭstva pad Haroj" />
+    <string id="taom_str_faction_formal_name_for_culture.goblin" text="Hobliny Hoblin-Horadu" />
+    <string id="taom_str_faction_formal_name_for_culture.gondor" text="Hondar" />
+    <string id="taom_str_faction_formal_name_for_culture.gundabad" text="Orki Hundabadu" />
+    <string id="taom_str_faction_formal_name_for_culture.isengard" text="Siły Izienhardu" />
+    <string id="taom_str_faction_formal_name_for_culture.khuzait" text="Uschodniki Runu" />
+    <string id="taom_str_faction_formal_name_for_culture.lindon" text="Šeryja Havani" />
+    <string id="taom_str_faction_formal_name_for_culture.lothlorien" text="Załaty Les" />
+    <string id="taom_str_faction_formal_name_for_culture.mirkwood" text="Panstva Zmročnaha Lesu" />
+    <string id="taom_str_faction_formal_name_for_culture.mistymountainorcs" text="Orki Imhlistych Horaŭ" />
+    <string id="taom_str_faction_formal_name_for_culture.mordor" text="Mordar" />
+    <string id="taom_str_faction_formal_name_for_culture.rivendell" text="Apošni Ŭtulny Dom" />
+    <string id="taom_str_faction_formal_name_for_culture.shaghana" text="Plamiony Šahany" />
+    <string id="taom_str_faction_formal_name_for_culture.sturgia" text="Karaleŭstva Dejłu" />
+    <string id="taom_str_faction_formal_name_for_culture.umbar" text="Karsary Umbaru" />
+    <string id="taom_str_faction_formal_name_for_culture.vlandia" text="Rydarmark" />
+    <string id="taom_str_faction_informal_name_for_culture.abanissa" text="Abanisa" />
+    <string id="taom_str_faction_informal_name_for_culture.aserai" text="Charad" />
+    <string id="taom_str_faction_informal_name_for_culture.battania" text="Chand" />
+    <string id="taom_str_faction_informal_name_for_culture.bluecraig" text="Hobliny" />
+    <string id="taom_str_faction_informal_name_for_culture.dolguldur" text="Doł Hułdur" />
+    <string id="taom_str_faction_informal_name_for_culture.empire" text="Dunłand" />
+    <string id="taom_str_faction_informal_name_for_culture.erebor" text="Erebor" />
+    <string id="taom_str_faction_informal_name_for_culture.goblin" text="Hobliny" />
+    <string id="taom_str_faction_informal_name_for_culture.gondor" text="Hondar" />
+    <string id="taom_str_faction_informal_name_for_culture.gundabad" text="Hundabad" />
+    <string id="taom_str_faction_informal_name_for_culture.isengard" text="Izienhard" />
+    <string id="taom_str_faction_informal_name_for_culture.khuzait" text="Run" />
+    <string id="taom_str_faction_informal_name_for_culture.lindon" text="Lindan" />
+    <string id="taom_str_faction_informal_name_for_culture.lothlorien" text="Łatłoryjen" />
+    <string id="taom_str_faction_informal_name_for_culture.mirkwood" text="Lasnoje Panstva" />
+    <string id="taom_str_faction_informal_name_for_culture.mistymountainorcs" text="Orki" />
+    <string id="taom_str_faction_informal_name_for_culture.mordor" text="Słuhi Saŭrona" />
+    <string id="taom_str_faction_informal_name_for_culture.rivendell" text="Ryviendeł" />
+    <string id="taom_str_faction_informal_name_for_culture.shaghana" text="Šahana" />
+    <string id="taom_str_faction_informal_name_for_culture.sturgia" text="Dejł" />
+    <string id="taom_str_faction_informal_name_for_culture.umbar" text="Umbar" />
+    <string id="taom_str_faction_informal_name_for_culture.vlandia" text="Rochan" />
+    <string id="taom_str_faction_noble_name_with_title.abanissa" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.aserai" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.battania" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.bluecraig" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.dolguldur" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.empire" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.erebor" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.goblin" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.gondor" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.gundabad" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.isengard" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.khuzait" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.lindon" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.lothlorien" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.mirkwood" text="{?RULER.GENDER}Nahladnica{?}Achoŭnik{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.mistymountainorcs" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.mordor" text="{?RULER.GENDER}Nahladnica{?}Nahladnik{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.rivendell" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.shaghana" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.sturgia" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.umbar" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_noble_name_with_title.vlandia" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_official.abanissa" text="pan Domu" />
+    <string id="taom_str_faction_official.abanissa_f" text="pani Domu" />
+    <string id="taom_str_faction_official.aserai" text="pan Charadu" />
+    <string id="taom_str_faction_official.aserai_f" text="pani Charadu" />
+    <string id="taom_str_faction_official.battania" text="pan Chandu" />
+    <string id="taom_str_faction_official.battania_f" text="pani Chandu" />
+    <string id="taom_str_faction_official.bluecraig" text="pravadyr Siniaj Skały" />
+    <string id="taom_str_faction_official.bluecraig_f" text="pravadyrka Siniaj Skały" />
+    <string id="taom_str_faction_official.dolguldur" text="słuha Doł Hułduru" />
+    <string id="taom_str_faction_official.dolguldur_f" text="słuha Doł Hułduru" />
+    <string id="taom_str_faction_official.empire" text="kłanaviec Dunłandu" />
+    <string id="taom_str_faction_official.empire_f" text="kłanaŭka Dunłandu" />
+    <string id="taom_str_faction_official.erebor" text="šlachietny Hnom" />
+    <string id="taom_str_faction_official.erebor_f" text="šlachietnaja Hnomka" />
+    <string id="taom_str_faction_official.goblin" text="pravadyr Hoblin-Horadu" />
+    <string id="taom_str_faction_official.goblin_f" text="pravadyrka Hoblin-Horadu" />
+    <string id="taom_str_faction_official.gondor" text="šlachietny pan" />
+    <string id="taom_str_faction_official.gondor_f" text="šlachietnaja pani" />
+    <string id="taom_str_faction_official.gundabad" text="pravadyr Hundabadu" />
+    <string id="taom_str_faction_official.gundabad_f" text="pravadyrka Hundabadu" />
+    <string id="taom_str_faction_official.isengard" text="kapitan Izienhardu" />
+    <string id="taom_str_faction_official.isengard_f" text="kapitanka Izienhardu" />
+    <string id="taom_str_faction_official.khuzait" text="pan Runu" />
+    <string id="taom_str_faction_official.khuzait_f" text="pani Runu" />
+    <string id="taom_str_faction_official.lindon" text="znaŭca daŭniny Lindanu" />
+    <string id="taom_str_faction_official.lindon_f" text="lekarka Lindanu" />
+    <string id="taom_str_faction_official.lothlorien" text="achoŭnik Łatłoryjenu" />
+    <string id="taom_str_faction_official.lothlorien_f" text="vartaŭnica Łatłoryjenu" />
+    <string id="taom_str_faction_official.mirkwood" text="lasny abaronca" />
+    <string id="taom_str_faction_official.mirkwood_f" text="lasnaja vartaŭnica" />
+    <string id="taom_str_faction_official.mistymountainorcs" text="pravadyr Imhlistych Horaŭ" />
+    <string id="taom_str_faction_official.mistymountainorcs_f" text="pravadyrka Imhlistych Horaŭ" />
+    <string id="taom_str_faction_official.mordor" text="kapitan Saŭrona" />
+    <string id="taom_str_faction_official.mordor_f" text="słuha Ciomnaha Vaładara" />
+    <string id="taom_str_faction_official.rivendell" text="znaŭca daŭniny Ryviendełu" />
+    <string id="taom_str_faction_official.rivendell_f" text="lekarka Ryviendełu" />
+    <string id="taom_str_faction_official.shaghana" text="kłanavy pravadyr" />
+    <string id="taom_str_faction_official.shaghana_f" text="kłanavaja pani" />
+    <string id="taom_str_faction_official.sturgia" text="pan Dejłu" />
+    <string id="taom_str_faction_official.sturgia_f" text="pani Dejłu" />
+    <string id="taom_str_faction_official.umbar" text="karsar Umbaru" />
+    <string id="taom_str_faction_official.umbar_f" text="karsar Umbaru" />
+    <string id="taom_str_faction_official.vlandia" text="pan Rochanu" />
+    <string id="taom_str_faction_official.vlandia_f" text="pani Rochanu" />
+    <string id="taom_str_faction_ruler.abanissa" text="Čadžafan" />
+    <string id="taom_str_faction_ruler.abanissa_f" text="Čadžafana" />
+    <string id="taom_str_faction_ruler.aserai" text="Pravadyr" />
+    <string id="taom_str_faction_ruler.aserai_f" text="Pravadyrka" />
+    <string id="taom_str_faction_ruler.battania" text="Pan Chandu" />
+    <string id="taom_str_faction_ruler.battania_f" text="Pani Chandu" />
+    <string id="taom_str_faction_ruler.bluecraig" text="Vojskavod" />
+    <string id="taom_str_faction_ruler.bluecraig_f" text="Vojskavodka" />
+    <string id="taom_str_faction_ruler.dolguldur" text="Nahladnik" />
+    <string id="taom_str_faction_ruler.dolguldur_f" text="Nahladnica" />
+    <string id="taom_str_faction_ruler.empire" text="Pravadyr" />
+    <string id="taom_str_faction_ruler.empire_f" text="Pravadyrka" />
+    <string id="taom_str_faction_ruler.erebor" text="Karol pad Haroj" />
+    <string id="taom_str_faction_ruler.erebor_f" text="Karaleva pad Haroj" />
+    <string id="taom_str_faction_ruler.goblin" text="Vojskavod" />
+    <string id="taom_str_faction_ruler.goblin_f" text="Vojskavodka" />
+    <string id="taom_str_faction_ruler.gondor" text="Namieśnik" />
+    <string id="taom_str_faction_ruler.gondor_f" text="Namieśnica" />
+    <string id="taom_str_faction_ruler.gundabad" text="Vojskavod" />
+    <string id="taom_str_faction_ruler.gundabad_f" text="Vojskavodka" />
+    <string id="taom_str_faction_ruler.isengard" text="Biełaja Ruka" />
+    <string id="taom_str_faction_ruler.isengard_f" text="Biełaja Pani" />
+    <string id="taom_str_faction_ruler.khuzait" text="Vojskavod" />
+    <string id="taom_str_faction_ruler.khuzait_f" text="Vojskavodka" />
+    <string id="taom_str_faction_ruler.lindon" text="Pan" />
+    <string id="taom_str_faction_ruler.lindon_f" text="Pani" />
+    <string id="taom_str_faction_ruler.lothlorien" text="Pan" />
+    <string id="taom_str_faction_ruler.lothlorien_f" text="Pani" />
+    <string id="taom_str_faction_ruler.mirkwood" text="Karol" />
+    <string id="taom_str_faction_ruler.mirkwood_f" text="Karaleva" />
+    <string id="taom_str_faction_ruler.mistymountainorcs" text="Vojskavod" />
+    <string id="taom_str_faction_ruler.mistymountainorcs_f" text="Vojskavodka" />
+    <string id="taom_str_faction_ruler.mordor" text="Ciomny Vaładar" />
+    <string id="taom_str_faction_ruler.mordor_f" text="Ciomnaja Vaładarka" />
+    <string id="taom_str_faction_ruler.rivendell" text="Pan" />
+    <string id="taom_str_faction_ruler.rivendell_f" text="Pani" />
+    <string id="taom_str_faction_ruler.shaghana" text="Taskrał" />
+    <string id="taom_str_faction_ruler.shaghana_f" text="Taskrałka" />
+    <string id="taom_str_faction_ruler.sturgia" text="Karol" />
+    <string id="taom_str_faction_ruler.sturgia_f" text="Karaleva" />
+    <string id="taom_str_faction_ruler.umbar" text="Kapitan Karsaraŭ" />
+    <string id="taom_str_faction_ruler.umbar_f" text="Kapitanka Karsaraŭ" />
+    <string id="taom_str_faction_ruler.vlandia" text="Karol" />
+    <string id="taom_str_faction_ruler.vlandia_f" text="Karaleva" />
+    <string id="taom_str_faction_ruler_name_with_title.abanissa" text="{?RULER.GENDER}Čadžafana{?}Čadžafan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.aserai" text="{?RULER.GENDER}Pravadyrka{?}Pravadyr{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.battania" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.bluecraig" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.dolguldur" text="{?RULER.GENDER}Nahladnica{?}Nahladnik{\?}" />
+    <string id="taom_str_faction_ruler_name_with_title.empire" text="{?RULER.GENDER}Pravadyrka{?}Pravadyr{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.erebor" text="{?RULER.GENDER}Karaleva pad Haroj{?}Karol pad Haroj{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.goblin" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.gondor" text="{?RULER.GENDER}Namieśnica{?}Namieśnik{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.gundabad" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.isengard" text="{?RULER.GENDER}Biełaja Pani{?}Biełaja Ruka{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.khuzait" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.lindon" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.lothlorien" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.mirkwood" text="{?RULER.GENDER}Karaleva{?}Karol{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.mistymountainorcs" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.mordor" text="{?RULER.GENDER}Ciomnaja Vaładarka{?}Ciomny Vaładar{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.rivendell" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.shaghana" text="{?RULER.GENDER}Taskrałka{?}Taskrał{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.sturgia" text="{?RULER.GENDER}Karaleva{?}Karol{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.umbar" text="{?RULER.GENDER}Kapitanka{?}Kapitan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_name_with_title.vlandia" text="{?RULER.GENDER}Karaleva{?}Karol{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.abanissa" text="{?RULER.GENDER}Čadžafana{?}Čadžafan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.aserai" text="{?RULER.GENDER}Pravadyrka{?}Pravadyr{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.battania" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.bluecraig" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.dolguldur" text="{?RULER.GENDER}Nahladnica{?}Nahladnik{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.empire" text="{?RULER.GENDER}Pravadyrka{?}Pravadyr{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.erebor" text="{?RULER.GENDER}Karaleva pad Haroj{?}Karol pad Haroj{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.goblin" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.gondor" text="{?RULER.GENDER}Namieśnica{?}Namieśnik{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.gundabad" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.isengard" text="{?RULER.GENDER}Biełaja Pani{?}Biełaja Ruka{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.khuzait" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.lindon" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.lothlorien" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.mirkwood" text="{?RULER.GENDER}Karaleva{?}Karol{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.mistymountainorcs" text="{?RULER.GENDER}Vojskavodka{?}Vojskavod{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.mordor" text="{?RULER.GENDER}Ciomnaja Vaładarka{?}Ciomny Vaładar{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.rivendell" text="{?RULER.GENDER}Pani{?}Pan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.shaghana" text="{?RULER.GENDER}Taskrałka{?}Taskrał{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.sturgia" text="{?RULER.GENDER}Karaleva{?}Karol{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.umbar" text="{?RULER.GENDER}Kapitanka{?}Kapitan{\?} {RULER.NAME}" />
+    <string id="taom_str_faction_ruler_term_in_speech.vlandia" text="{?RULER.GENDER}Karaleva{?}Karol{\?} {RULER.NAME}" />
+    <string id="taom_str_neutral_term_for_culture.abanissa" text="Charadrym Abanisy" />
+    <string id="taom_str_neutral_term_for_culture.aserai" text="Charadrym" />
+    <string id="taom_str_neutral_term_for_culture.battania" text="Varahi" />
+    <string id="taom_str_neutral_term_for_culture.bluecraig" text="Hobliny" />
+    <string id="taom_str_neutral_term_for_culture.dolguldur" text="Słuhi Doł Hułduru" />
+    <string id="taom_str_neutral_term_for_culture.empire" text="Dunłandcy" />
+    <string id="taom_str_neutral_term_for_culture.erebor" text="Hnomy Ereboru" />
+    <string id="taom_str_neutral_term_for_culture.goblin" text="Hobliny" />
+    <string id="taom_str_neutral_term_for_culture.gondor" text="Hondar" />
+    <string id="taom_str_neutral_term_for_culture.gundabad" text="Hundabadzkija Orki" />
+    <string id="taom_str_neutral_term_for_culture.isengard" text="Siły Izienhardu" />
+    <string id="taom_str_neutral_term_for_culture.khuzait" text="Uschodniki" />
+    <string id="taom_str_neutral_term_for_culture.lindon" text="Elfy Lindanu" />
+    <string id="taom_str_neutral_term_for_culture.lothlorien" text="Elfy Załatoha Lesu" />
+    <string id="taom_str_neutral_term_for_culture.mirkwood" text="Lasnyja Elfy" />
+    <string id="taom_str_neutral_term_for_culture.mistymountainorcs" text="Orki Imhlistych Horaŭ" />
+    <string id="taom_str_neutral_term_for_culture.mordor" text="Mordar" />
+    <string id="taom_str_neutral_term_for_culture.rivendell" text="Elfy Ryviendełu" />
+    <string id="taom_str_neutral_term_for_culture.shaghana" text="Charadrym Šahany" />
+    <string id="taom_str_neutral_term_for_culture.sturgia" text="Bardynhi" />
+    <string id="taom_str_neutral_term_for_culture.umbar" text="Karsary" />
+    <string id="taom_str_neutral_term_for_culture.vlandia" text="Rochirym" />
+    <string id="taom_str_player_father_name.abanissa" text="Sachrab" />
+    <string id="taom_str_player_father_name.aserai" text="Suładan" />
+    <string id="taom_str_player_father_name.battania" text="Varah" />
+    <string id="taom_str_player_father_name.bluecraig" text="Narzuk" />
+    <string id="taom_str_player_father_name.dolguldur" text="Hryšmak" />
+    <string id="taom_str_player_father_name.empire" text="Vulfhar" />
+    <string id="taom_str_player_father_name.erebor" text="Drulin" />
+    <string id="taom_str_player_father_name.goblin" text="Narzuk" />
+    <string id="taom_str_player_father_name.gondor" text="Karamir" />
+    <string id="taom_str_player_father_name.gundabad" text="Narzuk" />
+    <string id="taom_str_player_father_name.isengard" text="Hryma" />
+    <string id="taom_str_player_father_name.khuzait" text="Chamuł" />
+    <string id="taom_str_player_father_name.lindon" text="Kieleforn" />
+    <string id="taom_str_player_father_name.lothlorien" text="Irafin" />
+    <string id="taom_str_player_father_name.mirkwood" text="Halijon" />
+    <string id="taom_str_player_father_name.mistymountainorcs" text="Narzuk" />
+    <string id="taom_str_player_father_name.mordor" text="Horbah" />
+    <string id="taom_str_player_father_name.rivendell" text="Kieleforn" />
+    <string id="taom_str_player_father_name.shaghana" text="Zarkan" />
+    <string id="taom_str_player_father_name.sturgia" text="Bard" />
+    <string id="taom_str_player_father_name.umbar" text="Kastamir" />
+    <string id="taom_str_player_father_name.vlandia" text="Bałdred" />
+    <string id="taom_str_player_mother_name.abanissa" text="Niłufar" />
+    <string id="taom_str_player_mother_name.aserai" text="Chalet" />
+    <string id="taom_str_player_mother_name.battania" text="Chara" />
+    <string id="taom_str_player_mother_name.bluecraig" text="Borlija" />
+    <string id="taom_str_player_mother_name.dolguldur" text="Durhaš" />
+    <string id="taom_str_player_mother_name.empire" text="Freka" />
+    <string id="taom_str_player_mother_name.erebor" text="Aryna" />
+    <string id="taom_str_player_mother_name.goblin" text="Borlija" />
+    <string id="taom_str_player_mother_name.gondor" text="Finduiłas" />
+    <string id="taom_str_player_mother_name.gundabad" text="Borlija" />
+    <string id="taom_str_player_mother_name.isengard" text="Łurka" />
+    <string id="taom_str_player_mother_name.khuzait" text="Adunafel" />
+    <string id="taom_str_player_mother_name.lindon" text="Hiłryen" />
+    <string id="taom_str_player_mother_name.lothlorien" text="Oimradeł" />
+    <string id="taom_str_player_mother_name.mirkwood" text="Łutyen" />
+    <string id="taom_str_player_mother_name.mistymountainorcs" text="Borlija" />
+    <string id="taom_str_player_mother_name.mordor" text="Žełab" />
+    <string id="taom_str_player_mother_name.rivendell" text="Hiłryen" />
+    <string id="taom_str_player_mother_name.shaghana" text="Chansa" />
+    <string id="taom_str_player_mother_name.sturgia" text="Sihryd" />
+    <string id="taom_str_player_mother_name.umbar" text="Bierutyel" />
+    <string id="taom_str_player_mother_name.vlandia" text="Morven" />
+    <string id="taom_str_short_term_for_faction.abanissa" text="Abanisa" />
+    <string id="taom_str_short_term_for_faction.aserai" text="Charad" />
+    <string id="taom_str_short_term_for_faction.battania" text="Varahi" />
+    <string id="taom_str_short_term_for_faction.bluecraig" text="Hobliny" />
+    <string id="taom_str_short_term_for_faction.dolguldur" text="Doł Hułdur" />
+    <string id="taom_str_short_term_for_faction.empire" text="Dunłand" />
+    <string id="taom_str_short_term_for_faction.erebor" text="Hnomy" />
+    <string id="taom_str_short_term_for_faction.goblin" text="Hobliny" />
+    <string id="taom_str_short_term_for_faction.gondor" text="Hondar" />
+    <string id="taom_str_short_term_for_faction.gundabad" text="Hundabad" />
+    <string id="taom_str_short_term_for_faction.isengard" text="Izienhard" />
+    <string id="taom_str_short_term_for_faction.khuzait" text="Run" />
+    <string id="taom_str_short_term_for_faction.lindon" text="Elfy" />
+    <string id="taom_str_short_term_for_faction.lothlorien" text="Elfy" />
+    <string id="taom_str_short_term_for_faction.mirkwood" text="Lasnyja Elfy" />
+    <string id="taom_str_short_term_for_faction.mistymountainorcs" text="Orki" />
+    <string id="taom_str_short_term_for_faction.mordor" text="Mordar" />
+    <string id="taom_str_short_term_for_faction.rivendell" text="Elfy" />
+    <string id="taom_str_short_term_for_faction.shaghana" text="Šahana" />
+    <string id="taom_str_short_term_for_faction.sturgia" text="Dejł" />
+    <string id="taom_str_short_term_for_faction.umbar" text="Umbar" />
+    <string id="taom_str_short_term_for_faction.vlandia" text="Vieršniki" />
+    <string id="taom_troop_weight_size" text="Ciažkija vajary" />
+    <string id="taom_troop_weight_tag" text="{NAME} ×{MULT}" />
+    <string id="taom_uncapturable_escapes_battle" text="{HERO} nielha ŭtrymać u pałonie. {HERO} uciakaje z pola boju, pierš čym {?HERO.GENDER}jaje{?}jaho{\?} zachopiać." />
+    <string id="taom_uncapturable_escapes_capture" text="{HERO} nielha ŭtrymać u pałonie. {HERO} źnikaje, pierš čym vašyja vajary paśpiavajuć dabracca da {?HERO.GENDER}jaje{?}jaho{\?}." />
+    <string id="taom_vassal_rank" text="Vasał {FACTION_INFORMAL_NAME}" />
+    <string id="taom_vote_lapsed" text="Hałasavańnie pa pytańni «{VOTE}» bolš nie aktualnaje i skasavanaje." />
+    <string id="taom_wa_refuse_evil" text="Vy idziacie ź Siabrami Elfaŭ. Moj narod źniaŭ by mnie hałavu za vašyja maniety, a vaš chutčej paviesiŭ by mianie, čym uzbroiŭ. Nie." />
+    <string id="taom_wa_refuse_free" text="Nie. Ja viedaju, čyju vajnu vy viadziecie, i nie vaźmu klinok dziela Cieniu ni za jakuju canu. Znajdzicie inšy mieč." />
+    <string id="taom_war_blocked" text="Hetyja karaleŭstvy źviazanyja nieparušnym chaŭrusam." />
+    <string id="taom_war_news" text="{RULER_NAME} z {FACTION1_NAME} abviaščaje vajnu {FACTION2_NAME}." />
+    <string id="taom_war_news_direct" text="{FACTION1_NAME} abviaščaje vajnu {FACTION2_NAME}." />
+    <string id="taom_wotr_no_peace" text="Vajna Piarścionka bušuje. Miru być nia moža." />
+    <string id="uWdj1X2c" text="{CHARACTER.NAME} {?CHARACTER.GENDER}była{?}byŭ{\?} čalcom {CHARACTER_FACTION_SHORT}. {FURTHER_DETAILS}." />
+    <string id="uc4M4bhG" text="Dobra, majecca niešta, čaho ja chaču. U {TARGET_FACTION} majecca {?TARGET_HERO.GENDER}pani{?}pan{\?}, ź kim mianie źviazvaje daŭniaja historyja. I zusim nie siabroŭskaja. Ciapier my vajujem, i pakul {?TARGET_HERO.GENDER}jana{?}jon{\?} na voli, majo žyćcio i ziemli ŭ niebiaśpiecy. Nia prostaja sprava. Ale toj, chto zdoleje pryvieści {?TARGET_HERO.GENDER}jaje{?}jaho{\?} da mianie ŭ žyvym stanie, atrymaje nia tolki maju padziaku, ale i vialikaje bahaćcie.[if:convo_grave][ib:closed2]" />
+    <string id="uiY3ds0Z" text="{RULER.NAME} adkazvaje na zaklik {CALLING_KINGDOM} i abviaščaje vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST} z padtrymkaj pałovy {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="vf2pb7Ts" text="{RULER.NAME} adkazvaje na zaklik {CALLING_KINGDOM} i abviaščaje vajnu {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="wijL0mTy" text="{FACTION_LEADER} vyrašyć, ci zaklučać chaŭrus z {KINGDOM_NAME}. Vy možacie abrać svaju pazicyju nakont hetaha rašeńnia." />
+    <string id="wsDNxArW" text="{PEACEMAKER_RULER.NAME} z {KINGDOM_CONSIDERING_PEACE} vyrašaje nie zaklučać mir z {KINGDOM}." />
+    <string id="xAuejv91" text="{RULER.NAME} z {KINGDOM} vyrašaje nie zaklučać mir z {OTHER_KINGDOM}, i hałasy {?RULER.GENDER}jaje{?}jaho{\?} sojmu padzialilisia paroŭnu." />
+    <string id="xKev8i5B" text="Zaklik {CALLING_KINGDOM_LINK} da {CALLED_KINGDOM_LINK} ustupić u vajnu suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST_LINK} skončyŭsia." />
+    <string id="xM97H0oR" text="Prahałasavać za abviaščeńnie vajny {KINGDOM_NAME}." />
+    <string id="xhK4zMec" text="{RULER.NAME} vyrašaje zaklikać {CALLED_KINGDOM} da vajny suprać {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="yAOQnMVw" text="Vy z {FACTION}, tak? Značyć, vy ŭ maim pałonie." />
+    <string id="yBL3TzXw" text="{RULER.NAME} vyrašaje nie vyhaniać kłan {CLAN} z {KINGDOM} z padtrymkaj {?RULER.GENDER}jaje{?}jaho{\?} sojmu." />
+    <string id="yUYNlQhU" text="Dobra, zahadaju svaim ludziam skłaści prostuju damovu. Ad imia {KINGDOM_FORMAL_NAME} vitaju vas. Niachaj vaš mieč pasłužyć suprać našych vorahaŭ." />
+    <string id="zXuo0Wbj" text="Padpisańnie handlovaha pahadnieńnia z {KINGDOM}" />
+    <string id="zd9sawl9" text="Vy ŭžo ŭ chaŭrusie z {KINGDOM_NAME}." />
+  </strings>
+</base>

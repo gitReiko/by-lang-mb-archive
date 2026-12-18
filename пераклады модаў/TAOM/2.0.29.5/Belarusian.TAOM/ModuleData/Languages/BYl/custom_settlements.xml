@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--custom_settlements.xml-->
+    <string id="66Mzk0NZ" text="Zaraśnik" />
+    <string id="LWHIVshb" text="Vysieka" />
+    <string id="Rr1cy5Sk" text="Nabiarežnaja" />
+    <string id="Settlements.Settlement.name.castle_dolguldur_a" text="Zamak Doł Hułduru" />
+    <string id="Settlements.Settlement.name.castle_erebor_a" text="Zamak Ereboru" />
+    <string id="Settlements.Settlement.name.castle_gundabad_wall" text="Mur Hundabadu" />
+    <string id="Settlements.Settlement.name.castle_lothlorien_a" text="Zamak Łatłoryjenu" />
+    <string id="Settlements.Settlement.name.castle_mirkwood_a" text="Zamak Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.castle_orthanc_gate" text="Brama Ortanku" />
+    <string id="Settlements.Settlement.name.castle_rivendell_a" text="Zamak Ryviendełu" />
+    <string id="Settlements.Settlement.name.castle_umbar_a" text="Zamak Umbaru" />
+    <string id="Settlements.Settlement.name.castle_village_dolguldur_a" text="Vioska Zamku Doł Hułduru" />
+    <string id="Settlements.Settlement.name.castle_village_erebor_a" text="Vioska Zamku Ereboru" />
+    <string id="Settlements.Settlement.name.castle_village_gundabad_b" text="Vioska la Muru Hundabadu" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_a" text="Vioska Zamku Izienhardu" />
+    <string id="Settlements.Settlement.name.castle_village_lothlorien_a" text="Vioska Zamku Łatłoryjenu" />
+    <string id="Settlements.Settlement.name.castle_village_mirkwood_a" text="Vioska Zamku Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.castle_village_rivendell_a" text="Vioska Zamku Ryviendełu" />
+    <string id="Settlements.Settlement.name.castle_village_umbar_b" text="Vioska Zamku Ŭmbaru" />
+    <string id="Settlements.Settlement.name.town_dolguldur" text="Doł Hułdur" />
+    <string id="Settlements.Settlement.name.town_erebor" text="Erebor" />
+    <string id="Settlements.Settlement.name.town_gundabad" text="Hundabad" />
+    <string id="Settlements.Settlement.name.town_isengard" text="Izienhard" />
+    <string id="Settlements.Settlement.name.town_lothlorien" text="Łatłoryjen" />
+    <string id="Settlements.Settlement.name.town_mirkwood" text="Zmročny Les" />
+    <string id="Settlements.Settlement.name.town_rivendell" text="Ryviendeł" />
+    <string id="Settlements.Settlement.name.town_umbar" text="Umbar" />
+    <string id="Settlements.Settlement.name.village_dolguldur_a" text="Vioska Doł Hułduru" />
+    <string id="Settlements.Settlement.name.village_erebor_a" text="Vioska Ereboru" />
+    <string id="Settlements.Settlement.name.village_gundabad_a" text="Vioska Hundabadu" />
+    <string id="Settlements.Settlement.name.village_isengard_a" text="Vioska Izienhardu" />
+    <string id="Settlements.Settlement.name.village_lothlorien_a" text="Vioska Łatłoryjenu" />
+    <string id="Settlements.Settlement.name.village_mirkwood_a" text="Vioska Zmročnaha Lesu" />
+    <string id="Settlements.Settlement.name.village_rivendell_a" text="Vioska Ryviendełu" />
+    <string id="Settlements.Settlement.name.village_umbar_a" text="Vioska Ŭmbaru" />
+    <string id="Settlements.Settlement.text.castle_village_dolguldur_a" text="Vioska la Zamku Doł Hułduru." />
+    <string id="Settlements.Settlement.text.castle_village_erebor_a" text="Vioska la Zamku Ereboru." />
+    <string id="Settlements.Settlement.text.castle_village_gundabad_b" text="Vioska la Muru Hundabadu." />
+    <string id="Settlements.Settlement.text.castle_village_isengard_a" text="Vioska la Zamku Izienhard." />
+    <string id="Settlements.Settlement.text.castle_village_lothlorien_a" text="Vioska la Zamku Łatłoryjenu." />
+    <string id="Settlements.Settlement.text.castle_village_mirkwood_a" text="Vioska la Zamku Zmročnaha Lesu." />
+    <string id="Settlements.Settlement.text.castle_village_rivendell_a" text="Vioska la Zamku Ryviendełu." />
+    <string id="Settlements.Settlement.text.castle_village_umbar_b" text="Vioska la Zamku Ŭmbaru." />
+    <string id="Settlements.Settlement.text.town_dolguldur" text="Uzhorak Čaradziejstva, Ćviardynia Niekramanta." />
+    <string id="Settlements.Settlement.text.town_erebor" text="Samotnaja Hara, Vialikaje Hnomskaje Karaleŭstva." />
+    <string id="Settlements.Settlement.text.town_gundabad" text="Hara Hundabad, Staražytnaja Orčaja Ćviardynia ŭ Imhlistych Horach." />
+    <string id="Settlements.Settlement.text.town_isengard" text="Ćviardynia Izienhard, uładańnie Sarumana Biełaha." />
+    <string id="Settlements.Settlement.text.town_lothlorien" text="Załaty Les, Haspadarstva Pana j Pani." />
+    <string id="Settlements.Settlement.text.town_mirkwood" text="Lasnoje Panstva Lasnych Elfaŭ." />
+    <string id="Settlements.Settlement.text.town_rivendell" text="Imładrys, Apošni Ŭtulny Dom na Ŭschod ad Mora." />
+    <string id="Settlements.Settlement.text.town_umbar" text="Havań Umbaru, Ćviardynia Karsaraŭ." />
+    <string id="Settlements.Settlement.text.village_dolguldur_a" text="Sielišča la Doł Hułduru." />
+    <string id="Settlements.Settlement.text.village_erebor_a" text="Sielišča la Ereboru." />
+    <string id="Settlements.Settlement.text.village_gundabad_a" text="Sielišča la Hundabadu." />
+    <string id="Settlements.Settlement.text.village_isengard_a" text="Sielišča la Izienhardu." />
+    <string id="Settlements.Settlement.text.village_lothlorien_a" text="Sielišča ŭ Załatym Lesie." />
+    <string id="Settlements.Settlement.text.village_mirkwood_a" text="Sielišča ŭ Lasnym Panstvie." />
+    <string id="Settlements.Settlement.text.village_rivendell_a" text="Sielišča la Ryviendełu." />
+    <string id="Settlements.Settlement.text.village_umbar_a" text="Sielišča la Ŭmbaru." />
+    <string id="a0MVffcN" text="Hłuchaja Vulica" />
+    <string id="fOUsLdZR" text="Paša" />
+    <string id="iXA5SttU" text="Bahna" />
+  </strings>
+</base>

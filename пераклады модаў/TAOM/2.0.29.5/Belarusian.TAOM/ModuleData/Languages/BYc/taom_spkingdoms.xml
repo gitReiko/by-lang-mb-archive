@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+
+
+
+  <strings>
+    <!--taom_spkingdoms.xml-->
+    <string id="taom_bluecraig_desc" text="Гоблінскія падземныя хады Сіняй Скалы ў Сініх Горах (Эрэд Люіне) на далёкім захадзе, побач з Шэрымі Гаванямі Ліндану. Асобнае незьлічонае войска Гоблінаў, адзьдзеленае ад сваіх родзічаў з Гоблін-Гораду ў Імглістых Горах, роіцца сярод заходніх скалаў і турбуе Эльфаў заходняга берагу." />
+    <string id="taom_bluecraig_name" text="Гобліны Сіняй Скалы" />
+    <string id="taom_bluecraig_ruler_title" text="Вялікі Гоблін" />
+    <string id="taom_bluecraig_short_name" text="Сіняя Скала" />
+    <string id="taom_bluecraig_title" text="Панства Гоблінаў Сіняй Скалы" />
+    <string id="taom_dolguldur_desc" text="Дол Гулдур, цьвярдыня ценю і роспачы, стаіць злавесным маяком цёмнай волі Некраманта. Оркі і брыдкія істоты, што насяляюць ягоныя глыбіні, сеюць страх ва ўсіх сэрцах." />
+    <string id="taom_dolguldur_name" text="Дол Гулдур" />
+    <string id="taom_dolguldur_ruler_title" text="Валадар Жаху" />
+    <string id="taom_dolguldur_short_name" text="Дол Гулдур" />
+    <string id="taom_dolguldur_title" text="Некраманства Дол Гулдуру" />
+    <string id="taom_erebor_desc" text="Самотная Гара, Эрэбор, — найвялікшае з Гномскіх каралеўстваў на поўначы. Багатая золатам і мітрылам, яна служыць домам роду Дурына. Гномы Эрэбору — славутыя рамесьнікі і лютыя ваяры, а ў іхных залях гучаць песьні продкаў." />
+    <string id="taom_erebor_name" text="Эрэбор" />
+    <string id="taom_erebor_ruler_title" text="Кароль" />
+    <string id="taom_erebor_short_name" text="Эрэбор" />
+    <string id="taom_erebor_title" text="Каралеўства Эрэбору" />
+    <string id="taom_goblin_desc" text="Гобліны Высокага Перавалу рояцца ў тунэлях пад Імглістымі Горамі — выплод войска, якое Вялікі Гоблін некалі вёў у бой і супраць Гномаў, і супраць падарожнікаў. Незьлічоныя і злыя, яны выходзяць з Гоблін-Гораду рабаваць горныя дарогі." />
+    <string id="taom_goblin_name" text="Гобліны" />
+    <string id="taom_goblin_ruler_title" text="Вялікі Гоблін" />
+    <string id="taom_goblin_short_name" text="Гобліны" />
+    <string id="taom_goblin_title" text="Панства Гоблінаў Высокага Перавалу" />
+    <string id="taom_gundabad_desc" text="Гундабад, старажытная і змрочная цьвярдыня Оркаў, стаіць бастыёнам дзікасьці і панаваньня. Оркі Гундабаду, выведзеныя для вайны і хаосу, зьбіраюцца пад акрываўленымі сьцягамі." />
+    <string id="taom_gundabad_name" text="Гундабад" />
+    <string id="taom_gundabad_ruler_title" text="Войскавод" />
+    <string id="taom_gundabad_short_name" text="Гундабад" />
+    <string id="taom_gundabad_title" text="Гундабад" />
+    <string id="taom_isengard_desc" text="Ізенгард, цьвярдыня Белага Чарадзея Сарумана, стаіць бастыёнам улады і амбіцыяў. Урук-хаі ідуць пад сьцягам Белай Рукі, і няма роўных іхнай дысцыпліне ды дзікасьці." />
+    <string id="taom_isengard_name" text="Ізенгард" />
+    <string id="taom_isengard_ruler_title" text="Войскавод" />
+    <string id="taom_isengard_short_name" text="Ізенгард" />
+    <string id="taom_isengard_title" text="Валадарства Ізенгарду" />
+    <string id="taom_lindon_desc" text="Ліндан, зялёная зямля на захад ад Сініх Гораў, — апошняе панства Высокіх Эльфаў на берагах Міжзем'я. З Шэрых Гаваняў Мітланду белыя караблі плывуць на Захад, а Кірдан Карабельнік пільнуе згаслае сьвятло Эльдараў." />
+    <string id="taom_lindon_name" text="Ліндан" />
+    <string id="taom_lindon_ruler_title" text="Валадар Гаваняў" />
+    <string id="taom_lindon_short_name" text="Ліндан" />
+    <string id="taom_lindon_title" text="Высокае Панства Ліндану" />
+    <string id="taom_lothlorien_desc" text="Залаты Лес прытуліўся паміж Срэбнай Жылай і магутным Андуінам. Абаронены воляй Галадрыэль і Келеборна, ён стаіць бастыёнам Эльфійскай грацыі і супраціву — зямлёй, якую ня кранае час і дзе не ападае лісьце." />
+    <string id="taom_lothlorien_name" text="Латлорыен" />
+    <string id="taom_lothlorien_ruler_title" text="Пані" />
+    <string id="taom_lothlorien_short_name" text="Латлорыен" />
+    <string id="taom_lothlorien_title" text="Каралеўства Латлорыену" />
+    <string id="taom_mirkwood_desc" text="Лясное Панства Змрочнага Лесу за гады перажыло шмат бедаў. Пад кіраўніцтвам Трандуіла Лясныя Эльфы сталі замкнёнымі і насьцярожанымі да чужынцаў. Але ў сэрцы Трандуіла ўсё яшчэ гарыць агонь, запалены ў старажытныя дні Першай Эпохі." />
+    <string id="taom_mirkwood_name" text="Лосгален" />
+    <string id="taom_mirkwood_ruler_title" text="Аран" />
+    <string id="taom_mirkwood_short_name" text="Змрочны Лес" />
+    <string id="taom_mirkwood_title" text="Панства Змрочнага Лесу" />
+    <string id="taom_mistymountainorcs_desc" text="Орчае Войска Імглістых Гораў утрымлівае высокія мясьціны і глыбокія падзямельлі ад гары Грам да брамаў Морыі. Выведзеныя для вайны сярод халодных вяршыняў, яны адгукаюцца на заклік Ценю і прагнуць вярнуць горы сабе." />
+    <string id="taom_mistymountainorcs_name" text="Оркі Імглістых Гораў" />
+    <string id="taom_mistymountainorcs_ruler_title" text="Войскавод" />
+    <string id="taom_mistymountainorcs_short_name" text="Імглістыя Оркі" />
+    <string id="taom_mistymountainorcs_title" text="Войска Оркаў Імглістых Гораў" />
+    <string id="taom_rivendell_desc" text="Схаваны глыбока ў цясьнінах Імглістых Гораў, Рывендэл — Апошні Ўтульны Дом на ўсход ад Мора. Заснаваны Элрондам Паўэльфам, ён служыць прыстанкам ад нарастаючай цемры, месцам лекаваньня, паданьняў і ціхай сілы." />
+    <string id="taom_rivendell_name" text="Імладрыс" />
+    <string id="taom_rivendell_ruler_title" text="Пан" />
+    <string id="taom_rivendell_short_name" text="Імладрыс" />
+    <string id="taom_rivendell_title" text="Прытулак Імладрысу" />
+    <string id="taom_umbar_desc" text="Умбар, цёмная гавань карсараў, — панства, прасякнутае марской магутнасьцю і здрадлівымі амбіцыямі. Карсары рабуюць берагі Міжзем'я, сеючы страх сваімі хуткімі караблямі." />
+    <string id="taom_umbar_name" text="Умбар" />
+    <string id="taom_umbar_ruler_title" text="Кароль Карсараў" />
+    <string id="taom_umbar_short_name" text="Умбар" />
+    <string id="taom_umbar_title" text="Гавань Умбару" />
+  </strings>
+</base>
