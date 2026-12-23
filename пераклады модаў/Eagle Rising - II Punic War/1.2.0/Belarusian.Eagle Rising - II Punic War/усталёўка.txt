@@ -1,0 +1,43 @@
+Amateur Belarusian translation of Eagle Rising - II Punic War. To use this translation, download the original mod from Nexus Mods.
+https://www.nexusmods.com/mountandblade2bannerlord/mods/11425
+
+Аматарскі пераклад моду Eagle Rising - II Punic War на беларускую мову.
+
+[url=https://patreon.com/Reiko651] [img]https://i.postimg.cc/6p6qt4cv/support-800px.png[/img] [/url]
+
+Гэта спадкаемца ранейшага моду Eagle Rising, прысьвечаны Другой Пунічнай Вайне.
+
+Пакуль дзеяньне разгортваецца ў Кальрадыі на мапе з DLC War Sails. Мапа Еўропы цяпер даступная толькі патронам. У будучыні яе апублікуюць для ўсіх. Мод замяняе культуры, ваяроў, рыштунак, бандытаў і сцэны, а таксама дадае некалькі гульнявых механікаў.
+
+- Стургійская культура заменена на Фракійскую;
+- Батанійская культура заменена на Кельцкую з Гальскімі Плямёнамі;
+- Паўднёвая Імперыя заменена на Італійскую культуру з Рымскай Рэспублікай;
+- Паўночная Імперыя заменена на Элінскую культуру зь Селеўкідзкай Імперыяй;
+- Заходняя Імперыя заменена на Элінскую культуру з Македонскім Панствам;
+- Нордзкая культура заменена на Германскую зь Інгвафраўінскай Канфедэрацыяй;
+- Вляндыйская культура заменена на Іберыйскую;
+- Хузаіцкая культура заменена на Саскую;
+- Асэрайская культура заменена на Фінікійскую з Карфагенскай Рэспублікай.
+
+Да майстра арэны можна зьвярнуцца, каб рэкрутаваць сьпецыялістаў. Напачатку гэтая магчымасьць недаступная. Чым вышэйшы ўзровень клану, тым больш магчымасьцяў для набору. Сьпецыялісты даюць бонусы. Напрыклад, яны могуць павялічыць памер партыі. У розных культурах даступныя розныя сьпецыялісты. Цяпер льга рэкрутаваць афіцэраў, калясьніцы, сьцяганосаў і целаахоўнікаў. У будучыні плануюць дадаць сланоў, інжынераў ды іншых сьпецыялістаў.
+
+Для кіраваньня вялікай колькасьцю модаў раю выкарыстоўваць Novus Launcher.
+https://www.nexusmods.com/mountandblade2bannerlord/mods/4924
+
+Чарга загрузкі:
+
+1. Harmony https://www.nexusmods.com/mountandblade2bannerlord/mods/2006
+
+2. Native
+3. SandBoxCore
+4. Sandbox
+5. StoryMode
+6. Custom Battle
+x. Realistic Battle Mod (неабавязковы) https://www.nexusmods.com/mountandblade2bannerlord/mods/791
+7. War Sails
+
+x. Eagle Rising RBM submod (неабавязковы)
+8. Eagle Rising - II Punic War https://www.nexusmods.com/mountandblade2bannerlord/mods/11425
+
+9. Belarusian Eagle Rising - II Punic War
+10. Belarusian Core https://www.nexusmods.com/mountandblade2bannerlord/mods/3735
